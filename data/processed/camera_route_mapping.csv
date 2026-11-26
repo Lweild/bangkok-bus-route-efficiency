@@ -1,0 +1,628 @@
+﻿camera_id,route_id,distance_m,nearest_direction,position_km,route_length_km,directions,route_no_old,route_label,uses_expressway,location_en,location_detail_en,latitude,longitude
+11,2-10E,1.3,return,1.24,27.0,outbound|return,63,63 (2-10E),True,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,3-24E,4.5,outbound,28.48,38.79,outbound|return,536,536 (3-24E),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,1-8,5.0,outbound,32.75,42.69,outbound|return,59,59 (1-8),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,2-41,5.7,outbound,29.27,29.89,outbound|return,36ก,36ก. (2-41),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,3-42,5.8,outbound,14.0,14.31,outbound|return,62,62 (3-42),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,4-69,5.8,return,7.52,42.08,outbound|return,,ใหม่ (4-69),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,2-39,5.9,outbound,18.7,23.76,outbound|return,24,24 (2-39),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,2-40,5.9,outbound,9.24,16.09,outbound|return,36,36 (2-40),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,2-53,5.9,loop_right,21.23,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,1-50,6.0,outbound,31.43,32.05,outbound|return,168,168 (1-50 ),False,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,A2,6.0,outbound,19.67,20.3,outbound|return,A2,A2,True,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+11,1-35E,14.2,return,0.32,30.77,outbound|return,26E,26E (1-35E),True,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,From Victory Monument,13.76363,100.54106
+18,2-37,0.1,return,17.51,31.52,outbound|return,3,3 (2-37),False,Saphan Daeng Intersection,Towards Keakkai Intersection,13.79339,100.52995
+18,2-7,0.7,outbound,8.79,19.15,outbound|return,50,50 (2-7),False,Saphan Daeng Intersection,Towards Keakkai Intersection,13.79339,100.52995
+18,2-14,0.8,outbound,13.34,21.41,outbound|return,70,70 (2-14),False,Saphan Daeng Intersection,Towards Keakkai Intersection,13.79339,100.52995
+18,2-47,1.1,outbound,14.16,22.63,outbound|return,117,117 (2-47),False,Saphan Daeng Intersection,Towards Keakkai Intersection,13.79339,100.52995
+18,3-43,4.3,outbound,16.61,24.82,outbound|return,67,67 (3-43 ),False,Saphan Daeng Intersection,Towards Keakkai Intersection,13.79339,100.52995
+26,4-2,1.6,loop_right,24.14,26.27,loop_left|loop_right,15,15 (4-2),False,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),From Rat Burana Road,13.70289,100.48853
+26,3-51,4.5,loop_right,17.68,31.53,loop_left|loop_right,205,205 (3-51),False,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),From Rat Burana Road,13.70289,100.48853
+26,4-20,7.7,return,0.6,14.23,outbound|return,111,111 (4-20),False,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),From Rat Burana Road,13.70289,100.48853
+32,4-35,0.6,loop_right,15.01,26.52,loop_left|loop_right,,ใหม่ (4-35),False,Bang Yi Rue Intersection  on Phetkasem Road,From Thoet Thai Road,13.72726,100.48711
+32,4-20,1.1,outbound,5.94,14.23,outbound|return,111,111 (4-20),False,Bang Yi Rue Intersection  on Phetkasem Road,From Thoet Thai Road,13.72726,100.48711
+36,3-51,9.1,loop_right,19.55,31.53,loop_left|loop_right,205,205 (3-51),False,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,From Mahai Sawan Intersection,13.71497,100.47785
+36,2-28,12.7,return,9.27,45.46,outbound|return,,ใหม่ (2-28),False,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,From Mahai Sawan Intersection,13.71497,100.47785
+36,4-12,40.1,outbound,17.46,28.3,outbound|return,68,68 (4-12),False,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,From Mahai Sawan Intersection,13.71497,100.47785
+36,4-2,40.2,loop_right,25.99,26.27,loop_left|loop_right,15,15 (4-2),False,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,From Mahai Sawan Intersection,13.71497,100.47785
+68,2-43,0.4,return,2.07,24.18,outbound|return,49,49 (2-43),False,In front of bangkokbank Worachak Branch on Worachak Road,From Worachak Intersection,13.74928,100.50754
+68,4-6,0.9,outbound,23.51,25.08,outbound|return,21,21 (4-6),False,In front of bangkokbank Worachak Branch on Worachak Road,From Worachak Intersection,13.74928,100.50754
+68,3-41,1.6,outbound,9.71,13.6,outbound,47,47 ( 3-41 ),False,In front of bangkokbank Worachak Branch on Worachak Road,From Worachak Intersection,13.74928,100.50754
+68,1-53,1.7,return,2.79,29.61,return,501,501 (1-53),False,In front of bangkokbank Worachak Branch on Worachak Road,From Worachak Intersection,13.74928,100.50754
+68,4-2,2.2,loop_left,14.77,29.69,loop_left,15,15 (4-2),False,In front of bangkokbank Worachak Branch on Worachak Road,From Worachak Intersection,13.74928,100.50754
+70,2-37,2.9,outbound,20.05,29.91,outbound|return,3,3 (2-37),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+70,2-25,3.7,return,0.38,32.18,return,516,516 (2-25),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+70,4-35,3.9,loop_left,0.37,27.03,loop_left|loop_right,,ใหม่ (4-35),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+70,2-5,4.4,outbound,21.37,25.79,outbound|return,32,32 (2-5),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+70,4-69,4.7,return,12.57,42.08,outbound|return,,ใหม่ (4-69),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+70,2-43,5.0,outbound,18.36,23.89,outbound|return,49,49 (2-43),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+70,2-9,5.1,loop_left,10.09,12.51,loop_left|loop_right,53,53 (2-9),False,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",From Thewet Intersection,13.76855,100.50275
+75,3-12E,3.2,return,0.49,31.05,outbound|return,102,102 (3-12E),True,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,3-43,3.2,outbound,1.82,24.82,outbound|return,67,67 (3-43 ),False,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,3-20E,5.1,outbound,0.49,26.32,outbound|return,180,180 (3-20E),False,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,3-51,7.5,loop_left,22.7,30.08,loop_left|loop_right,205,205 (3-51),False,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,3-7E,18.1,return,10.93,40.15,outbound|return,25,25 (3-7E),False,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,4-33E,18.4,outbound,9.37,36.68,outbound,,ใหม่ (4-33E),False,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,3-17E,18.6,return,23.11,47.85,outbound|return,142,142 (3-17E),False,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,4-24E,20.5,outbound,23.09,31.43,outbound|return,141,141 (4-24E),True,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+75,4-22E,21.5,outbound,10.85,32.51,outbound|return,138,138 (4-22E),True,Under the overpass on Narathiwas Road,From Duan Sathu Pradit Intersection,13.70057,100.5413
+82,2-52,0.3,outbound,20.65,26.37,outbound|return,204,204 (2-52),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,3-24E,0.6,return,15.49,42.67,outbound|return,536,536 (3-24E),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,2-39,1.0,outbound,21.0,23.76,outbound|return,24,24 (2-39),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,3-38,1.7,return,23.3,29.95,outbound|return,13,13 (3-38),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,2-44,2.1,loop_left,15.34,20.49,loop_left|loop_right,54,54 (2-44),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,3-42,2.2,return,1.99,16.95,outbound|return,62,62 (3-42),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,2-45,2.5,return,8.76,30.14,outbound|return,73,73 (2-45),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,2-46,2.5,return,6.2,35.21,outbound|return,73,73 (2-46),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,3-46,2.6,return,4.84,21.08,outbound|return,72,72 (3-46),False,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+82,2-10E,4.3,return,0.02,27.0,outbound|return,63,63 (2-10E),True,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,From Si Ayutthaya Road,13.75352,100.54185
+88,3-40,0.8,outbound,4.5,27.54,outbound|return,22,22 (3-40),False,Chan-Sathu Pradit Intersection Intersection,Towards Chan-Naradhiwas Intersection,13.70591,100.52866
+88,3-42,3.7,outbound,3.37,14.31,outbound|return,62,62 (3-42),False,Chan-Sathu Pradit Intersection Intersection,Towards Chan-Naradhiwas Intersection,13.70591,100.52866
+112,3-30,6.8,return,13.64,32.54,outbound|return,206,206 (3-30),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,2-44,7.1,loop_right,17.54,20.61,loop_left|loop_right,54,54 (2-44),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,3-49,7.1,return,14.71,20.53,outbound|return,179,179 (3-49),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,2-53,7.2,loop_right,16.54,21.75,loop_left|loop_right,,ใหม่ (2-53),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,3-47,7.2,return,18.58,25.67,outbound|return,136,136 ( 3-47),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,2-40,7.4,return,12.01,15.04,outbound|return,36,36 (2-40),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,1-16,7.5,outbound,33.35,36.38,outbound|return,185,185 (1-16),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,2-46,7.5,outbound,24.02,31.76,outbound|return,73,73 (2-46),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,3-48,8.2,loop_left,23.59,24.39,loop_left|loop_right,137,137 (3-48 ),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,1-54,8.6,outbound,25.09,33.38,outbound|return,514,514 (1-54),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,2-45,22.8,return,14.3,30.14,outbound|return,73,73 (2-45),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+112,2-47,23.4,return,19.45,21.79,outbound|return,117,117 (2-47),False,near the police box on Thiam Ruam Mit Road,From Thiam Ruam Mit Road,13.76947,100.5729
+118,2-53,13.6,loop_left,7.21,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,3-38,14.2,outbound,13.95,30.05,outbound|return,13,13 (3-38),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,2-46,14.9,return,13.94,35.21,outbound|return,73,73 (2-46),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,3-30,14.9,outbound,21.15,32.57,outbound|return,206,206 (3-30),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,3-49,14.9,outbound,7.13,19.48,outbound|return,179,179 (3-49),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,3-47,15.2,outbound,9.43,23.86,outbound|return,136,136 ( 3-47),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,1-16,15.3,return,5.38,37.8,outbound|return,185,185 (1-16),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,1-54,15.4,return,10.4,33.02,outbound|return,514,514 (1-54),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+118,3-48,18.2,loop_right,2.88,24.37,loop_left|loop_right,137,137 (3-48 ),False,Ratchada-Sutthisan Intersection,From Sutthisan-Vibhavadi Rangsit Intersection,13.78979,100.57395
+119,1-16,1.4,return,5.37,37.8,outbound|return,185,185 (1-16),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,1-54,1.4,return,10.39,33.02,outbound|return,514,514 (1-54),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,3-47,1.4,outbound,9.42,23.86,outbound|return,136,136 ( 3-47),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,3-48,1.6,loop_right,2.87,24.37,loop_left|loop_right,137,137 (3-48 ),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,3-30,1.8,outbound,21.15,32.57,outbound|return,206,206 (3-30),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,2-46,1.9,return,13.93,35.21,outbound|return,73,73 (2-46),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,3-49,1.9,outbound,7.13,19.48,outbound|return,179,179 (3-49),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,3-38,2.4,outbound,13.94,30.05,outbound|return,13,13 (3-38),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+119,2-53,3.0,loop_left,7.21,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Ratchada-Sutthisan Intersection,From Huai Khwang Intersection,13.78971,100.5741
+120,1-54,9.6,outbound,22.84,33.38,outbound|return,514,514 (1-54),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,1-16,10.2,outbound,31.11,36.38,outbound|return,185,185 (1-16),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,2-53,10.2,loop_right,14.3,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,3-30,10.6,return,11.39,32.54,outbound|return,206,206 (3-30),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,3-48,10.6,loop_left,21.35,24.39,loop_left|loop_right,137,137 (3-48 ),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,3-49,10.7,return,12.46,20.53,outbound|return,179,179 (3-49),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,2-46,10.8,outbound,21.77,31.76,outbound|return,73,73 (2-46),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,3-47,11.7,return,16.34,25.67,outbound|return,136,136 ( 3-47),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+120,3-38,16.7,return,16.02,29.95,outbound|return,13,13 (3-38),False,Ratchada-Sutthisan Intersection,From Lat Phrao 64,13.78968,100.57441
+123,3-30,0.7,return,9.65,32.54,outbound|return,206,206 (3-30),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,2-46,1.4,return,15.71,35.21,outbound|return,73,73 (2-46),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,1-54,1.5,return,12.16,33.02,outbound|return,514,514 (1-54),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,3-18,1.6,return,12.43,52.17,outbound|return,145,145 (3-18),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,3-48,1.9,loop_right,4.65,24.37,loop_left|loop_right,137,137 (3-48 ),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,3-38,2.7,outbound,15.71,30.05,outbound|return,13,13 (3-38),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,3-49,6.7,return,10.73,20.53,outbound|return,179,179 (3-49),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,2-51,7.0,return,22.11,33.88,outbound|return,191,191 (2-51),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,1-16,7.3,outbound,29.37,36.38,outbound|return,185,185 (1-16),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,2-53,8.4,loop_right,12.56,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+123,3-47,9.3,return,14.6,25.67,outbound|return,136,136 ( 3-47),False,Central barrier near the police box on Ratchadaphisek Road,From Ratchayothin Intersection,13.80536,100.575
+124,3-18,4.7,return,12.39,52.17,outbound|return,145,145 (3-18),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,1-16,8.6,return,7.13,37.8,outbound|return,185,185 (1-16),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,2-51,9.0,outbound,12.77,33.27,outbound|return,191,191 (2-51),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,3-49,9.2,outbound,8.88,19.48,outbound|return,179,179 (3-49),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,2-53,10.4,loop_left,8.96,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,3-47,11.3,outbound,11.18,23.86,outbound|return,136,136 ( 3-47),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,3-48,12.3,loop_right,4.62,24.37,loop_left|loop_right,137,137 (3-48 ),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,1-54,12.9,return,12.14,33.02,outbound|return,514,514 (1-54),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,3-38,13.1,outbound,15.69,30.05,outbound|return,13,13 (3-38),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,2-46,13.3,return,15.68,35.21,outbound|return,73,73 (2-46),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+124,3-30,19.1,outbound,22.91,32.57,outbound|return,206,206 (3-30),False,Central barrier near the police box on Ratchadaphisek Road,From Lat Phrao,13.80558,100.57475
+125,3-47,0.8,return,14.59,25.67,outbound|return,136,136 ( 3-47),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,2-53,1.6,loop_right,12.55,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,1-16,2.6,outbound,29.36,36.38,outbound|return,185,185 (1-16),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,2-51,3.0,return,22.09,33.88,outbound|return,191,191 (2-51),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,3-49,3.3,return,10.71,20.53,outbound|return,179,179 (3-49),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,3-30,10.6,return,9.64,32.54,outbound|return,206,206 (3-30),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,3-38,13.5,outbound,15.72,30.05,outbound|return,13,13 (3-38),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,3-48,14.3,loop_right,4.65,24.37,loop_left|loop_right,137,137 (3-48 ),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,3-18,14.4,return,12.43,52.17,outbound|return,145,145 (3-18),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,1-54,14.7,return,12.16,33.02,outbound|return,514,514 (1-54),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+125,2-46,14.8,return,15.71,35.21,outbound|return,73,73 (2-46),False,Central barrier near the police box on Ratchadaphisek Road,From Sutthisan Intersection,13.80547,100.5751
+126,2-53,0.4,loop_right,12.04,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81003,100.57528
+126,2-51,1.8,return,21.59,33.88,outbound|return,191,191 (2-51),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81003,100.57528
+126,3-47,1.8,return,14.08,25.67,outbound|return,136,136 ( 3-47),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81003,100.57528
+126,3-30,2.1,return,9.14,32.54,outbound|return,206,206 (3-30),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81003,100.57528
+126,3-49,2.2,return,10.21,20.53,outbound|return,179,179 (3-49),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81003,100.57528
+126,1-16,2.5,outbound,28.85,36.38,outbound|return,185,185 (1-16),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81003,100.57528
+127,3-30,1.4,outbound,23.4,32.57,outbound|return,206,206 (3-30),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81001,100.57511
+127,2-51,1.7,outbound,13.27,33.27,outbound|return,191,191 (2-51),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81001,100.57511
+127,3-49,1.7,outbound,9.38,19.48,outbound|return,179,179 (3-49),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81001,100.57511
+127,1-16,2.1,return,7.62,37.8,outbound|return,185,185 (1-16),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81001,100.57511
+127,2-53,2.5,loop_left,9.46,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81001,100.57511
+127,3-47,4.1,outbound,11.68,23.86,outbound|return,136,136 ( 3-47),False,Near Soi Lat Phrao 30 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81001,100.57511
+135,3-30,0.6,return,7.53,32.54,outbound|return,206,206 (3-30),False,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.82394,100.57316
+135,3-47,0.6,return,12.48,25.67,outbound|return,136,136 ( 3-47),False,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.82394,100.57316
+135,3-49,0.6,return,8.6,20.53,outbound|return,179,179 (3-49),False,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.82394,100.57316
+135,1-16,0.8,outbound,27.25,36.38,outbound|return,185,185 (1-16),False,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.82394,100.57316
+135,2-53,0.8,loop_right,10.44,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.82394,100.57316
+135,2-51,1.1,return,19.98,33.88,outbound|return,191,191 (2-51),False,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.82394,100.57316
+136,3-18,0.1,return,11.5,52.17,outbound|return,145,145 (3-18),False,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,From Lat Phrao Intersection towards Ratchada-Lat Phrao Intersection,13.80954,100.56756
+137,3-18,0.3,outbound,40.06,49.2,outbound|return,145,145 (3-18),False,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,From Ratchada-Lat Phrao Intersection towards Lat Phrao Intersection,13.8094,100.56754
+139,2-39,0.4,outbound,11.4,23.76,outbound|return,24,24 (2-39),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,4-33E,0.7,return,11.82,36.13,outbound|return,,ใหม่ (4-33E),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,2-50,0.8,outbound,23.15,23.43,outbound|return,178,178 (2-50),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,2-51,0.8,outbound,16.6,33.27,outbound|return,191,191 (2-51),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,1-12E,0.9,return,13.75,22.27,outbound|return,107,107 (1-12E),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,1-36,1.0,outbound,24.17,35.61,outbound|return,26,26 (1-36),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,3-47,1.1,outbound,15.02,23.86,outbound|return,136,136 ( 3-47),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,1-8,3.3,outbound,25.46,42.69,outbound|return,59,59 (1-8),False,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+139,1-14E,3.9,outbound,7.96,33.81,outbound|return,129,129 (1-14E),True,Footbridge in front of Horwang School on Phahon Yothin Road,From Ratchayothin Intersection  towards Lat Phrao Intersection,13.81817,100.56304
+141,2-20,0.1,return,10.56,39.57,outbound|return,134,134 (2-20),False,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,2-51,1.0,outbound,18.24,33.27,outbound|return,191,191 (2-51),False,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,2-53,1.7,loop_right,6.36,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,2-37,2.3,return,22.95,31.52,outbound|return,3,3 (2-37),False,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,1-19,4.8,return,6.36,46.66,outbound|return,510,510 (1-19),False,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,2-52,18.3,return,18.0,25.01,return,204,204 (2-52),False,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,A1,20.6,return,5.55,19.77,outbound|return,A1,A1,True,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,1-20E,20.7,return,6.36,46.65,outbound|return,510,510 (1-20E),True,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+141,A2,28.6,return,7.47,21.7,outbound|return,A2,A2,True,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,From Ratchawipha Interchange towards Lat Phrao Intersection,13.81825,100.55845
+150,3-24E,0.1,return,10.49,42.67,outbound|return,536,536 (3-24E),False,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,3-43,1.5,return,10.12,25.04,outbound|return,67,67 (3-43 ),False,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,2-10E,11.2,return,4.29,27.0,outbound|return,63,63 (2-10E),True,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,1-7E,13.6,return,10.29,43.21,outbound|return,59,59 (1-7E),False,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,2-24E,14.7,return,14.08,31.27,outbound|return,505,505 (2-24E),True,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,2-21E,15.0,return,2.5,30.38,outbound|return,166,166 (2-21E),True,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,2-31E,15.1,return,2.52,27.41,outbound|return,166,166 (2-31E),True,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+150,2-32E,16.2,return,8.46,23.98,outbound|return,,ใหม่ (2-32E),False,Footbridge near Samsenwittayalai School on Rama 6 Road,From Ari Samphan Intersection towards Pradiphat Intersection,13.78381,100.5346
+158,4-20,1.9,return,13.65,14.23,outbound|return,111,111 (4-20),False,Footbridge near Soi Charoen Nakhon 46 on Charoen Nakhon Road,From Charoen Nakhon Tai Intersection towards Buk Ka Lo Intersection,13.70981,100.49658
+169,1-34,1.2,return,4.7,16.23,outbound|return,543ก,543ก. (1-34),False,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,From Rama7 Bridge towards Wongsawang Intersection,13.81863,100.51776
+169,3-49,1.4,return,1.89,20.53,outbound|return,179,179 (3-49),False,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,From Rama7 Bridge towards Wongsawang Intersection,13.81863,100.51776
+169,2-7,3.4,outbound,1.56,19.15,outbound|return,50,50 (2-7),False,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,From Rama7 Bridge towards Wongsawang Intersection,13.81863,100.51776
+169,2-43,7.4,return,13.56,24.18,outbound|return,49,49 (2-43),False,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,From Rama7 Bridge towards Wongsawang Intersection,13.81863,100.51776
+170,2-53,0.3,loop_right,2.25,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.78402,100.54611
+170,4-60,0.4,outbound,41.64,48.97,outbound|return,509,509 (4-60),False,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.78402,100.54611
+170,4-33E,0.8,outbound,21.65,36.68,outbound|return,,ใหม่ (4-33E),False,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.78402,100.54611
+170,2-44,1.2,loop_right,11.78,20.61,loop_left|loop_right,54,54 (2-44),False,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.78402,100.54611
+170,1-19,1.8,return,2.25,46.66,outbound|return,510,510 (1-19),False,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.78402,100.54611
+170,1-20E,1.8,return,2.25,46.65,outbound|return,510,510 (1-20E),True,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.78402,100.54611
+176,2-53,0.0,loop_left,16.26,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,2-37,0.5,outbound,11.79,29.91,outbound|return,3,3 (2-37),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,3-47,0.6,outbound,17.17,23.86,outbound|return,136,136 ( 3-47),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,4-33E,0.9,return,13.98,36.13,outbound|return,,ใหม่ (4-33E),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,4-60,1.1,return,11.33,55.36,return,509,509 (4-60),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,3-18,1.3,outbound,42.53,49.2,outbound|return,145,145 (3-18),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,2-20,1.4,outbound,37.38,44.07,outbound|return,134,134 (2-20),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,A1,2.2,outbound,14.57,17.0,outbound|return,A1,A1,True,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,1-19,2.4,outbound,44.57,49.22,outbound|return,510,510 (1-19),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,1-20E,2.4,outbound,44.59,49.24,outbound|return,510,510 (1-20E),True,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,2-52,2.6,outbound,10.39,26.37,outbound|return,204,204 (2-52),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,1-36,13.5,outbound,26.34,35.61,outbound|return,26,26 (1-36),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+176,4-22E,13.7,outbound,25.8,32.51,outbound|return,138,138 (4-22E),True,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Lat Phrao Intersection towards Kamphaeng Phet Intersection,13.80161,100.55333
+177,1-36,0.4,return,8.56,35.14,outbound|return,26,26 (1-36),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,2-37,0.5,return,20.93,31.52,outbound|return,3,3 (2-37),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,4-60,0.7,return,8.58,55.36,return,509,509 (4-60),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,1-19,0.8,return,4.34,46.66,outbound|return,510,510 (1-19),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,1-20E,0.8,return,4.34,46.65,outbound|return,510,510 (1-20E),True,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,2-20,0.8,return,8.54,39.57,outbound|return,134,134 (2-20),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,4-33E,0.9,outbound,23.74,36.68,outbound|return,,ใหม่ (4-33E),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,3-47,1.2,return,8.56,25.67,outbound|return,136,136 ( 3-47),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,2-53,1.3,loop_right,4.34,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,2-52,1.4,outbound,7.63,26.37,outbound|return,204,204 (2-52),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,3-18,1.9,return,8.57,52.17,outbound|return,145,145 (3-18),False,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,4-22E,1.9,return,8.59,35.49,outbound|return,138,138 (4-22E),True,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+177,A1,3.5,return,3.54,19.77,outbound|return,A1,A1,True,Footbridge in front of Chatuchak Park on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.80162,100.553
+178,2-44,0.4,loop_left,10.47,20.49,loop_left|loop_right,54,54 (2-44),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Saphan Khwai Intersection towards Victory Monument,13.76938,100.54086
+178,2-53,1.1,loop_left,20.08,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Saphan Khwai Intersection towards Victory Monument,13.76938,100.54086
+178,4-33E,1.8,return,17.8,36.13,outbound|return,,ใหม่ (4-33E),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Saphan Khwai Intersection towards Victory Monument,13.76938,100.54086
+178,4-60,2.2,return,15.15,55.36,outbound|return,509,509 (4-60),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Saphan Khwai Intersection towards Victory Monument,13.76938,100.54086
+178,1-19,4.2,outbound,48.39,49.22,outbound|return,510,510 (1-19),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Saphan Khwai Intersection towards Victory Monument,13.76938,100.54086
+178,1-20E,4.2,outbound,48.41,49.24,outbound|return,510,510 (1-20E),True,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Saphan Khwai Intersection towards Victory Monument,13.76938,100.54086
+179,2-44,0.1,loop_right,10.05,20.61,loop_left|loop_right,54,54 (2-44),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.76937,100.5407
+179,4-33E,0.3,outbound,19.92,36.68,outbound|return,,ใหม่ (4-33E),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.76937,100.5407
+179,4-60,0.7,outbound,39.91,48.97,outbound|return,509,509 (4-60),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.76937,100.5407
+179,2-53,0.9,loop_right,0.52,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.76937,100.5407
+179,1-19,1.1,return,0.53,46.66,outbound|return,510,510 (1-19),False,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.76937,100.5407
+179,1-20E,1.1,return,0.52,46.65,outbound|return,510,510 (1-20E),True,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,From Victory Monument towards Saphan Khwai Intersection,13.76937,100.5407
+186,3-43,0.1,return,22.88,25.04,outbound|return,67,67 (3-43 ),False,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,3-12E,2.3,outbound,29.69,31.31,outbound|return,102,102 (3-12E),True,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,3-42,2.4,return,14.04,16.95,return,62,62 (3-42),False,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,3-20E,3.4,return,27.23,28.69,outbound|return,180,180 (3-20E),False,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,3-7E,22.4,outbound,28.5,42.98,outbound|return,25,25 (3-7E),False,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,3-17E,24.3,outbound,24.77,48.31,outbound|return,142,142 (3-17E),False,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,4-24E,26.9,return,11.84,35.39,outbound|return,141,141 (4-24E),True,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,4-33E,33.5,outbound,9.1,36.68,outbound,,ใหม่ (4-33E),False,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+186,4-22E,37.1,outbound,10.58,32.51,outbound|return,138,138 (4-22E),True,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,From Ratchada-Naradhiwas Intersection towards Sathu Pradit Intersection,13.69827,100.54035
+188,3-20E,0.6,return,25.35,28.69,outbound|return,180,180 (3-20E),False,Footbridge near Soi Rama 3 Soi68 on Rama 3 Road,From Na Ranong Intersection towards Nang Linchi Intersection,13.7031,100.54591
+188,3-12E,49.1,outbound,28.84,31.31,outbound|return,102,102 (3-12E),True,Footbridge near Soi Rama 3 Soi68 on Rama 3 Road,From Na Ranong Intersection towards Nang Linchi Intersection,13.7031,100.54591
+194,3-43,1.9,outbound,5.34,24.82,outbound|return,67,67 (3-43 ),False,Footbridge near Entrance to Soi Convent on  South Sathorn Road,From Sathon-Naradhiwas Intersection towards Witthayu Intersection,13.72369,100.53598
+194,3-51,2.9,loop_left,26.03,30.08,loop_left|loop_right,205,205 (3-51),False,Footbridge near Entrance to Soi Convent on  South Sathorn Road,From Sathon-Naradhiwas Intersection towards Witthayu Intersection,13.72369,100.53598
+194,3-40,3.1,outbound,8.12,27.54,outbound|return,22,22 (3-40),False,Footbridge near Entrance to Soi Convent on  South Sathorn Road,From Sathon-Naradhiwas Intersection towards Witthayu Intersection,13.72369,100.53598
+194,3-42,3.1,outbound,7.97,14.31,outbound|return,62,62 (3-42),False,Footbridge near Entrance to Soi Convent on  South Sathorn Road,From Sathon-Naradhiwas Intersection towards Witthayu Intersection,13.72369,100.53598
+196,3-51,1.1,loop_right,6.09,31.53,loop_left|loop_right,205,205 (3-51),False,Footbridge in front of Makro on Narathiwas Road,From Sathon-Naradhiwas Intersection towards Chan-Naradhiwas Intersection,13.70981,100.53647
+206,3-51,0.1,loop_left,23.32,30.08,loop_left|loop_right,205,205 (3-51),False,Footbridge near Soi Narathiwas 20 on Narathiwas Road,From Ratchada-Naradhiwas Intersection towards Chan-Naradhiwas Intersection,13.70545,100.53835
+206,3-42,41.6,outbound,4.61,14.31,outbound|return,62,62 (3-42),False,Footbridge near Soi Narathiwas 20 on Narathiwas Road,From Ratchada-Naradhiwas Intersection towards Chan-Naradhiwas Intersection,13.70545,100.53835
+211,1-54,0.0,return,7.07,33.02,outbound|return,514,514 (1-54),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,2-40,0.1,outbound,2.05,16.09,outbound|return,36,36 (2-40),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,2-45,0.2,return,13.17,30.14,outbound|return,73,73 (2-45),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,2-46,0.2,return,10.61,35.21,outbound|return,73,73 (2-46),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,2-47,0.2,return,18.33,21.79,outbound|return,117,117 (2-47),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,3-49,0.2,outbound,3.8,19.48,outbound|return,179,179 (3-49),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,3-30,0.5,outbound,17.82,32.57,outbound|return,206,206 (3-30),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,3-48,0.6,loop_right,23.93,24.37,loop_left|loop_right,137,137 (3-48 ),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,1-16,0.7,return,2.05,37.8,outbound|return,185,185 (1-16),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,2-53,0.7,loop_left,3.88,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,3-47,0.8,outbound,6.1,23.86,outbound|return,136,136 ( 3-47),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+211,2-44,2.3,loop_left,2.09,20.49,loop_left|loop_right,54,54 (2-44),False,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,From Rama 9 Intersection towards Thiam Ruam Mit Intersection,13.76174,100.56672
+212,3-48,3.9,loop_left,23.83,24.39,loop_left|loop_right,137,137 (3-48 ),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,3-47,6.6,return,18.82,25.67,outbound|return,136,136 ( 3-47),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,2-47,7.5,outbound,1.3,22.63,outbound|return,117,117 (2-47),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,2-53,8.0,loop_right,16.78,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,1-16,8.4,outbound,33.59,36.38,outbound|return,185,185 (1-16),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,2-44,8.8,loop_right,17.77,20.61,loop_left|loop_right,54,54 (2-44),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,3-30,9.0,return,13.87,32.54,outbound|return,206,206 (3-30),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,2-40,9.1,return,12.24,15.04,outbound|return,36,36 (2-40),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,2-46,9.2,outbound,24.26,31.76,outbound|return,73,73 (2-46),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,3-49,9.2,return,14.95,20.53,outbound|return,179,179 (3-49),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,2-45,9.3,outbound,14.41,27.05,outbound|return,73,73 (2-45),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+212,1-54,9.5,outbound,25.32,33.38,outbound|return,514,514 (1-54),False,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Rama 9 Intersection,13.76772,100.57165
+215,3-48,0.0,loop_right,0.99,24.37,loop_left|loop_right,137,137 (3-48 ),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,3-47,0.2,outbound,7.55,23.86,outbound|return,136,136 ( 3-47),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,3-30,1.5,outbound,19.26,32.57,outbound|return,206,206 (3-30),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,2-40,1.6,outbound,3.5,16.09,outbound|return,36,36 (2-40),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,2-44,1.6,loop_left,3.53,20.49,loop_left|loop_right,54,54 (2-44),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,2-46,1.6,return,12.05,35.21,outbound|return,73,73 (2-46),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,3-49,1.6,outbound,5.25,19.48,outbound|return,179,179 (3-49),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,1-54,1.7,return,8.51,33.02,outbound|return,514,514 (1-54),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,2-53,1.9,loop_left,5.33,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+215,1-16,2.5,return,3.49,37.8,outbound|return,185,185 (1-16),False,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,From Thiam Ruam Mit Intersection towards Huai Khwang Intersection,13.77275,100.57328
+219,3-47,1.2,return,17.19,25.67,outbound|return,136,136 ( 3-47),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,1-16,1.9,outbound,31.97,36.38,outbound|return,185,185 (1-16),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,3-30,2.0,return,12.25,32.54,outbound|return,206,206 (3-30),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,3-49,2.2,return,13.32,20.53,outbound|return,179,179 (3-49),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,2-46,2.3,outbound,22.63,31.76,outbound|return,73,73 (2-46),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,2-53,2.4,loop_right,15.15,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,3-38,2.7,return,16.87,29.95,outbound|return,13,13 (3-38),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,1-54,4.0,outbound,23.7,33.38,outbound|return,514,514 (1-54),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+219,3-48,6.2,loop_left,22.2,24.39,loop_left|loop_right,137,137 (3-48 ),False,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,From Ratchada-Sutthisan Intersection towards Huai Khwang Intersection,13.78194,100.57389
+224,3-47,1.4,return,13.51,25.67,outbound|return,136,136 ( 3-47),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81524,100.57553
+224,2-53,1.6,loop_right,11.46,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81524,100.57553
+224,1-16,1.7,outbound,28.28,36.38,outbound|return,185,185 (1-16),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81524,100.57553
+224,2-51,1.8,return,21.01,33.88,outbound|return,191,191 (2-51),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81524,100.57553
+224,3-49,1.8,return,9.63,20.53,outbound|return,179,179 (3-49),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81524,100.57553
+224,3-30,1.9,return,8.56,32.54,outbound|return,206,206 (3-30),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchayothin Intersection towards Ratchada-Lat Phrao Intersection,13.81524,100.57553
+225,3-30,1.6,outbound,23.98,32.57,outbound|return,206,206 (3-30),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81523,100.57533
+225,2-53,1.7,loop_left,10.03,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81523,100.57533
+225,2-51,1.8,outbound,13.84,33.27,outbound|return,191,191 (2-51),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81523,100.57533
+225,3-49,2.0,outbound,9.95,19.48,outbound|return,179,179 (3-49),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81523,100.57533
+225,1-16,2.6,return,8.2,37.8,outbound|return,185,185 (1-16),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81523,100.57533
+225,3-47,3.7,outbound,12.25,23.86,outbound|return,136,136 ( 3-47),False,Footbridge near The Criminal Court on  Ratchadaphisek Road,From Ratchada-Lat Phrao Intersection towards Ratchayothin Intersection,13.81523,100.57533
+228,3-41,10.4,outbound,9.28,13.6,outbound,47,47 ( 3-41 ),False,In front of Klang Hospital on Luang Road,From Klang Hospital  towards Worachak Intersection,13.74709,100.50944
+228,4-9,10.5,return,6.27,22.43,return,37,37 (4-9),False,In front of Klang Hospital on Luang Road,From Klang Hospital  towards Worachak Intersection,13.74709,100.50944
+228,4-2,10.9,loop_left,14.34,29.69,loop_left,15,15 (4-2),False,In front of Klang Hospital on Luang Road,From Klang Hospital  towards Worachak Intersection,13.74709,100.50944
+228,2-43,11.1,return,1.64,24.18,outbound|return,49,49 (2-43),False,In front of Klang Hospital on Luang Road,From Klang Hospital  towards Worachak Intersection,13.74709,100.50944
+230,2-14,1.5,outbound,14.02,21.41,outbound|return,70,70 (2-14),False,Entrance to Soi Ranong 2 on Rama 5 Road,From Saphan Daeng Intersection towards Gesagomon Intersection,13.78793,100.52695
+230,2-7,4.0,outbound,9.47,19.15,outbound|return,50,50 (2-7),False,Entrance to Soi Ranong 2 on Rama 5 Road,From Saphan Daeng Intersection towards Gesagomon Intersection,13.78793,100.52695
+233,2-14,0.8,return,4.66,22.15,outbound|return,70,70 (2-14),False,Opposite Chitralada Palace on Rama 5 Road,From Ratchawithi Intersection towards Wat Benchamabophit Intersection,13.76967,100.51695
+239,2-40,0.6,outbound,12.48,16.09,outbound|return,36,36 (2-40),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,3-41,0.6,return,9.95,15.92,outbound|return,47,47 ( 3-41 ),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,4-9,0.6,return,2.47,22.43,return,37,37 (4-9),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,4-24E,0.7,return,2.48,35.39,return,141,141 (4-24E),True,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,1-40,0.8,outbound,20.87,25.04,outbound|return,93,93 (1-40),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,2-7,1.5,outbound,16.42,19.15,outbound|return,50,50 (2-7),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,4-7E,1.8,return,2.48,27.21,return,21E,21E (4-7E),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+239,2-46,12.4,return,3.44,35.21,return,73,73 (2-46),False,Footbridge near Triamudomsuksa School on Phayathai Road,From Pathum Wan Intersection towards Samyan Intersection,13.73985,100.52987
+250,1-40,5.7,outbound,15.87,25.04,outbound|return,93,93 (1-40),False,Footbridge near Soi Phetchaburi 38 on Phetchaburi Road,From Prompan Intersection towards Asok-Phetchaburi Intersection,13.74854,100.56598
+250,3-30,5.8,outbound,16.06,32.57,outbound|return,206,206 (3-30),False,Footbridge near Soi Phetchaburi 38 on Phetchaburi Road,From Prompan Intersection towards Asok-Phetchaburi Intersection,13.74854,100.56598
+250,3-46,5.8,outbound,9.21,17.09,outbound|return,72,72 (3-46),False,Footbridge near Soi Phetchaburi 38 on Phetchaburi Road,From Prompan Intersection towards Asok-Phetchaburi Intersection,13.74854,100.56598
+250,3-5,5.9,outbound,22.56,29.87,outbound|return,23,23 (3-5),False,Footbridge near Soi Phetchaburi 38 on Phetchaburi Road,From Prompan Intersection towards Asok-Phetchaburi Intersection,13.74854,100.56598
+251,1-54,1.7,outbound,28.94,33.38,outbound|return,514,514 (1-54),False,Footbridge near Dishongsaram Temple on Phetchaburi Road,From Intersection under Phetchaburi Expy towards Mit Samphan Intersection,13.74985,100.55148
+251,3-5,2.0,outbound,24.14,29.87,outbound|return,23,23 (3-5),False,Footbridge near Dishongsaram Temple on Phetchaburi Road,From Intersection under Phetchaburi Expy towards Mit Samphan Intersection,13.74985,100.55148
+251,1-40,2.9,outbound,17.45,25.04,outbound|return,93,93 (1-40),False,Footbridge near Dishongsaram Temple on Phetchaburi Road,From Intersection under Phetchaburi Expy towards Mit Samphan Intersection,13.74985,100.55148
+251,3-42,3.0,return,3.5,16.95,return,62,62 (3-42),False,Footbridge near Dishongsaram Temple on Phetchaburi Road,From Intersection under Phetchaburi Expy towards Mit Samphan Intersection,13.74985,100.55148
+251,3-46,3.1,outbound,10.79,17.09,outbound|return,72,72 (3-46),False,Footbridge near Dishongsaram Temple on Phetchaburi Road,From Intersection under Phetchaburi Expy towards Mit Samphan Intersection,13.74985,100.55148
+256,1-40,0.1,outbound,18.26,25.04,outbound|return,93,93 (1-40),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,3-4E,0.1,outbound,28.97,33.89,outbound|return,23,23 ( 3-4E),True,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,3-42,0.2,outbound,12.05,14.31,outbound|return,62,62 (3-42),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,3-46,0.2,outbound,11.6,17.09,outbound|return,72,72 (3-46),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,3-5,0.2,outbound,24.95,29.87,outbound|return,23,23 (3-5),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,3-22E,0.4,return,26.61,45.58,outbound|return,511,511 (3-22E),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,3-24E,1.3,outbound,26.53,38.79,outbound|return,536,536 (3-24E),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,4-14,1.6,outbound,27.57,27.76,outbound|return,76,76 (4-14),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+256,1-54,1.7,return,3.52,33.02,outbound|return,514,514 (1-54),False,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,From Pratu Nam Intersection towards Intersection under Phetchaburi Expy,13.74953,100.54403
+277,3-24E,19.0,outbound,28.78,38.79,outbound|return,536,536 (3-24E),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,4-33E,21.8,return,18.4,36.13,outbound|return,,ใหม่ (4-33E),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,1-8,22.1,outbound,33.04,42.69,outbound|return,59,59 (1-8),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,2-10E,22.6,outbound,28.82,31.64,outbound|return,63,63 (2-10E),True,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,4-60,22.6,return,15.76,55.36,outbound|return,509,509 (4-60),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,1-19,23.0,outbound,49.0,49.22,outbound|return,510,510 (1-19),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,1-20E,23.0,outbound,49.01,49.24,outbound|return,510,510 (1-20E),True,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,2-39,23.0,return,4.88,24.12,outbound|return,24,24 (2-39),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,1-7E,23.1,outbound,41.5,47.54,outbound|return,59,59 (1-7E),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,A2,23.1,outbound,19.98,20.3,outbound|return,A2,A2,True,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,3-42,23.2,outbound,14.3,14.31,outbound|return,62,62 (3-42),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,2-44,23.3,loop_left,11.08,20.49,loop_left|loop_right,54,54 (2-44),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,4-69,23.3,return,7.82,42.08,outbound|return,,ใหม่ (4-69),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,2-40,23.4,outbound,9.54,16.09,outbound|return,36,36 (2-40),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,1-50,23.8,outbound,31.73,32.05,outbound|return,168,168 (1-50 ),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,2-41,24.0,outbound,29.56,29.89,outbound|return,36ก,36ก. (2-41),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+277,2-53,24.3,loop_right,21.52,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near Soi Rang Nam on Phayathai Road,From Victory Monument,13.76429,100.53867
+301,2-2,0.5,return,10.2,30.55,return,16,16 (2-2),False,Aoo Tong Nok Intersection,Towards Kanruean Intersection,13.77215,100.50944
+301,2-43,0.5,return,5.95,24.18,return,49,49 (2-43),False,Aoo Tong Nok Intersection,Towards Kanruean Intersection,13.77215,100.50944
+301,2-5,0.8,return,6.19,28.73,return,32,32 (2-5),False,Aoo Tong Nok Intersection,Towards Kanruean Intersection,13.77215,100.50944
+301,2-37,1.5,return,12.21,31.52,return,3,3 (2-37),False,Aoo Tong Nok Intersection,Towards Kanruean Intersection,13.77215,100.50944
+332,2-7,1.1,outbound,10.53,19.15,outbound|return,50,50 (2-7),False,Rat Cha Wat Intersection,Towards Phi Chai Intersection,13.77951,100.52231
+363,2-7,3.0,return,9.24,20.74,outbound|return,50,50 (2-7),False,Khatdusit Intersection,From Ratchawithi Intersection,13.77652,100.52067
+363,2-14,3.4,return,5.53,22.15,outbound|return,70,70 (2-14),False,Khatdusit Intersection,From Ratchawithi Intersection,13.77652,100.52067
+370,2-9,1.6,loop_right,3.47,16.35,loop_left|loop_right,53,53 (2-9),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,4-35,1.6,loop_right,26.3,26.52,loop_left|loop_right,,ใหม่ (4-35),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,4-69,1.7,outbound,23.88,33.98,outbound|return,,ใหม่ (4-69),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,2-37,1.9,outbound,19.9,29.91,outbound|return,3,3 (2-37),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,2-43,2.9,return,4.9,24.18,outbound|return,49,49 (2-43),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,2-5,3.6,return,5.14,28.73,outbound|return,32,32 (2-5),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,2-25,4.2,return,0.23,32.18,outbound|return,516,516 (2-25),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,3-4E,45.2,return,0.18,34.64,outbound|return,23,23 ( 3-4E),True,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,3-5,46.5,return,0.18,30.65,outbound|return,23,23 (3-5),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+370,2-2,47.6,return,9.06,30.55,outbound|return,16,16 (2-2),False,Thewet Intersection,Towards Pracha Kasem Intersection,13.76962,100.50368
+371,2-9,3.4,loop_right,3.49,16.35,loop_left|loop_right,53,53 (2-9),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,4-35,17.0,loop_left,0.22,27.03,loop_left|loop_right,,ใหม่ (4-35),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,2-5,17.1,outbound,21.22,25.79,outbound|return,32,32 (2-5),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,4-69,17.2,return,12.41,42.08,outbound|return,,ใหม่ (4-69),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,2-25,17.6,return,0.22,32.18,outbound|return,516,516 (2-25),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,2-43,17.8,outbound,18.2,23.89,outbound|return,49,49 (2-43),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,2-37,19.3,return,11.17,31.52,outbound|return,3,3 (2-37),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,3-5,41.4,return,0.2,30.65,outbound|return,23,23 (3-5),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,3-4E,41.5,return,0.19,34.64,outbound|return,23,23 ( 3-4E),True,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+371,2-2,43.1,return,9.08,30.55,outbound|return,16,16 (2-2),False,Thewet Intersection,Towards Makkhawan Intersection,13.76951,100.50385
+411,2-9,0.0,loop_right,1.06,16.35,loop_left|loop_right,53,53 (2-9),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,4-2,0.2,loop_right,8.69,26.27,loop_left|loop_right,15,15 (4-2),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,4-69,0.2,outbound,21.47,33.98,outbound,,ใหม่ (4-69),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,2-5,0.6,return,2.73,28.73,return,32,32 (2-5),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,4-35,0.7,loop_right,24.85,26.52,loop_right,,ใหม่ (4-35),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,1-8,0.9,return,1.06,43.11,return,59,59 (1-8),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,1-7E,1.3,return,1.07,43.21,return,59,59 (1-7E),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,3-41,1.3,return,3.56,15.92,return,47,47 ( 3-41 ),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+411,2-37,1.8,return,8.76,31.52,return,3,3 (2-37),False,Phra Athit Road,Phra Athit Road,13.76318,100.4949
+412,4-69,0.0,outbound,21.48,33.98,outbound,,ใหม่ (4-69),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,4-2,0.1,loop_right,8.69,26.27,loop_left|loop_right,15,15 (4-2),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,2-9,0.2,loop_right,1.07,16.35,loop_left|loop_right,53,53 (2-9),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,2-5,0.7,return,2.74,28.73,return,32,32 (2-5),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,4-35,0.9,loop_right,24.85,26.52,loop_right,,ใหม่ (4-35),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,1-8,1.0,return,1.07,43.11,return,59,59 (1-8),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,1-7E,1.5,return,1.07,43.21,return,59,59 (1-7E),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,3-41,1.5,return,3.56,15.92,return,47,47 ( 3-41 ),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+412,2-37,2.0,return,8.76,31.52,return,3,3 (2-37),False,Phra Athit Road,Phra Athit Road,13.76319,100.49491
+414,2-45,0.6,return,0.0,30.14,outbound|return,73,73 (2-45),False,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),13.74018,100.49792
+414,2-37,1.9,return,5.52,31.52,outbound|return,3,3 (2-37),False,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),13.74018,100.49792
+414,2-9,36.0,loop_right,13.4,16.35,loop_right,53,53 (2-9),False,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),13.74018,100.49792
+432,3-43,4.7,outbound,8.03,24.82,outbound|return,67,67 (3-43 ),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,2-24E,5.5,return,7.06,31.27,outbound|return,505,505 (2-24E),True,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,2-7,5.7,return,2.92,20.74,outbound|return,50,50 (2-7),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,3-41,5.8,outbound,5.09,13.6,outbound|return,47,47 ( 3-41 ),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,3-9E,13.4,return,0.13,27.32,outbound|return,45,45 (3-9E),True,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,2-40,20.1,outbound,13.29,16.09,outbound|return,36,36 (2-40),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,4-9,22.4,return,3.27,22.43,outbound|return,37,37 (4-9),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,1-40,28.3,outbound,21.67,25.04,outbound|return,93,93 (1-40),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,4-7E,42.5,return,3.28,27.21,return,21E,21E (4-7E),False,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+432,4-24E,42.6,return,3.29,35.39,return,141,141 (4-24E),True,Pathum Wan  Intersection,From Ratchathewi Intersection,13.73258,100.52896
+500,3-38,1.3,outbound,6.26,30.05,outbound|return,13,13 (3-38),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,1-54,2.0,return,3.18,33.02,outbound|return,514,514 (1-54),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,2-44,2.1,loop_left,14.94,20.49,loop_left|loop_right,54,54 (2-44),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,2-46,2.4,return,5.8,35.21,outbound|return,73,73 (2-46),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,1-40,2.6,return,4.74,23.77,outbound|return,93,93 (1-40),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,2-39,2.6,return,2.97,24.12,outbound|return,24,24 (2-39),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,2-45,2.7,return,8.36,30.14,outbound|return,73,73 (2-45),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,3-46,2.9,outbound,11.95,17.09,outbound|return,72,72 (3-46),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,3-24E,3.5,outbound,26.87,38.79,outbound|return,536,536 (3-24E),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,2-52,4.6,return,5.28,25.01,outbound|return,204,204 (2-52),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,3-4E,5.1,return,5.07,34.64,outbound|return,23,23 ( 3-4E),True,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,4-35,5.2,loop_right,4.58,26.52,loop_left|loop_right,,ใหม่ (4-35),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,3-22E,5.4,return,26.94,45.58,outbound|return,511,511 (3-22E),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,3-5,5.8,return,5.07,30.65,outbound|return,23,23 (3-5),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,3-42,12.0,outbound,12.39,14.31,outbound|return,62,62 (3-42),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,2-10E,20.9,outbound,31.29,31.64,outbound,63,63 (2-10E),True,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,4-42,22.7,return,0.46,24.12,return,79,79 (4-42),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+500,4-14,37.1,return,0.12,27.61,outbound|return,76,76 (4-14),False,Pra Tu Num Intersection,Towards Ratchaprasong Intersection,13.75001,100.54103
+529,4-42,8.6,outbound,4.62,27.48,outbound|return,79,79 (4-42),False,Henri Dunant Intersection,From Sala Daeng Intersection,13.78462,100.39461
+529,4-69,9.2,outbound,3.67,33.98,outbound|return,,ใหม่ (4-69),False,Henri Dunant Intersection,From Sala Daeng Intersection,13.78462,100.39461
+529,4-64,10.2,outbound,36.19,49.54,outbound|return,556,556 (4-64),False,Henri Dunant Intersection,From Sala Daeng Intersection,13.78462,100.39461
+529,4-5,15.5,outbound,0.8,29.74,outbound|return,101,101 (4-5),False,Henri Dunant Intersection,From Sala Daeng Intersection,13.78462,100.39461
+529,4-57,17.3,loop_left,0.75,44.5,loop_left|loop_right,,ใหม่ (4-57),False,Henri Dunant Intersection,From Sala Daeng Intersection,13.78462,100.39461
+542,3-38,5.5,return,25.82,29.95,return,13,13 (3-38),False,Chit Lom Intersection,From Phloen Chit Intersection,13.73428,100.54219
+542,2-28,6.5,return,1.06,45.46,return,,ใหม่ (2-28),False,Chit Lom Intersection,From Phloen Chit Intersection,13.73428,100.54219
+542,2-7,7.1,return,1.06,20.74,return,50,50 (2-7),False,Chit Lom Intersection,From Phloen Chit Intersection,13.73428,100.54219
+542,1-54,8.4,return,1.03,33.02,return,514,514 (1-54),False,Chit Lom Intersection,From Phloen Chit Intersection,13.73428,100.54219
+546,4-60,6.2,return,19.86,55.36,outbound|return,509,509 (4-60),False,Panichayakarn junction,0,13.76319,100.51342
+546,3-4E,8.2,outbound,32.68,33.89,outbound|return,23,23 ( 3-4E),True,Panichayakarn junction,0,13.76319,100.51342
+546,4-35,8.2,loop_left,25.82,27.03,loop_left|loop_right,,ใหม่ (4-35),False,Panichayakarn junction,0,13.76319,100.51342
+546,3-5,8.7,outbound,28.66,29.87,outbound|return,23,23 (3-5),False,Panichayakarn junction,0,13.76319,100.51342
+546,2-32E,9.2,outbound,20.01,23.3,outbound|return,,ใหม่ (2-32E),False,Panichayakarn junction,0,13.76319,100.51342
+546,2-2,9.6,return,7.68,30.55,outbound|return,16,16 (2-2),False,Panichayakarn junction,0,13.76319,100.51342
+556,2-37,0.5,return,13.54,31.52,outbound|return,3,3 (2-37),False,Vajira Intersection,From Krung Thon Bridge (See Yellow),13.78123,100.50988
+556,2-5,1.5,return,7.52,28.73,outbound|return,32,32 (2-5),False,Vajira Intersection,From Krung Thon Bridge (See Yellow),13.78123,100.50988
+556,2-43,2.6,return,7.27,24.18,return,49,49 (2-43),False,Vajira Intersection,From Krung Thon Bridge (See Yellow),13.78123,100.50988
+556,2-2,4.8,return,11.52,30.55,outbound|return,16,16 (2-2),False,Vajira Intersection,From Krung Thon Bridge (See Yellow),13.78123,100.50988
+569,2-14,3.6,return,2.83,22.15,outbound|return,70,70 (2-14),False,Jor Por Ror  Intersection,Jor Por Ror  Intersection,13.75996,100.50763
+569,2-43,3.6,return,3.41,24.18,outbound|return,49,49 (2-43),False,Jor Por Ror  Intersection,Jor Por Ror  Intersection,13.75996,100.50763
+569,4-60,3.8,outbound,34.22,48.97,outbound|return,509,509 (4-60),False,Jor Por Ror  Intersection,Jor Por Ror  Intersection,13.75996,100.50763
+569,2-32E,4.4,return,2.83,23.98,outbound|return,,ใหม่ (2-32E),False,Jor Por Ror  Intersection,Jor Por Ror  Intersection,13.75996,100.50763
+569,1-8,4.5,return,3.76,43.11,outbound|return,59,59 (1-8),False,Jor Por Ror  Intersection,Jor Por Ror  Intersection,13.75996,100.50763
+572,4-64,14.7,outbound,43.58,49.54,outbound|return,556,556 (4-64),False,Jor Por Ror  Intersection,,13.78583,100.46178
+572,3-22E,14.8,return,37.29,45.58,outbound|return,511,511 (3-22E),False,Jor Por Ror  Intersection,,13.78583,100.46178
+572,2-25,15.1,outbound,27.48,35.36,outbound|return,516,516 (2-25),False,Jor Por Ror  Intersection,,13.78583,100.46178
+576,2-37,0.6,return,9.2,31.52,outbound|return,3,3 (2-37),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,4-69,1.0,return,13.43,42.08,outbound|return,,ใหม่ (4-69),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,4-2,1.1,loop_left,17.47,29.69,loop_left|loop_right,15,15 (4-2),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,2-5,1.6,return,3.18,28.73,outbound|return,32,32 (2-5),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,3-41,1.6,return,4.0,15.92,return,47,47 ( 3-41 ),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,2-25,1.8,return,1.24,32.18,outbound|return,516,516 (2-25),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,2-9,1.9,loop_left,10.95,12.51,loop_left|loop_right,53,53 (2-9),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,4-35,3.2,loop_left,1.24,27.03,loop_left|loop_right,,ใหม่ (4-35),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,1-8,4.5,return,1.5,43.11,return,59,59 (1-8),False,Bang Lamphu Intersection,0,13.76216,100.4983
+576,1-7E,4.8,return,1.51,43.21,return,59,59 (1-7E),False,Bang Lamphu Intersection,0,13.76216,100.4983
+595,4-9,1.4,return,8.98,22.43,outbound|return,37,37 (4-9),False,Ban Khaek Juncion,"IsaraPhap Road, From PhoSamTon Intersection",13.73075,100.49476
+595,2-37,3.6,outbound,27.37,29.91,outbound|return,3,3 (2-37),False,Ban Khaek Juncion,"IsaraPhap Road, From PhoSamTon Intersection",13.73075,100.49476
+595,4-2,3.6,loop_left,24.79,29.69,loop_left|loop_right,15,15 (4-2),False,Ban Khaek Juncion,"IsaraPhap Road, From PhoSamTon Intersection",13.73075,100.49476
+595,4-6,3.6,return,4.35,25.05,outbound|return,21,21 (4-6),False,Ban Khaek Juncion,"IsaraPhap Road, From PhoSamTon Intersection",13.73075,100.49476
+599,4-2,0.4,loop_right,19.14,26.27,loop_left|loop_right,15,15 (4-2),False,Surasak Intersection,Towards Sathon-Surasak Intersection,13.72309,100.51926
+599,4-35,0.6,loop_right,8.94,26.52,loop_left|loop_right,,ใหม่ (4-35),False,Surasak Intersection,Towards Sathon-Surasak Intersection,13.72309,100.51926
+599,2-24E,0.7,outbound,29.5,34.84,outbound|return,505,505 (2-24E),True,Surasak Intersection,Towards Sathon-Surasak Intersection,13.72309,100.51926
+599,4-14,1.8,return,4.44,27.61,outbound|return,76,76 (4-14),False,Surasak Intersection,Towards Sathon-Surasak Intersection,13.72309,100.51926
+599,2-28,2.1,return,4.03,45.46,outbound|return,,ใหม่ (2-28),False,Surasak Intersection,Towards Sathon-Surasak Intersection,13.72309,100.51926
+603,2-24E,0.2,outbound,28.5,34.84,outbound|return,505,505 (2-24E),True,Silom-Naradhiwas Intersection,From Surasak Intersection,13.7262,100.52797
+603,4-14,1.4,return,3.44,27.61,outbound|return,76,76 (4-14),False,Silom-Naradhiwas Intersection,From Surasak Intersection,13.7262,100.52797
+603,2-28,1.5,return,3.02,45.46,outbound|return,,ใหม่ (2-28),False,Silom-Naradhiwas Intersection,From Surasak Intersection,13.7262,100.52797
+603,4-35,1.5,loop_right,7.93,26.52,loop_left|loop_right,,ใหม่ (4-35),False,Silom-Naradhiwas Intersection,From Surasak Intersection,13.7262,100.52797
+603,4-2,1.8,loop_right,18.14,26.27,loop_left|loop_right,15,15 (4-2),False,Silom-Naradhiwas Intersection,From Surasak Intersection,13.7262,100.52797
+603,4-7E,3.9,outbound,22.69,24.86,outbound|return,21E,21E (4-7E),False,Silom-Naradhiwas Intersection,From Surasak Intersection,13.7262,100.52797
+604,4-14,3.5,outbound,22.54,27.76,outbound|return,76,76 (4-14),False,Silom-Naradhiwas Intersection,Towards Sathon-Naradhiwas Intersection,13.72629,100.52776
+604,4-35,3.8,loop_left,19.13,27.03,loop_left|loop_right,,ใหม่ (4-35),False,Silom-Naradhiwas Intersection,Towards Sathon-Naradhiwas Intersection,13.72629,100.52776
+604,4-2,3.9,loop_left,7.9,29.69,loop_left|loop_right,15,15 (4-2),False,Silom-Naradhiwas Intersection,Towards Sathon-Naradhiwas Intersection,13.72629,100.52776
+604,2-28,4.3,outbound,37.87,39.98,outbound|return,,ใหม่ (2-28),False,Silom-Naradhiwas Intersection,Towards Sathon-Naradhiwas Intersection,13.72629,100.52776
+604,2-24E,4.4,return,5.18,31.27,outbound|return,505,505 (2-24E),True,Silom-Naradhiwas Intersection,Towards Sathon-Naradhiwas Intersection,13.72629,100.52776
+604,4-7E,12.6,outbound,22.71,24.86,outbound|return,21E,21E (4-7E),False,Silom-Naradhiwas Intersection,Towards Sathon-Naradhiwas Intersection,13.72629,100.52776
+619,4-24E,3.7,outbound,31.1,31.43,outbound|return,141,141 (4-24E),True,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,2-2,4.9,return,2.46,30.55,outbound|return,16,16 (2-2),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,4-9,5.0,outbound,19.6,19.93,outbound,37,37 (4-9),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,2-7,5.7,outbound,17.72,19.15,outbound|return,50,50 (2-7),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,4-7E,6.0,outbound,24.54,24.86,outbound|return,21E,21E (4-7E),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,1-40,7.1,outbound,22.2,25.04,outbound,93,93 (1-40),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,3-41,7.1,return,11.25,15.92,outbound|return,47,47 ( 3-41 ),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,3-9E,7.2,return,5.1,27.32,outbound|return,45,45 (3-9E),True,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,2-24E,7.3,outbound,27.1,34.84,outbound|return,505,505 (2-24E),True,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,3-43,16.3,return,17.37,25.04,outbound|return,67,67 (3-43 ),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+619,2-39,18.9,return,0.31,24.12,return,24,24 (2-39),False,Pathum Wan  Intersection,Pathum Wan  Intersection,13.73104,100.53356
+630,2-7,1.5,outbound,10.05,19.15,outbound|return,50,50 (2-7),False,Gesagomon Intersection,Towards Saphan Daeng Intersection,13.78334,100.5244
+630,2-14,1.8,outbound,14.61,21.41,outbound|return,70,70 (2-14),False,Gesagomon Intersection,Towards Saphan Daeng Intersection,13.78334,100.5244
+913,2-9,0.8,loop_left,4.24,12.51,loop_left|loop_right,53,53 (2-9),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,3-7E,1.1,return,1.32,40.15,outbound|return,25,25 (3-7E),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,2-43,1.4,outbound,21.48,23.89,outbound,49,49 (2-43),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,4-9,1.4,outbound,15.67,19.93,outbound|return,37,37 (4-9),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,2-45,1.7,return,2.1,30.14,outbound|return,73,73 (2-45),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,4-6,2.0,return,2.24,25.05,outbound|return,21,21 (4-6),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,1-53,3.0,return,2.34,29.61,outbound|return,501,501 (1-53),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+913,4-2,5.0,loop_left,22.67,29.69,loop_left,15,15 (4-2),False,connect BMAcctv,connect BMAcctv,13.74563,100.50571
+915,4-20,1.4,outbound,5.39,14.23,outbound|return,111,111 (4-20),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+915,4-35,2.6,loop_right,14.46,26.52,loop_left|loop_right,,ใหม่ (4-35),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+915,4-4,33.4,outbound,28.14,30.0,outbound|return,20,20 (4-4),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+915,2-37,33.8,return,3.39,31.52,outbound|return,3,3 (2-37),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+915,4-9,33.9,outbound,12.75,19.93,outbound|return,37,37 (4-9),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+915,4-2,34.0,loop_right,2.22,26.27,loop_left|loop_right,15,15 (4-2),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+915,4-6,34.4,outbound,20.14,25.08,outbound|return,21,21 (4-6),False,connect BMAcctv,connect BMAcctv,13.72639,100.49213
+938,3-48,3.2,loop_right,18.67,24.37,loop_left|loop_right,137,137 (3-48 ),False,connect BMAcctv,connect BMAcctv,13.74761,100.60591
+938,1-53,3.6,outbound,12.35,31.24,outbound|return,501,501 (1-53),False,connect BMAcctv,connect BMAcctv,13.74761,100.60591
+938,1-50,3.8,outbound,23.92,32.05,outbound|return,168,168 (1-50 ),False,connect BMAcctv,connect BMAcctv,13.74761,100.60591
+938,3-40,4.1,return,6.07,24.82,outbound|return,22,22 (3-40),False,connect BMAcctv,connect BMAcctv,13.74761,100.60591
+939,1-50,21.7,return,10.4,31.82,outbound|return,168,168 (1-50 ),False,connect BMAcctv,connect BMAcctv,13.76061,100.62467
+939,3-48,22.8,loop_left,8.29,24.39,loop_left|loop_right,137,137 (3-48 ),False,connect BMAcctv,connect BMAcctv,13.76061,100.62467
+939,1-53,23.0,return,20.31,29.61,outbound|return,501,501 (1-53),False,connect BMAcctv,connect BMAcctv,13.76061,100.62467
+939,1-29,23.1,outbound,1.05,24.31,outbound|return,95,95 (1-29),False,connect BMAcctv,connect BMAcctv,13.76061,100.62467
+939,2-41,23.1,return,16.83,32.07,outbound|return,36ก,36ก. (2-41),False,connect BMAcctv,connect BMAcctv,13.76061,100.62467
+939,3-40,23.4,outbound,21.7,27.54,outbound|return,22,22 (3-40),False,connect BMAcctv,connect BMAcctv,13.76061,100.62467
+1028,2-14,0.3,outbound,13.33,21.41,outbound|return,70,70 (2-14),False,Red Bridge Intersection,Red Bridge Intersection,13.79343,100.52996
+1028,3-43,0.3,outbound,16.61,24.82,outbound|return,67,67 (3-43 ),False,Red Bridge Intersection,Red Bridge Intersection,13.79343,100.52996
+1028,2-7,0.4,outbound,8.78,19.15,outbound|return,50,50 (2-7),False,Red Bridge Intersection,Red Bridge Intersection,13.79343,100.52996
+1028,2-47,2.1,return,7.97,21.79,outbound|return,117,117 (2-47),False,Red Bridge Intersection,Red Bridge Intersection,13.79343,100.52996
+1028,2-37,3.0,outbound,15.25,29.91,outbound|return,3,3 (2-37),False,Red Bridge Intersection,Red Bridge Intersection,13.79343,100.52996
+1039,4-2,2.9,loop_right,11.54,26.27,loop_left|loop_right,15,15 (4-2),False,Near the police box on Rama 4 Road (Inbound),From Silom-Naradhiwas Intersection towards Sathon-Naradhiwas Intersection,13.75485,100.50949
+1039,4-6,3.9,return,1.13,25.05,outbound|return,21,21 (4-6),False,Near the police box on Rama 4 Road (Inbound),From Silom-Naradhiwas Intersection towards Sathon-Naradhiwas Intersection,13.75485,100.50949
+1039,2-43,4.1,outbound,20.37,23.89,outbound|return,49,49 (2-43),False,Near the police box on Rama 4 Road (Inbound),From Silom-Naradhiwas Intersection towards Sathon-Naradhiwas Intersection,13.75485,100.50949
+1039,3-41,4.7,return,6.42,15.92,outbound|return,47,47 ( 3-41 ),False,Near the police box on Rama 4 Road (Inbound),From Silom-Naradhiwas Intersection towards Sathon-Naradhiwas Intersection,13.75485,100.50949
+1060,2-43,40.3,return,0.57,24.18,outbound|return,49,49 (2-43),False,"In front of Sai Panya School, Krung Kasem Road",from Rama 1 Road,13.74295,100.51573
+1063,2-14,3.2,outbound,17.45,21.41,outbound|return,70,70 (2-14),False,Opposite Chitralada Palace,From Wat Benchamabophit,13.76964,100.51698
+1070,A1,0.1,return,4.41,19.77,outbound|return,A1,A1,True,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,2-37,0.2,return,21.81,31.52,outbound|return,3,3 (2-37),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,4-22E,0.3,return,9.47,35.49,outbound|return,138,138 (4-22E),True,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,2-52,0.4,return,16.86,25.01,outbound|return,204,204 (2-52),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,4-33E,0.5,outbound,24.62,36.68,outbound|return,,ใหม่ (4-33E),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,1-19,0.6,return,5.22,46.66,outbound|return,510,510 (1-19),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,1-20E,0.6,return,5.22,46.65,outbound|return,510,510 (1-20E),True,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,2-53,0.6,loop_right,5.22,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,3-18,1.1,return,9.45,52.17,outbound|return,145,145 (3-18),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,4-60,1.2,return,9.45,55.36,return,509,509 (4-60),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,3-47,1.3,return,9.44,25.67,outbound|return,136,136 ( 3-47),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,2-20,1.4,return,9.42,39.57,outbound|return,134,134 (2-20),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1070,1-36,2.2,return,9.44,35.14,outbound|return,26,26 (1-36),False,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,From Kamphaeng Phet Intersection towards Lat Phrao Intersection,13.8085,100.55705
+1071,4-33E,2.6,return,14.45,36.13,outbound|return,,ใหม่ (4-33E),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,4-60,3.1,return,11.8,55.36,outbound|return,509,509 (4-60),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,2-52,4.7,outbound,10.86,26.37,outbound|return,204,204 (2-52),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,1-19,5.5,outbound,45.05,49.22,outbound|return,510,510 (1-19),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,1-20E,5.5,outbound,45.06,49.24,outbound|return,510,510 (1-20E),True,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,2-37,5.6,outbound,12.26,29.91,outbound|return,3,3 (2-37),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,2-53,5.7,loop_left,16.73,20.59,loop_left|loop_right,,ใหม่ (2-53),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,A1,13.6,outbound,15.04,17.0,outbound|return,A1,A1,True,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,3-18,15.7,outbound,43.0,49.2,outbound|return,145,145 (3-18),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,2-20,15.9,outbound,37.85,44.07,outbound|return,134,134 (2-20),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,3-47,17.3,outbound,17.64,23.86,outbound|return,136,136 ( 3-47),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,4-22E,17.9,outbound,26.27,32.51,outbound|return,138,138 (4-22E),True,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1071,1-36,19.2,outbound,26.81,35.61,outbound|return,26,26 (1-36),False,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,From Soi Phahon Yothin 18,13.79787,100.5512
+1076,2-28,0.4,return,8.53,45.46,outbound|return,,ใหม่ (2-28),False,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,From Taksin Intersection towards Ratchada-Ratchaphruek Intersection,13.71838,100.48378
+1076,3-51,12.2,loop_left,9.81,30.08,loop_left|loop_right,205,205 (3-51),False,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,From Taksin Intersection towards Ratchada-Ratchaphruek Intersection,13.71838,100.48378
+1076,4-2,42.9,loop_right,0.73,26.27,loop_right,15,15 (4-2),False,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,From Taksin Intersection towards Ratchada-Ratchaphruek Intersection,13.71838,100.48378
+1078,4-35,0.0,loop_right,11.87,26.52,loop_left|loop_right,,ใหม่ (4-35),False,The flyover in front of Wat Suwan,from Khlong San Intersection,13.72394,100.50904
+1078,4-18,0.1,return,0.83,45.23,return,105,105 (4-18),False,The flyover in front of Wat Suwan,from Khlong San Intersection,13.72394,100.50904
+1078,2-37,0.3,return,0.83,31.52,return,3,3 (2-37),False,The flyover in front of Wat Suwan,from Khlong San Intersection,13.72394,100.50904
+1078,2-24E,0.4,outbound,32.44,34.84,outbound,505,505 (2-24E),True,The flyover in front of Wat Suwan,from Khlong San Intersection,13.72394,100.50904
+1078,4-20,0.7,outbound,2.8,14.23,outbound|return,111,111 (4-20),False,The flyover in front of Wat Suwan,from Khlong San Intersection,13.72394,100.50904
+1103,3-51,0.0,loop_left,10.4,30.08,loop_left|loop_right,205,205 (3-51),False,17/5000 Ratchada-Ratchaphruek Intersection,The car comes from Tha Phra intersection.,13.71564,100.47907
+1103,4-2,11.7,loop_left,29.69,29.69,loop_left|loop_right,15,15 (4-2),False,17/5000 Ratchada-Ratchaphruek Intersection,The car comes from Tha Phra intersection.,13.71564,100.47907
+1103,2-28,12.4,return,9.12,45.46,outbound|return,,ใหม่ (2-28),False,17/5000 Ratchada-Ratchaphruek Intersection,The car comes from Tha Phra intersection.,13.71564,100.47907
+1112,1-8,0.4,outbound,28.76,42.69,outbound|return,59,59 (1-8),False,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,1-14E,3.1,outbound,11.26,33.81,outbound|return,129,129 (1-14E),True,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,2-47,6.0,outbound,10.64,22.63,outbound|return,117,117 (2-47),False,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,4-22E,6.1,return,12.7,35.49,outbound|return,138,138 (4-22E),True,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,2-52,6.8,return,13.05,25.01,outbound|return,204,204 (2-52),False,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,2-44,6.9,loop_left,6.59,20.49,loop_left|loop_right,54,54 (2-44),False,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,1-12E,9.9,return,10.44,22.27,outbound|return,107,107 (1-12E),False,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,2-39,10.1,outbound,14.71,23.76,outbound|return,24,24 (2-39),False,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1112,A2,23.5,outbound,15.69,20.3,outbound|return,A2,A2,True,Sutthisan Intersection,from Ratchada-Sutthisan intersection.,13.78924,100.56173
+1132,4-20,0.9,return,11.42,14.23,outbound|return,111,111 (4-20),False,The flyover in front of Wat Suwan,from Charoen Nakhon South junction.,13.72395,100.50916
+1132,4-35,1.3,loop_left,15.43,27.03,loop_left|loop_right,,ใหม่ (4-35),False,The flyover in front of Wat Suwan,from Charoen Nakhon South junction.,13.72395,100.50916
+1132,2-24E,12.5,outbound,32.45,34.84,outbound,505,505 (2-24E),True,The flyover in front of Wat Suwan,from Charoen Nakhon South junction.,13.72395,100.50916
+1132,4-18,13.0,return,0.83,45.23,return,105,105 (4-18),False,The flyover in front of Wat Suwan,from Charoen Nakhon South junction.,13.72395,100.50916
+1132,2-37,13.2,return,0.83,31.52,return,3,3 (2-37),False,The flyover in front of Wat Suwan,from Charoen Nakhon South junction.,13.72395,100.50916
+1188,4-57,7.1,loop_left,40.44,44.5,loop_left|loop_right,,ใหม่ (4-57),False,Ratchathewi Intersection,Ratchathewi Intersection,13.78288,100.40926
+1188,4-64,8.0,return,11.85,44.05,outbound|return,556,556 (4-64),False,Ratchathewi Intersection,Ratchathewi Intersection,13.78288,100.40926
+1188,4-42,8.8,return,17.98,24.12,outbound|return,79,79 (4-42),False,Ratchathewi Intersection,Ratchathewi Intersection,13.78288,100.40926
+1188,2-25,31.4,return,13.34,32.18,return,516,516 (2-25),False,Ratchathewi Intersection,Ratchathewi Intersection,13.78288,100.40926
+1188,2-28,32.2,return,22.62,45.46,return,,ใหม่ (2-28),False,Ratchathewi Intersection,Ratchathewi Intersection,13.78288,100.40926
+1195,4-20,2.2,return,0.57,14.23,outbound|return,111,111 (4-20),False,Near the police box on Mahai Sawan Road (Inbound),From Charoen Nakhon Road,13.70319,100.48865
+1195,4-2,10.3,loop_left,1.93,29.69,loop_left|loop_right,15,15 (4-2),False,Near the police box on Mahai Sawan Road (Inbound),From Charoen Nakhon Road,13.70319,100.48865
+1195,3-51,20.1,loop_left,12.32,30.08,loop_left|loop_right,205,205 (3-51),False,Near the police box on Mahai Sawan Road (Inbound),From Charoen Nakhon Road,13.70319,100.48865
+1361,4-35,0.0,loop_right,26.13,26.52,loop_left|loop_right,,ใหม่ (4-35),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1361,4-69,0.1,outbound,23.72,33.98,outbound|return,,ใหม่ (4-69),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1361,2-43,0.3,return,4.74,24.18,outbound|return,49,49 (2-43),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1361,2-9,0.7,loop_right,3.31,16.35,loop_left|loop_right,53,53 (2-9),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1361,2-37,1.9,return,11.0,31.52,outbound|return,3,3 (2-37),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1361,2-5,2.3,return,4.98,28.73,outbound|return,32,32 (2-5),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1361,2-25,3.3,return,0.39,32.18,return,516,516 (2-25),False,In front of The Bank of Thailand: BOT on Sam Sen Road,From Bangkhunprom Intersection,13.76854,100.50265
+1368,4-60,3.6,return,19.85,55.36,outbound|return,509,509 (4-60),False,Lan Phra Rup Intersection,0,13.76317,100.51347
+1368,4-35,5.9,loop_left,25.82,27.03,loop_left|loop_right,,ใหม่ (4-35),False,Lan Phra Rup Intersection,0,13.76317,100.51347
+1368,3-4E,6.3,outbound,32.68,33.89,outbound|return,23,23 ( 3-4E),True,Lan Phra Rup Intersection,0,13.76317,100.51347
+1368,3-5,6.8,outbound,28.66,29.87,outbound|return,23,23 (3-5),False,Lan Phra Rup Intersection,0,13.76317,100.51347
+1368,2-32E,7.0,outbound,20.01,23.3,outbound|return,,ใหม่ (2-32E),False,Lan Phra Rup Intersection,0,13.76317,100.51347
+1368,2-2,7.6,return,7.67,30.55,outbound|return,16,16 (2-2),False,Lan Phra Rup Intersection,0,13.76317,100.51347
+1408,2-47,2.4,return,19.51,21.79,outbound|return,117,117 (2-47),False,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,From Huai Khwang Intersection,13.76938,100.57331
+1408,2-45,2.7,return,14.35,30.14,outbound|return,73,73 (2-45),False,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,From Huai Khwang Intersection,13.76938,100.57331
+1589,4-2,4.0,loop_right,11.87,26.27,loop_left|loop_right,15,15 (4-2),False,,,13.75196,100.50886
+1589,3-41,4.5,return,6.75,15.92,outbound|return,47,47 ( 3-41 ),False,,,13.75196,100.50886
+1589,2-43,5.2,outbound,20.69,23.89,outbound|return,49,49 (2-43),False,,,13.75196,100.50886
+1589,4-6,5.4,return,1.46,25.05,outbound|return,21,21 (4-6),False,,,13.75196,100.50886
+1589,1-53,11.1,return,3.12,29.61,return,501,501 (1-53),False,,,13.75196,100.50886
+1804,1-57,2.2,return,10.99,30.79,outbound|return,519,519 (1-57),False,On Nut Road,On Nut Road,13.71021,100.62955
+1815,2-46,1.1,outbound,25.79,31.76,outbound|return,73,73 (2-46),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,2-53,1.1,loop_right,18.31,21.75,loop_left|loop_right,,ใหม่ (2-53),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,1-50,1.2,outbound,28.51,32.05,outbound|return,168,168 (1-50 ),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,2-44,1.2,loop_right,1.42,20.61,loop_left|loop_right,54,54 (2-44),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,2-45,1.3,outbound,15.95,27.05,outbound|return,73,73 (2-45),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,3-49,1.3,return,16.48,20.53,outbound|return,179,179 (3-49),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,4-69,1.3,return,4.61,42.08,outbound|return,,ใหม่ (4-69),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,2-47,1.7,outbound,2.83,22.63,outbound|return,117,117 (2-47),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,3-48,8.0,loop_right,23.25,24.37,loop_left|loop_right,137,137 (3-48 ),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,3-47,8.1,outbound,5.43,23.86,outbound|return,136,136 ( 3-47),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,2-40,8.2,outbound,1.38,16.09,outbound|return,36,36 (2-40),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,1-16,8.3,return,1.38,37.8,outbound|return,185,185 (1-16),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,3-30,8.6,outbound,17.15,32.57,outbound|return,206,206 (3-30),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,1-54,9.5,return,6.39,33.02,outbound|return,514,514 (1-54),False,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481
+1815,1-35E,21.8,return,3.23,30.77,return,26E,26E (1-35E),True,Rama 9 Intersection,The front of the car is coming from the city planning intersection.,13.75599,100.56481

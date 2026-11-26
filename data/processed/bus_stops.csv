@@ -1,0 +1,1154 @@
+﻿route_id,map_mid,stop_name,folder,lat,lon
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,บางเขน,บางเขน,13.869506,100.5923559
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,หัวหมาก,สถานีรถไฟหัวหมาก,13.7371764,100.6415867
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,หัวหมาก,จุดเชื่อมต่อ,13.7364,100.64122
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,หัวหมาก,จุดเชื่อมต่อ,13.7381496,100.6401853
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,รามอินทรา ก.ม.6,จุดเชื่อมต่อ,13.8452,100.65033
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,วัชรพล,จุดเชื่อมต่อ,13.84996,100.64159
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,มัยลาภ,จุดเชื่อมต่อ,13.85504,100.63222
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,รามอินทรา ก.ม.4,จุดเชื่อมต่อ,13.85825,100.6261787
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,ลาดปลาเค้า,จุดเชื่อมต่อ,13.8627,100.61794
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,รามอินทรา 3,จุดเชื่อมต่อ,13.87082,100.60286
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,คู้บอน,จุดเชื่อมต่อ,13.84048,100.65907
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,ศรีกรีฑา,จุดเชื่อมต่อ,13.75075,100.6449
+1-10,1ry1QX1Pb0zgzu2Gny8XeYq9x67o3b3g,แยกลำสาลี,จุดเชื่อมต่อ,13.76167,100.64553
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,อู่บางเขน,บางเขน,13.8695121,100.5923565
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,Ramkhamhaeng University Bus Terminal,ม.รามคำแหง,13.75911,100.61772
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,รามอินทรา 3,จุดเชื่อมต่อ,13.87082,100.60286
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,ลาดปลาเค้า,จุดเชื่อมต่อ,13.8627,100.61794
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,รามอินทรา ก.ม.4,จุดเชื่อมต่อ,13.85825,100.62618
+1-29,1CR8M1kv826PvJ_Dnsp832BAFcROHUQg,มัยลาภ,จุดเชื่อมต่อ,13.85504,100.63222
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ท่ารถเมล์เคหะคลองจั่น,เคหะคลองจั่น,13.7719842,100.6521195
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,กระทรวงพาณิชย์,กระทรวงพาณิชย์,13.8817697,100.4872366
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,บางเขน,จุดเชื่อม,13.8469619,100.5607316
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,สถานีวัดเสมียนนารี,จุดเชื่อม,13.8416554,100.5575277
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ศูนย์ราชการนนทบุรี,จุดเชื่อม,13.8601476,100.5132409
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,บางกระสอ,จุดเชื่อม,13.861694,100.5044336
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,แยกนนทบุรี 1,จุดเชื่อม,13.8659187,100.4942475
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,สะพานพระนั่งเกล้า,จุดเชื่อม,13.870313,100.4803639
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,พหลโยธิน,จุดเชื่อม,13.8142366,100.5601484
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ลาดพร้าว,จุดเชื่อม,13.8061019,100.5736521
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ห้าแยกลาดพร้าว,จุดเชื่อม,13.81644,100.56195
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,พหลโยธิน 24,จุดเชื่อม,13.82403,100.5664586
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,บางกะปิ,จุดเชื่อม,13.769,100.63983
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ลาดพร้าว 101,จุดเชื่อม,13.77436,100.63036
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,มหาดไทย,จุดเชื่อม,13.77806,100.62369
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ลาดพร้าว 83,จุดเชื่อม,13.78366,100.61371
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ลาดพร้าว 71,จุดเชื่อม,13.78731,100.60712
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,โชคชัย 4,จุดเชื่อม,13.79444,100.59436
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ภาวนา,จุดเชื่อม,13.80012,100.58424
+2-51,1IP3e2ZnzzBD3iHLsD9bzCnkADEx-tCY,ลาดพร้าว,จุดเชื่อม,13.80643,100.575
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,ตลาดแฮปปี้แลนด์ (ฝั่งสาย 1),แฮปปี้แลนด์,13.7715167,100.6416877
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,เซ็นทรัลลาดพร้าว,เซ็นทรัลลาดพร้าว,13.8160926,100.5614324
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,ห้าแยกลาดพร้าว,(เลเยอร์ที่ไม่มีชื่อ),13.81644,100.56195
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,พหลโยธิน 24,(เลเยอร์ที่ไม่มีชื่อ),13.82403,100.5664586
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,รัชโยธิน,(เลเยอร์ที่ไม่มีชื่อ),13.829727,100.569662
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,เสนานิคม,(เลเยอร์ที่ไม่มีชื่อ),13.8363067,100.5737435
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,บางกะปิ,(เลเยอร์ที่ไม่มีชื่อ),13.769,100.63983
+2-50,1zE2Sgi4Kyq9V1rbb5NMpZcHk5zVi-Dc,พหลโยธิน,(เลเยอร์ที่ไม่มีชื่อ),13.8142366,100.5601484
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,ตลาดคลองเตย (ฝั่งพระราม 4),คลองเตย,13.7163078,100.5656522
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,อู่บางเขน,บางเขน,13.8695121,100.5923565
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,พหลโยธิน 24,จุดเชื่อมต่อ,13.82403,100.5664586
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,มหาวิทยาลัยเกษตรศาสตร์,จุดเชื่อมต่อ,13.8422956,100.5771266
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,กรมป่าไม้,จุดเชื่อมต่อ,13.8502601,100.5817619
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,บางบัว,จุดเชื่อมต่อ,13.855994,100.585171
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,กรมทหารราบที่ 11,จุดเชื่อมต่อ,13.867528,100.59194
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-12E,1pQd-VWbFKwBmX_FKOiqsSAqYXmYj4UE,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,อู่สวนสยาม,อู่สวนสยาม,13.80105,100.694654
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,สถานีรถไฟฟ้าสนามกีฬาแห่งชาติ,สถานีรถไฟฟ้าสนามกีฬาแห่งชาติ,13.7464573,100.5291281
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,นพรัตน์,จุดเชื่อมต่อ,13.81657,100.68555
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,สนามกีฬาแห่งชาติ,จุดเชื่อมต่อ,13.746473,100.529073
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7662993,100.57026
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,ภาวนา,จุดเชื่อมต่อ,13.80012,100.58424
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,โชคชัย 4,จุดเชื่อมต่อ,13.79444,100.59436
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+2-46,1BvvoSwdCY5Lh2tBYDC1WB70acdg3Ezs,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,อู่บางเขน,บางเขน,13.8695121,100.5923565
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,ท่าน้ำนนทบุรี,ท่าเรือนนทบุรี,13.8428521,100.4936614
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,กรมทหารราบที่ 11,จุดเชื่อมต่อ,13.867528,100.59194
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,บางบัว,จุดเชื่อมต่อ,13.855994,100.585171
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,กรมป่าไม้,จุดเชื่อมต่อ,13.8502601,100.5817619
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,มหาวิทยาลัยเกษตรศาสตร์,จุดเชื่อมต่อ,13.8422956,100.5771266
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+1-34,1hsjHas1ujMZrDQwlYoEOmiwPiMFmatc,นนทบุรี,จุดเชื่อมต่อ,13.8421721,100.4912241
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,บ้านเอื้ออาทรบึงกุ่ม,หมู่บ้านเอื้ออาทรบึงกุ่ม,13.7800679,100.6677626
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,ท่ารถสะพานพุทธ,ท่าเรือสะพานพุทธ,13.7401598,100.4979735
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,สนามกีฬาแห่งชาติ,จุดเชื่อมต่อ,13.746473,100.529073
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,หัวลำโพง,จุดเชื่อมต่อ,13.7378472,100.5171723
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,วัดมังกร,จุดเชื่อมต่อ,13.74204,100.51021
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,สามยอด,จุดเชื่อมต่อ,13.7472014,100.5022359
+2-45,1Z2lZ8nl0gwpEr98zvESnXBXuKfYPTOs,สะพานพุทธ,จุดเชื่อมต่อ,13.7398644,100.4983374
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,อู่บางเขน,อู่บางเขน,13.8695121,100.5923565
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,ท่ารถตลาดใหญ่ลำลูกกา คลอง 7 (สาย 543),ลำลูกกา (ตลาดใหญ่ลำลูกกา คลอง 7),13.93756,100.75273
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,พหลโยธิน 59,จุดเชื่อมต่อ,13.882454,100.600766
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,สายหยุด,จุดเชื่อมต่อ,13.888442,100.604292
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,สะพานใหม่,จุดเชื่อมต่อ,13.896595,100.609132
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,โรงพยาบาลภูมิพลอดุลยเดช,จุดเชื่อมต่อ,13.910722,100.617423
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,พิพิธภัณฑ์กองทัพอากาศ,จุดเชื่อมต่อ,13.917945,100.621715
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,แยก คปอ.,จุดเชื่อมต่อ,13.924983,100.625876
+1-25,1DoCz9G0FmmL7hfFedfWZ_eIBAaxpLYI,คูคต,จุดเชื่อมต่อ,13.932341,100.646626
+2-41,15Q-_MYzWECTB_8AgdGki9cTOqN1kUv0,อู่สวนสยาม,ปัฐวิกรณ์ (จากอู่สวนสยาม),13.80105,100.694654
+2-41,15Q-_MYzWECTB_8AgdGki9cTOqN1kUv0,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ (เกาะดินแดง),13.7650923,100.5390813
+2-41,15Q-_MYzWECTB_8AgdGki9cTOqN1kUv0,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-41,15Q-_MYzWECTB_8AgdGki9cTOqN1kUv0,แยกลำสาลี,จุดเชื่อมต่อ,13.76167,100.64553
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ,13.7650923,100.5390813
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),อนุสาวรีย์ชัยสมรภูมิ,13.7656692,100.5379688
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,สถานีพระราม 9,จุดเชื่อมต่อ,13.75723,100.565112
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,ลาดพร้าว,จุดเชื่อมต่อ,13.80643,100.575
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,ลาดพร้าว,จุดเชื่อมต่อ,13.8061019,100.5736521
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,อารีย์,จุดเชื่อมต่อ,13.779689,100.544646
+2-53,1BFlSNTPYPIsiH1Fn9ZDrVJs_RrmOP70,สนามเป้า,จุดเชื่อมต่อ,13.772642,100.542103
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,ตรงข้าม ตลาดสุคนธสวัสดิ์,ตลาดสุคนธสวัสดิ์,13.8278375,100.622868
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,ตลาดสุคนธสวัสดิ์,ตลาดสุคนธสวัสดิ์,13.827827,100.623041
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,คู้บอน,จุดเชื่อมต่อ,13.84048,100.65907
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,รามอินทรา ก.ม.6,จุดเชื่อมต่อ,13.8452,100.65033
+2-49,1DHpzLRXKOyo1Kbymdg2Gdw4-MRD_nlo,วัชรพล,จุดเชื่อมต่อ,13.84996,100.64159
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ท่ารถ MRT ศูนย์วัฒนธรรมแห่งประเทศไทย (137),(วนซ้าย) สาย 137 (3-48),13.76466,100.5696
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ท่ารถ MRT ศูนย์วัฒนธรรมแห่งประเทศไทย (137),(วนขวา) สาย 137 (3-48),13.76466,100.5696
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ภาวนา,จุดเชื่อมต่อ,13.80012,100.58424
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,โชคชัย 4,จุดเชื่อมต่อ,13.79444,100.59436
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ลาดพร้าว 71,จุดเชื่อมต่อ,13.78731,100.60712
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+3-48,1EpvrnuGb3suYYcoOuUekc2Ocvhrs1tc,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+2-47,1ajk9oCUEDGaFaxE7xLSI24HdqO8DMpw,ศูนย์วัฒนธรรมแห่งประเทศไทย,ศูนย์วัฒนธรรมแห่งประเทศไทย,13.7636768,100.5756796
+2-47,1ajk9oCUEDGaFaxE7xLSI24HdqO8DMpw,ป้ายรถประจำทาง ท่าน้ำนนท์ 2,ท่าเรือนนทบุรี,13.8429561,100.4936321
+2-47,1ajk9oCUEDGaFaxE7xLSI24HdqO8DMpw,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+2-47,1ajk9oCUEDGaFaxE7xLSI24HdqO8DMpw,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+2-47,1ajk9oCUEDGaFaxE7xLSI24HdqO8DMpw,นนทบุรี,จุดเชื่อมต่อ,13.8421721,100.4912241
+2-47,1ajk9oCUEDGaFaxE7xLSI24HdqO8DMpw,ประดิพัทธ์,จุดเชื่อมต่อ,13.7927974,100.5355815
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,อู่กำแพงเพชร,อู่กำแพงเพชร,13.80024,100.54081
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,ท่าเรือราชวงศ์ แขวง จักรวรรดิ,ท่าเรือราชวงศ์,13.7386568,100.5044846
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,อู่หมอชิต,จุดเชื่อมต่อ,13.8110351,100.5478699
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,หน้าสถานีขนส่งหมอชิต 2,จุดเชื่อมต่อ,13.81323,100.54983
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,สนามกีฬาแห่งชาติ,จุดเชื่อมต่อ,13.746473,100.529073
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,ราชปรารถ,จุดเชื่อมต่อ,13.7550815,100.542162
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,ท่าเรือประตูน้ำ (ขาเข้า),จุดเชื่อมต่อ,13.749363,100.5413385
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+2-52,1dclztozKFUuSPDnEeCFmcZ6NdekVqkk,ยศเส,จุดเชื่อมต่อ,13.7469571,100.5164403
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,อู่ธรรมศาสตร์,อู่ ม.ธรรมศาสตร์ (รังสิต),14.07972,100.58963
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),13.7656692,100.5379688
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,สนามเป้า,จุดเชื่อมต่อ,13.772642,100.542103
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,สถานีวัดเสมียนนารี,จุดเชื่อมต่อ,13.8416554,100.5575277
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,สถานีการเคหะ,จุดเชื่อมต่อ,13.8984,100.58884
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,อารีย์,จุดเชื่อมต่อ,13.779689,100.544646
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,บางเขน,จุดเชื่อมต่อ,13.8469619,100.5607316
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,ทุ่งสองห้อง,จุดเชื่อมต่อ,13.8601924,100.5674111
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,หลักสี่,จุดเชื่อมต่อ,13.8836546,100.5807382
+1-19,1mHeLo9B_qurPZ2XVrie_Faoosht_sRE,ตลาดใหม่ดอนเมือง,จุดเชื่อมต่อ,13.9144167,100.5978652
+2-43,1OM7wBOq0LrNvurEjIDol63T0CsRj8eY,อู่กำแพงเพชร,อู่กำแพงเพชร - สถานีกลางกรุงเทพอภิวัฒน์,13.80024,100.54081
+2-43,1OM7wBOq0LrNvurEjIDol63T0CsRj8eY,อู่หมอชิต,จุดเชื่อมต่อ,13.8110351,100.5478699
+2-43,1OM7wBOq0LrNvurEjIDol63T0CsRj8eY,หน้าสถานีขนส่งหมอชิต 2,จุดเชื่อมต่อ,13.81323,100.54983
+2-43,1OM7wBOq0LrNvurEjIDol63T0CsRj8eY,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-43,1OM7wBOq0LrNvurEjIDol63T0CsRj8eY,กรุงเทพ,จุดเชื่อมต่อ,13.7393362,100.5167954
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,อู่สาธุประดิษฐ์,พระราม 3,13.69752,100.53943
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,วัดเสมียนนารี,วัดเสมียนนารี,13.8390943,100.5553957
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,บางซื่อ,จุดเชื่อมต่อ,13.803071,100.5391895
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,ชุมทางบางซื่อ,จุดเชื่อมต่อ,13.8043718,100.5399431
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+3-43,1HzLHH5tI9Jr0EcmMQFUNgiSp_f8qEvM,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,อู่ธรรมศาสตร์,อู่ ม.ธรรมศาสตร์ (รังสิต),14.07972,100.58963
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),13.7656692,100.5379688
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,สนามเป้า,จุดเชื่อมต่อ,13.772642,100.542103
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,อารีย์,จุดเชื่อมต่อ,13.779689,100.544646
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+1-20E,1XpvYm-J1unSpgq9bkdoM74cs9orkmSU,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,อู่กำแพงเพชร,อู่กำแพงเพชร,13.80024,100.54081
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,BTS กรุงธนบุรี (ทางออก 3),สถานีรถไฟฟ้ากรุงธนบุรี,13.7212389,100.5040444
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,หน้าสถานีขนส่งหมอชิต 2,จุดเชื่อมต่อ,13.81323,100.54983
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,สถานีกลางกรุงเทพอภิวัฒน์ (สถานีกลางบางซื่อ),จุดเชื่อมต่อ,13.80369,100.54227
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,เจริญนคร,จุดเชื่อมต่อ,13.726478,100.509032
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,สนามไชย,จุดเชื่อมต่อ,13.7438643,100.4946614
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,สะพานพุทธ,จุดเชื่อมต่อ,13.7398644,100.4983374
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,ICON Siam,จุดเชื่อมต่อ,13.7261066,100.5117931
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,Iconsiam 4,จุดเชื่อมต่อ,13.727517,100.511716
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,ท่าพระจันทร์,จุดเชื่อมต่อ,13.7565564,100.4888779
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,ท่ามหาราช,จุดเชื่อมต่อ,13.7544855,100.488456
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+2-37,17Zdu8H4Eb4nk3_MmRCDYO13kk2CeJYI,ท่าเตียน,จุดเชื่อมต่อ,13.7461485,100.4899344
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,อู่รังสิต,รังสิต (ตลาดรังสิต),13.985643,100.604024
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,โรงละครแห่งชาติ,สนามหลวง (โรงละครแห่งชาติ),13.7585296,100.4933173
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,สนามบินดอนเมือง,จุดเชื่อมต่อ,13.9206707,100.6020034
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,สถานีดอนเมือง,จุดเชื่อมต่อ,13.9150261,100.5979846
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,สถานีการเคหะ,จุดเชื่อมต่อ,13.8984,100.58884
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,สถานีหลักสี่,จุดเชื่อมต่อ,13.8862308,100.5818596
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,หลักสี่,จุดเชื่อมต่อ,13.88411,100.58258
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,โทรคมนาคมแห่งชาติ,จุดเชื่อมต่อ,13.88743,100.57579
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,ศูนย์ราชการเฉลิมพระเกียรติ,จุดเชื่อมต่อ,13.89072,100.56732
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,แจ้งวัฒนะ 14,จุดเชื่อมต่อ,13.89316,100.56037
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,เมืองทองธานี,จุดเชื่อมต่อ,13.8974836,100.548324
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+1-7E,1uWa_nC_mRE-13r1n6eeUSii89RW_tCI,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,อู่รังสิต,รังสิต,13.985643,100.604024
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ท่ารถสนามหลวง (อนุสาวรีย์ทหารอาสา),สนามหลวง,13.758535,100.493344
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,สนามบินดอนเมือง,จุดเชื่อมต่อ,13.9206707,100.6020034
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,สถานีดอนเมือง,จุดเชื่อมต่อ,13.9150261,100.5979846
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,สถานีการเคหะ,จุดเชื่อมต่อ,13.8984,100.58884
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,สถานีหลักสี่,จุดเชื่อมต่อ,13.8862308,100.5818596
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,กรมทหารราบที่ 11,จุดเชื่อมต่อ,13.867528,100.59194
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,บางบัว,จุดเชื่อมต่อ,13.855994,100.585171
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,กรมป่าไม้,จุดเชื่อมต่อ,13.8502601,100.5817619
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,มหาวิทยาลัยเกษตรศาสตร์,จุดเชื่อมต่อ,13.8422956,100.5771266
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ท่ามหาราช,จุดเชื่อมต่อ,13.7544855,100.488456
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ท่าพระจันทร์,จุดเชื่อมต่อ,13.7565564,100.4888779
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,หลักสี่,จุดเชื่อมต่อ,13.88411,100.58258
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ราชภัฎพระนคร,จุดเชื่อมต่อ,13.8798,100.58952
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+1-8,1OffPbWu44vYDlyqMGu4UmmaqVxh1xPc,ท่าเตียน,จุดเชื่อมต่อ,13.7461485,100.4899344
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,ตลาดรังสิต,รังสิต,13.9878102,100.612989
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,ตลาดแฮปปี้แลนด์ (ฝั่งสาย 1),แฮปปี้แลนด์,13.7715167,100.6416877
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,สนามบินดอนเมือง,จุดเชื่อมต่อ,13.9206707,100.6020034
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,สถานีรถไฟดอนเมือง (ใหม่),จุดเชื่อมต่อ,13.9142196,100.5979275
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,สถานีการเคหะ,จุดเชื่อมต่อ,13.8984,100.58884
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,สถานีหลักสี่,จุดเชื่อมต่อ,13.8862308,100.5818596
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,รามอินทรา 3,จุดเชื่อมต่อ,13.87082,100.60286
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,ลาดปลาเค้า,จุดเชื่อมต่อ,13.8627,100.61794
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,รามอินทรา ก.ม.4,จุดเชื่อมต่อ,13.85825,100.62618
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,มัยลาภ,จุดเชื่อมต่อ,13.85504,100.63222
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,วัชรพล,จุดเชื่อมต่อ,13.84996,100.64159
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,รามอินทรา ก.ม.6,จุดเชื่อมต่อ,13.8452,100.65033
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,คู้บอน,จุดเชื่อมต่อ,13.84048,100.65907
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,ราชภัฎพระนคร,จุดเชื่อมต่อ,13.8798,100.58952
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,หลักสี่,จุดเชื่อมต่อ,13.88411,100.58258
+1-11,1rlxF0qNur7ugFeIig890_YCgRtmD4rk,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,อู่รังสิต,อู่รังสิต,13.985643,100.604024
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,ป้ายรถประจำทาง อู่พระราม 9,พระราม 9,13.7593341,100.5729422
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,หลักสี่,จุดเชื่อมต่อ,13.8836546,100.5807382
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,บางเขน,จุดเชื่อมต่อ,13.8469619,100.5607316
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,สถานีทุ่งสองห้อง,จุดเชื่อมต่อ,13.8601137,100.5675318
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,สถานีหลักสี่,จุดเชื่อมต่อ,13.8862308,100.5818596
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,หลักสี่,จุดเชื่อมต่อ,13.88411,100.58258
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,ราชภัฎพระนคร,จุดเชื่อมต่อ,13.8798,100.58952
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,พหลโยธิน 59,จุดเชื่อมต่อ,13.882454,100.600766
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,สายหยุด,จุดเชื่อมต่อ,13.888442,100.604292
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,สะพานใหม่,จุดเชื่อมต่อ,13.896595,100.609132
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,โรงพยาบาลภูมิพลอดุลยเดช,จุดเชื่อมต่อ,13.910722,100.617423
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,พิพิธภัณฑ์กองทัพอากาศ,จุดเชื่อมต่อ,13.917945,100.621715
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,แยก คปอ.,จุดเชื่อมต่อ,13.924983,100.625876
+1-16,1CthE0ssDscsYpe7Yr_T2rBHt8bzvp4c,อู่บางเขน,(เพิ่มช่วง) บางเขน - คลองหลวง คลอง5,13.8695121,100.5923565
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,อู่รังสิต,รังสิต,13.985643,100.604024
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,ท่าเรือพระราม 5,ท่าเรือพระราม 5,13.8318799,100.4935035
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,สนามบินดอนเมือง,จุดเชื่อมต่อ,13.9206707,100.6020034
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,สถานีดอนเมือง,จุดเชื่อมต่อ,13.9150261,100.5979846
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,สถานีการเคหะ,จุดเชื่อมต่อ,13.8984,100.58884
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,สถานีหลักสี่,จุดเชื่อมต่อ,13.8862308,100.5818596
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,หลักสี่,จุดเชื่อมต่อ,13.88411,100.58258
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,ทุ่งสองห้อง,จุดเชื่อมต่อ,13.8601924,100.5674111
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,สถานีวัดเสมียนนารี,จุดเชื่อมต่อ,13.8416554,100.5575277
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,บางเขน,จุดเชื่อมต่อ,13.8469619,100.5607316
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,กระทรวงสาธารณะสุข,จุดเชื่อมต่อ,13.84869,100.5147
+1-21,1xfgHHLqE2RIQ0nW31hyEtZv7zrzzG6A,พระราม5,จุดเชื่อมต่อ,13.8321765,100.4938165
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,วัดพิชัยสงคราม,สมุทรปราการ (ถนนสายลวด),13.5959366,100.5975952
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,ตลาดปากน้ำ,สมุทรปราการ (ถนนสายลวด),13.5963953,100.5962464
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,ตลาดสี่เสาเทเวศน์,เทเวศร์,13.7704163,100.5050315
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,ทิพวัล,จุดเชื่อมต่อ,13.63743,100.60866
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,ศรีเทพา,จุดเชื่อมต่อ,13.62784,100.62646
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,สายลวด,จุดเชื่อมต่อ,13.5776895,100.6053599
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,แพรกษา,จุดเชื่อมต่อ,13.584324,100.608027
+3-4E,1h_4F__AvSQAFxjso7aZynxBi4_tLGuo,ศรีนครินทร์,จุดเชื่อมต่อ,13.592079,100.608906
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,อู่ปู่เจ้าสมิงพราย,ปู่เจ้าสมิงพราย,13.64587,100.54241
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,ตลาดสี่เสาเทเวศน์,เทเวศร์,13.7704163,100.5050315
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,อุดมสุข,จุดเชื่อมต่อ,13.6799216,100.6094882
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,ปุณณวิถี,จุดเชื่อมต่อ,13.689267,100.608987
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,บางจาก,จุดเชื่อมต่อ,13.696738,100.605321
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,อ่อนนุช,จุดเชื่อมต่อ,13.7056546,100.6010035
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,พระโขนง,จุดเชื่อมต่อ,13.7151737,100.5912598
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,เอกมัย,จุดเชื่อมต่อ,13.7195166,100.5851075
+3-5,1FJ-HUNcwrPEClz8Hj4jnjDE1lNdNnE8,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,อู่บางเขน,อู่บางเขน,13.8695121,100.5923565
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,ท่ารถช้างเอราวัณ,สำโรง,13.6291101,100.5918231
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,กรมทหารราบที่ 11,จุดเชื่อมต่อ,13.867528,100.59194
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,บางบัว,จุดเชื่อมต่อ,13.855994,100.585171
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,กรมป่าไม้,จุดเชื่อมต่อ,13.8502601,100.5817619
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,มหาวิทยาลัยเกษตรศาสตร์,จุดเชื่อมต่อ,13.8422956,100.5771266
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,พหลโยธิน 24,จุดเชื่อมต่อ,13.82403,100.5664586
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+1-14E,12yPCC3Jzlz1GnQRSWuBb5YwiZHuriVE,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,ตรงข้ามโรงเรียนสุขเจริญผล,หนามแดง,13.61574,100.65595
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,ท่ารถสามย่าน (45),ท่าเรือสี่พระยา (ท่าวัดหัวลำโพง),13.7321667,100.5298155
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,ทิพวัล,จุดเชื่อมต่อ,13.63743,100.60866
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+3-9E,1vsvg-otjhRvz-x_EM08rtdKskLAgcyA,ท่าเรือข้ามฟากสี่พระยา,จุดเชื่อมต่อ,13.72948,100.5131
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,อู่แพรกษาบ่อดิน,แพรกษา,13.5622634,100.620333
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,เซ็นทรัลพระราม 3,เซ็นทรัลพระราม 3,13.6974243,100.5381642
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,ปากน้ำ,จุดเชื่อมต่อ,13.6020916,100.5971145
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,โรงเรียนนายเรือ,จุดเชื่อมต่อ,13.60844,100.59488
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,ช้างเอราวัณ,จุดเชื่อมต่อ,13.62145,100.59011
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,สายลวด,จุดเชื่อมต่อ,13.5776895,100.6053599
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,ท่าเรือข้ามฟากตลาดปากน้ำ,จุดเชื่อมต่อ,13.5949218,100.5956837
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-12E,18Xjy2GqKKF_nL7GQQfXISIFgyst2ERU,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,ท่าน้ำพระประแดง,ท่าเรือพระประแดง,13.6593757,100.5351565
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,อู่หมอชิต,หมอชิต 2,13.8110351,100.5478699
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,ท่าเรือพระประแดง,จุดเชื่อมต่อ,13.6585377,100.5349321
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,สนามเป้า,จุดเชื่อมต่อ,13.772642,100.542103
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,อารีย์,จุดเชื่อมต่อ,13.779689,100.544646
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,นครชัยแอร์,จุดเชื่อมต่อ,13.8281985,100.551892
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,สถานีขนส่งหมอชิต 2 (หน้าเสาธง),จุดเชื่อมต่อ,13.81323,100.54937
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+4-33E,1kFdqCNfEYCudgeNuY4zXgObgE1SjgrM,พหลโยธิน 24,จุดเชื่อมต่อ,13.82403,100.5664586
+2-32E,1SJ0Xd1b74qCiv46jBJpnn41UKq3AI-4,ท่ารถประชานิเวศน์ 3,ประชานิเวศน์ 3,13.8817103,100.5297149
+2-32E,1SJ0Xd1b74qCiv46jBJpnn41UKq3AI-4,สนามหลวง (ตรงข้าม ม.ธรรมศาสตร์),สนามหลวง,13.7564936,100.4924513
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ท่าเรือปากเกร็ด,ท่าเรือปากเกร็ด,13.9135678,100.4958057
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,Wongwian Yai Market,วงเวียนใหญ่,13.72565,100.49349
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ปากเกร็ด,จุดเชื่อมต่อ,13.915396,100.4948258
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,แยกปากเกร็ด,จุดเชื่อมต่อ,13.9064372,100.5053929
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,กรมชลประทาน,จุดเชื่อมต่อ,13.89861,100.50712
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,สามัคคี,จุดเชื่อมต่อ,13.8891968,100.5106488
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,สนามบินน้ำ,จุดเชื่อมต่อ,13.8741832,100.5163222
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,แคราย,จุดเชื่อมต่อ,13.8625,100.52077
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ช่องนนทรี,จุดเชื่อมต่อ,13.72373,100.52943
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,วงเวียนใหญ่,จุดเชื่อมต่อ,13.7246069,100.4919321
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,เจริญนคร,จุดเชื่อมต่อ,13.726478,100.509032
+2-24E,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,กรุงธนบุรี,จุดเชื่อมต่อ,13.721103,100.503684
+2-14,1s4jnrpfRO-1NDq1Hsto1mhRDvwRzUT4,ท่ารถประชานิเวศน์ 3,ประชานิเวศน์ 3,13.8817103,100.5297149
+2-14,1s4jnrpfRO-1NDq1Hsto1mhRDvwRzUT4,สนามหลวง (ตรงข้าม ม.ธรรมศาสตร์),สนามหลวง,13.7564936,100.4924513
+2-14,1s4jnrpfRO-1NDq1Hsto1mhRDvwRzUT4,บางซื่อ,จุดเชื่อมต่อ,13.803071,100.5391895
+2-14,1s4jnrpfRO-1NDq1Hsto1mhRDvwRzUT4,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,ท่ารถประชานิเวศน์ 3,ประชานิเวศน์ 3,13.8817103,100.5297149
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,จุฬาฯ (คณะรัฐศาสตร์),จุฬาลงกรณ์มหาวิทยาลัย,13.733951,100.5340772
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,พหลโยธิน 24,จุดเชื่อมต่อ,13.82403,100.5664586
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,ราชดำริ,จุดเชื่อมต่อ,13.73945,100.53944
+2-39,1QFcofUso_yLbeTgddArw2mx1NwJQ6bg,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,ตลาดบางบัวทอง,ตลาดบางบัวทอง,13.9170508,100.4213572
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,หลังแยกวิทยุ,สถานีรถไฟฟ้าลุมพินี,13.7280045,100.5446974
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,คลองบางไผ่,จุดเชื่อมต่อ,13.8923533,100.4082562
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,ตลาดบางใหญ่,จุดเชื่อมต่อ,13.8809779,100.4092184
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,สายใต้ใหม่,จุดเชื่อมต่อ,13.7809852,100.4230647
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+2-28,1r2omY8yDKcLlvaZhTf_hFjnp6bgWB3g,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+4-22E,1eHUG8ptAUgVVTu1jICT4HwPrJmAaAcc,อู่ราชประชา,อู่ราชประชา (พระประแดง),13.63047,100.53121
+4-22E,1eHUG8ptAUgVVTu1jICT4HwPrJmAaAcc,อู่หมอชิต,หมอชิต 2,13.8110344,100.5478712
+4-22E,1eHUG8ptAUgVVTu1jICT4HwPrJmAaAcc,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+4-22E,1eHUG8ptAUgVVTu1jICT4HwPrJmAaAcc,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+4-22E,1eHUG8ptAUgVVTu1jICT4HwPrJmAaAcc,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,ท่าเรือปากเกร็ด,ท่าเรือปากเกร็ด,13.9135678,100.4958057
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,ท่าน้ำสี่พระยา,ท่าเรือสี่พระยา,13.7300225,100.514495
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,ปากเกร็ด,จุดเชื่อมต่อ,13.915396,100.4948258
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,แยกปากเกร็ด,จุดเชื่อมต่อ,13.9064372,100.5053929
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,กรมชลประทาน,จุดเชื่อมต่อ,13.89861,100.50712
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,สามัคคี,จุดเชื่อมต่อ,13.8891968,100.5106488
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,สนามบินน้ำ,จุดเชื่อมต่อ,13.8741832,100.5163222
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,แคราย,จุดเชื่อมต่อ,13.8625,100.52077
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,กระทรวงสาธารณะสุข,จุดเชื่อมต่อ,13.84869,100.5147
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,แยกติวานนท์,จุดเชื่อมต่อ,13.8396452,100.5148416
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,วงศ์สว่าง,จุดเชื่อมต่อ,13.8298595,100.5264979
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,บางซ่อน,จุดเชื่อมต่อ,13.8202164,100.5325217
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,เตาปูน,จุดเชื่อมต่อ,13.8061278,100.530761
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,บางโพ,จุดเชื่อมต่อ,13.806386,100.521042
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,ราชเทวี,จุดเชื่อมต่อ,13.7519875,100.5315773
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+2-2,1dn4q1Jys9aA_RBalqFADmEwd8_vq9bk,ท่าเรือข้ามฟากสี่พระยา,จุดเชื่อมต่อ,13.72948,100.5131
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,โรงไฟฟ้าพระนครเหนือ,ท่าเรือพระราม 7,13.811118,100.5111285
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,หลังแยกวิทยุ,สถานีรถไฟฟ้าลุมพินี,13.7280045,100.5446974
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,พระราม 7,จุดเชื่อมต่อ,13.8128487,100.5135121
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,บางซ่อน,จุดเชื่อมต่อ,13.8202164,100.5325217
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,เตาปูน,จุดเชื่อมต่อ,13.8061278,100.530761
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,เตาปูน,จุดเชื่อมต่อ,13.8061278,100.530761
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,บางซื่อ,จุดเชื่อมต่อ,13.803071,100.5391895
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,ราชเทวี,จุดเชื่อมต่อ,13.7519875,100.5315773
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+2-7,1JHtIPovLhDKy-xF3Z5XBwH0UiiQK0Js,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,ท่าน้ำพระประแดง,ท่าเรือพระประแดง,13.6593757,100.5351565
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,จุฬาฯ (คณะรัฐศาสตร์),จุฬาลงกรณ์มหาวิทยาลัย,13.733951,100.5340772
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,ท่าเรือพระประแดง,จุดเชื่อมต่อ,13.6585377,100.5349321
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,วงเวียนใหญ่,จุดเชื่อมต่อ,13.7246069,100.4919321
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,วัดมังกร,จุดเชื่อมต่อ,13.742039,100.5102097
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,กรุงเทพ,จุดเชื่อมต่อ,13.7393362,100.5167954
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,หัวลำโพง,จุดเชื่อมต่อ,13.7378472,100.5171723
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+4-9,1xwK0TIuFwKVXIYd4Uw1a_XAfj28kXwU,สามยอด,จุดเชื่อมต่อ,13.7472014,100.5022359
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,ทางแยกต่างระดับบางสีทอง (สะพานข้ามแยก),นครอินทร์,13.8242395,100.4787463
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,แยกประตูน้ำ,ประตูน้ำ,13.7532835,100.5416725
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,แยกนนทบุรี 1,จุดเชื่อมต่อ,13.8659187,100.4942475
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,บางกระสอ,จุดเชื่อมต่อ,13.861694,100.5044336
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,ศูนย์ราชการนนทบุรี,จุดเชื่อมต่อ,13.8601476,100.5132409
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,ศูนย์ราชการนนทบุรี,จุดเชื่อมต่อ,13.8597915,100.518118
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-10E,10bLlMqvNIcujkcvig2HrYZKOybVnSiM,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,ท่ารถไทรน้อย (สาย 2-36),ไทรน้อย (ตลาดน้ำไทรน้อย),13.97228,100.30644
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,ซุ้มเข้าวัดคลองเสมียรตรา,ไทรน้อย (ตลาดน้ำไทรน้อย),14.0235509,100.2735244
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,เมเจอร์ปากเกร็ด (จุดที่ 2),ไทรน้อย (ตลาดน้ำไทรน้อย),13.908419,100.5018786
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,ท่ารถศูนย์ราชการฯ แจ้งวัฒนะ,ศูนย์ราชการฯ แจ้งวัฒนะ,13.8818981,100.5628814
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,ศูนย์ราชการเฉลิมพระเกียรติ,จุดเชื่อมต่อ,13.89072,100.56732
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,แจ้งวัฒนะ 14,จุดเชื่อมต่อ,13.89316,100.56037
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,เมืองทองธานี,จุดเชื่อมต่อ,13.8974836,100.548324
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,ศรีรัช,จุดเชื่อมต่อ,13.900575,100.5398895
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,แจ้งวัฒนะ-ปากเกร็ด 28,จุดเชื่อมต่อ,13.9041,100.52918
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,เลี่ยงเมืองปากเกร็ด,จุดเชื่อมต่อ,13.90642,100.51582
+2-36,1b_dg-mpNrjO9CG0vsGRYaf-dwyjUkaM,ปากเกร็ด,จุดเชื่อมต่อ,13.915396,100.4948258
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,วัดคู่สร้าง,วัดคู่สร้าง,13.5739594,100.5310892
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,จุฬาฯ (คณะรัฐศาสตร์),จุฬาลงกรณ์มหาวิทยาลัย,13.733951,100.5340772
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,สุรศักดิ์,จุดเชื่อมต่อ,13.719228,100.5215297
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,เซนต์หลุยส์,จุดเชื่อมต่อ,13.72091,100.52692
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,ช่องนนทรี,จุดเชื่อมต่อ,13.72373,100.52943
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+4-7E,1hmJc129BANOPYByB_9riOjrA5Rug5X8,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+4-6,1n4RVjbfbeoMxgLvy66haiZHB-j65fzg,วัดคู่สร้าง,วัดคู่สร้าง,13.5739594,100.5310892
+4-6,1n4RVjbfbeoMxgLvy66haiZHB-j65fzg,ท่ารถมหานาค,มหานาค,13.7548564,100.5166675
+4-4,18O0QbMdHgbHJKgSedQE8YiKBW3BWGck,จุดรักษาการณ์ ป้อมพระจุล,ป้อมพระจุลจอมเกล้า,13.5403363,100.5729538
+4-4,18O0QbMdHgbHJKgSedQE8YiKBW3BWGck,ท่าดินแดง,ท่าดินแดง,13.7358146,100.5034118
+4-4,18O0QbMdHgbHJKgSedQE8YiKBW3BWGck,ท่าเรือข้ามฟากพระสมุทรเจดีย์,จุดเชื่อมต่อ,13.5971836,100.5863219
+4-4,18O0QbMdHgbHJKgSedQE8YiKBW3BWGck,ท่าเรือข้ามฟากท่าน้ำท่าดินแดง,จุดเชื่อมต่อ,13.7368225,100.5038154
+4-4,18O0QbMdHgbHJKgSedQE8YiKBW3BWGck,วงเวียนใหญ่,จุดเชื่อมต่อ,13.7246069,100.4919321
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,ตลาดสี่เสาเทเวศน์,เทเวศร์ (ตลาดสี่เสาเทเวศร์),13.7704163,100.5050315
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,ราชดำริ,จุดเชื่อมต่อ,13.73945,100.53944
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,เจริญนคร,จุดเชื่อมต่อ,13.726478,100.509032
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,ท่าพระ,จุดเชื่อมต่อ,13.729653,100.474163
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,จรัญฯ 13,จุดเชื่อมต่อ,13.73961,100.47077
+4-35,1uOQ4k0LyQE8mbQ1AX0Ex_RLXbyH61dg,ไฟฉาย,จุดเชื่อมต่อ,13.7550791,100.4692286
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ท่าเรือปากเกร็ด,ท่าเรือปากเกร็ด,13.9135678,100.4958057
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,Wongwian Yai Market,วงเวียนใหญ่,13.72565,100.49349
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ปากเกร็ด,จุดเชื่อมต่อ,13.915396,100.4948258
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,แยกปากเกร็ด,จุดเชื่อมต่อ,13.9064372,100.5053929
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,กรมชลประทาน,จุดเชื่อมต่อ,13.89861,100.50712
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,สามัคคี,จุดเชื่อมต่อ,13.8891968,100.5106488
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,สนามบินน้ำ,จุดเชื่อมต่อ,13.8741832,100.5163222
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,แคราย,จุดเชื่อมต่อ,13.8625,100.52077
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,ช่องนนทรี,จุดเชื่อมต่อ,13.72373,100.52943
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,วงเวียนใหญ่,จุดเชื่อมต่อ,13.7246069,100.4919321
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,เจริญนคร,จุดเชื่อมต่อ,13.726478,100.509032
+3-50,1CxzbkZZsK2fUbwNPqwEsaWgGbDxzbfg,กรุงธนบุรี,จุดเชื่อมต่อ,13.721103,100.503684
+4-20,1mVh-JSAbA6JB6zLrUY_TLEeOksx_73g,ท่ารถเจริญนคร (สาย 111),เจริญนคร (สถานีตำรวจสำเหร่),13.70707,100.49205
+4-20,1mVh-JSAbA6JB6zLrUY_TLEeOksx_73g,เจริญนคร,จุดเชื่อมต่อ,13.726478,100.509032
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,ตลาดพลู,สถานีรถไฟฟ้าตลาดพลู,13.7142104,100.4768237
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,โพธิ์นิมิตร,จุดเชื่อมต่อ,13.71916,100.48584
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,พระอาทิตย์,จุดเชื่อมต่อ,13.7635551,100.494159
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,สนามกีฬาแห่งชาติ,จุดเชื่อมต่อ,13.746473,100.529073
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,ราชดำริ,จุดเชื่อมต่อ,13.73945,100.53944
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,วงเวียนใหญ่,จุดเชื่อมต่อ,13.7246069,100.4919321
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,สามยอด,จุดเชื่อมต่อ,13.7472014,100.5022359
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,ท่าเตียน,จุดเชื่อมต่อ,13.7461485,100.4899344
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+4-2,1xSX-t-M_O2Zi1GVC5vtpZC712MZ6Zqk,ท่าพระจันทร์,จุดเชื่อมต่อ,13.7565564,100.4888779
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,อู่ฟาร์มจระเข้,ปากน้ำ (อู่ฟาร์มจระเข้สมุทรปราการ),13.572853,100.595201
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,อู่หมอชิต,สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2,13.8110351,100.5478699
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,ท่าเรือข้ามฟากตลาดปากน้ำ,จุดเชื่อมต่อ,13.5949218,100.5956837
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,ปากน้ำ,จุดเชื่อมต่อ,13.6020916,100.5971145
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,โรงเรียนนายเรือ,จุดเชื่อมต่อ,13.60844,100.59488
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,ช้างเอราวัณ,จุดเชื่อมต่อ,13.62145,100.59011
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+3-24E,10uYT4sum3pQVs4RM5uB6aGNd7NaoDHs,ราชปรารถ,จุดเชื่อมต่อ,13.7550815,100.542162
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,อู่ฟาร์มจระเข้,ปากน้ำ (อู่ฟาร์มจระเข้สมุทรปราการ),13.572853,100.595201
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,อู่แสมดำ,แสมดำ,13.6217309,100.3856048
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,ปากน้ำ,จุดเชื่อมต่อ,13.6020916,100.5971145
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,โรงเรียนนายเรือ,จุดเชื่อมต่อ,13.60844,100.59488
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,ช้างเอราวัณ,จุดเชื่อมต่อ,13.62145,100.59011
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-17E,1M9F6xckoO4fPiAVsJEjpJxn7yEEq_Sc,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,อู่ฟาร์มจระเข้,ปากน้ำ,13.572853,100.595201
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,สายใต้ใหม่ ตลิ่งชัน (ท่ารถเมล์เข้าเมือง),สถานีขนส่งผู้โดยสารกรุงเทพฯ (สายใต้ใหม่),13.7801069,100.4245135
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,ท่าเรือข้ามฟากตลาดปากน้ำ,จุดเชื่อมต่อ,13.5949218,100.5956837
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,ปากน้ำ,จุดเชื่อมต่อ,13.6020916,100.5971145
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,โรงเรียนนายเรือ,จุดเชื่อมต่อ,13.60844,100.59488
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,ช้างเอราวัณ,จุดเชื่อมต่อ,13.62145,100.59011
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-22E,1mhC-v4V3AyCZWF-OkQAhq2bM2R8T7do,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+2-25,11u04sTUmBSHhHKD4Wp01_HwkQfWbrfE,ป้ายรถประจำทาง เคหะบางบัวทอง,หมู่บ้านบัวทองเคหะ,13.936923,100.3977651
+2-25,11u04sTUmBSHhHKD4Wp01_HwkQfWbrfE,ตลาดสี่เสาเทเวศน์,เทเวศร์,13.7704163,100.5050315
+2-25,11u04sTUmBSHhHKD4Wp01_HwkQfWbrfE,คลองบางไผ่,จุดเชื่อมต่อ,13.8923533,100.4082562
+2-25,11u04sTUmBSHhHKD4Wp01_HwkQfWbrfE,ตลาดบางใหญ่,จุดเชื่อมต่อ,13.8809779,100.4092184
+2-25,11u04sTUmBSHhHKD4Wp01_HwkQfWbrfE,ขนส่งผู้โดยสารฯ (สายใต้ใหม่),จุดเชื่อมต่อ,13.7809852,100.4230647
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,ป้ายรถประจำทาง เคหะบางบัวทอง,หมู่บ้านบัวทองเคหะ,13.936923,100.3977651
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,อู่หมอชิต,สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจัดร) หมอชิต 2,13.8110351,100.5478699
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,คลองบางไผ่,จุดเชื่อมต่อ,13.8923533,100.4082562
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,ตลาดบางใหญ่,จุดเชื่อมต่อ,13.8809779,100.4092184
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,สามแยกบางใหญ่,จุดเชื่อมต่อ,13.87463,100.41943
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,บางพลู,จุดเชื่อมต่อ,13.875723,100.43391
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,บางรักใหญ่,จุดเชื่อมต่อ,13.876655,100.4449102
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,บางรักน้อยท่าอิฐ,จุดเชื่อมต่อ,13.87467,100.45621
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,ไทรม้า,จุดเชื่อมต่อ,13.8705269,100.4666401
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,สะพานพระนั่งเกล้า,จุดเชื่อมต่อ,13.870313,100.4803639
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,แยกนนทบุรี 1,จุดเชื่อมต่อ,13.8659187,100.4942475
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,บางกระสอ,จุดเชื่อมต่อ,13.861694,100.5044336
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,ศูนย์ราชการนนทบุรี,จุดเชื่อมต่อ,13.8601476,100.5132409
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-20,1pIHN5it2930Z9gxtT-eQuWIhfJTXLsk,บางเขน,จุดเชื่อมต่อ,13.8469619,100.5607316
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,ป้ายรถประจำทาง เคหะบางบัวทอง,หมู่บ้านบัวทองเคหะ,13.936923,100.3977651
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,สถานีบางซื่อ,สถานีรถไฟฟ้าบางซื่อ,13.80322,100.53945
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,คลองบางไผ่,จุดเชื่อมต่อ,13.8923533,100.4082562
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,ตลาดบางใหญ่,จุดเชื่อมต่อ,13.8809779,100.4092184
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,แยกติวานนท์,จุดเชื่อมต่อ,13.8396452,100.5148416
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,วงศ์สว่าง,จุดเชื่อมต่อ,13.8298595,100.5264979
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,บางซ่อน,จุดเชื่อมต่อ,13.8202164,100.5325217
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,เตาปูน,จุดเชื่อมต่อ,13.8061278,100.530761
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,บางซื่อ,จุดเชื่อมต่อ,13.803071,100.5391895
+2-33,1aMIrSDb7dMlyscqJwE2Cm7V2tSa6GTs,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+2-29,1Z77b70SgZQFlroGLw8nsXK3xEpPiXL4,องค์การขนส่งมวลชนกรุงเทพฯ เขต 7 อู่ไทรน้อย (หนองเชียงโคต),อู่ไทรน้อย,13.954508,100.351004
+2-29,1Z77b70SgZQFlroGLw8nsXK3xEpPiXL4,เซ็นทรัลพระราม 2,เซ็นทรัลพระราม 2,13.662977,100.4395413
+2-29,1Z77b70SgZQFlroGLw8nsXK3xEpPiXL4,ตลาดบางใหญ่,จุดเชื่อมต่อ,13.8809779,100.4092184
+2-29,1Z77b70SgZQFlroGLw8nsXK3xEpPiXL4,คลองบางไผ่,จุดเชื่อมต่อ,13.8923533,100.4082562
+2-29,1Z77b70SgZQFlroGLw8nsXK3xEpPiXL4,หลักสอง,จุดเชื่อมต่อ,13.7109552,100.4100241
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ศรีเอี่ยม,ศรีเอี่ยม,13.6663,100.64436
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,อู่บางเขน,บางเขน,13.8695121,100.5923565
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,กรมทหารราบที่ 11,จุดเชื่อมต่อ,13.867528,100.59194
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,บางบัว,จุดเชื่อมต่อ,13.855994,100.585171
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,กรมป่าไม้,จุดเชื่อมต่อ,13.8502601,100.5817619
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,มหาวิทยาลัยเกษตรศาสตร์,จุดเชื่อมต่อ,13.8422956,100.5771266
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ลาดพร้าว,จุดเชื่อมต่อ,13.80643,100.575
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ลาดพร้าว,จุดเชื่อมต่อ,13.8061019,100.5736521
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,สถานีพระราม 9,จุดเชื่อมต่อ,13.75723,100.565112
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,คลองตัน,จุดเชื่อมต่อ,13.744097,100.5896845
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,กลันตัน,จุดเชื่อมต่อ,13.72562,100.64175
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ศรีนุช,จุดเชื่อมต่อ,13.71276,100.64375
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ศรีนครินทร์ 38,จุดเชื่อมต่อ,13.70061,100.64658
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,สวนหลวง ร. 9,จุดเชื่อมต่อ,13.69079,100.64709
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ศรีอุดม,จุดเชื่อมต่อ,13.67778,100.64606
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,ศรีเอี่ยม,จุดเชื่อมต่อ,13.6663,100.64436
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,อโศก,จุดเชื่อมต่อ,13.749458,100.5638356
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+3-30,1-2eqY5z__Sy5kCp80jp018VL0BqleYI,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,ท่าเรือปากเกร็ด,ท่าเรือปากเกร็ด,13.9135678,100.4958057
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,วัดโพธิ์,วัดโพธิ์,13.747177,100.4930037
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,แยกปากเกร็ด,จุดเชื่อมต่อ,13.9064372,100.5053929
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,กรมชลประทาน,จุดเชื่อมต่อ,13.89861,100.50712
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,สามัคคี,จุดเชื่อมต่อ,13.8891968,100.5106488
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,สนามบินน้ำ,จุดเชื่อมต่อ,13.8741832,100.5163222
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,แคราย,จุดเชื่อมต่อ,13.8625,100.52077
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,กระทรวงสาธารณะสุข,จุดเชื่อมต่อ,13.84869,100.5147
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,บางโพ,จุดเชื่อมต่อ,13.806386,100.521042
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,ปากเกร็ด,จุดเชื่อมต่อ,13.915396,100.4948258
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,นนทบุรี,จุดเชื่อมต่อ,13.8421721,100.4912241
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,พระอาทิตย์,จุดเชื่อมต่อ,13.7635551,100.494159
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,ท่าเตียน,จุดเชื่อมต่อ,13.7461485,100.4899344
+2-5,1bBTxEyB7oFAfyB8vEEpUptiaSz-XHys,ท่าพระจันทร์,จุดเชื่อมต่อ,13.7565564,100.4888779
+2-31E,1epmxFxnhjU34237YFDxSGe0sJGZK5ig,หลังแยกศรีสมาน,ศรีสมาน,13.93454,100.56269
+2-31E,1epmxFxnhjU34237YFDxSGe0sJGZK5ig,อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),อนุสาวรีย์ชัยสมรภูมิ,13.7656692,100.5379688
+2-31E,1epmxFxnhjU34237YFDxSGe0sJGZK5ig,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-31E,1epmxFxnhjU34237YFDxSGe0sJGZK5ig,ศรีรัช,จุดเชื่อมต่อ,13.900575,100.5398895
+2-21E,1UHIjTnPe89h2MMNPmsU9bgmN2_hTfPk,ท่ารถเมืองทองธานีสาย 166,ท่ารถเมืองทองธานี,13.9171059,100.5519031
+2-21E,1UHIjTnPe89h2MMNPmsU9bgmN2_hTfPk,ท่าเรือปากเกร็ด,ท่าเรือปากเกร็ด,13.9135678,100.4958057
+2-21E,1UHIjTnPe89h2MMNPmsU9bgmN2_hTfPk,อนุสาวรีย์ชัยสมรภูมิ (เกาะพหลโยธิน),อนุสาวรีย์ชัยสมรภูมิ,13.7656692,100.5379688
+2-21E,1UHIjTnPe89h2MMNPmsU9bgmN2_hTfPk,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-21E,1UHIjTnPe89h2MMNPmsU9bgmN2_hTfPk,ปากเกร็ด,จุดเชื่อมต่อ,13.915396,100.4948258
+2-21E,1UHIjTnPe89h2MMNPmsU9bgmN2_hTfPk,ศรีรัช,จุดเชื่อมต่อ,13.900575,100.5398895
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ท่ารถเมกาบางนา,เมกาบางนา,13.64876,100.67968
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ตลาดบางบอน,บางบอน,13.67351,100.42458
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ศรีลาซาล,จุดเส้นทาง,13.65599,100.64231
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ศรีแบริ่ง,จุดเส้นทาง,13.64458,100.63685
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ศรีด่าน,จุดเส้นทาง,13.63194,100.62941
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ศรีเทพา,จุดเส้นทาง,13.62784,100.62646
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,ทิพวัล,จุดเส้นทาง,13.63743,100.60866
+3-31,1pIH-PUe_T4n8aixt2ErExrB-aE7G2o4,สำโรง,จุดเส้นทาง,13.64512,100.59646
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,อู่แพรกษาบ่อดิน,แพรกษา (โรงเรียนปทุมคงคา สมุทรปราการ),13.5622634,100.620333
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,"ท่ารถคลองคูเมืองเดิม (สาย 2,25,508)",ท่าช้าง,13.749469,100.496212
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,แพรกษา,จุดเชื่อมต่อ,13.584324,100.608027
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,สายลวด,จุดเชื่อมต่อ,13.5776895,100.6053599
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,ท่าเรือข้ามฟากตลาดปากน้ำ,จุดเชื่อมต่อ,13.5949218,100.5956837
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,ปากน้ำ,จุดเชื่อมต่อ,13.6020916,100.5971145
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,โรงเรียนนายเรือ,จุดเชื่อมต่อ,13.6085487,100.5948032
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,ช้างเอราวัณ,จุดเชื่อมต่อ,13.62145,100.59011
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,ปู่เจ้า,จุดเชื่อมต่อ,13.6372778,100.5920068
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,สำโรง,จุดเชื่อมต่อ,13.646192,100.595653
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,สำโรง,จุดเชื่อมต่อ,13.64512,100.59646
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,แบริ่ง,จุดเชื่อมต่อ,13.6612628,100.6018075
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,บางนา,จุดเชื่อมต่อ,13.668148,100.60467
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,หัวลำโพง,จุดเชื่อมต่อ,13.7378472,100.5171723
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,กรุงเทพ,จุดเชื่อมต่อ,13.7393362,100.5167954
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,วัดมังกร,จุดเชื่อมต่อ,13.74204,100.51021
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,สามยอด,จุดเชื่อมต่อ,13.7472014,100.5022359
+3-7E,1q0qrshjmDYSiBscyMnerfPL8a90ZNS0,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,อู่แพรกษาบ่อดิน,แพรกษา,13.5622634,100.620333
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,อู่หมอชิต,สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2,13.8110351,100.5478699
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,แพรกษา,จุดเชื่อมต่อ,13.584324,100.608027
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,สายลวด,จุดเชื่อมต่อ,13.5776895,100.6053599
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีด่าน,จุดเชื่อมต่อ,13.63194,100.62941
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีแบริ่ง,จุดเชื่อมต่อ,13.64458,100.63685
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีลาซาล,จุดเชื่อมต่อ,13.65599,100.64231
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีเอี่ยม,จุดเชื่อมต่อ,13.6663,100.64436
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีอุดม,จุดเชื่อมต่อ,13.67778,100.64606
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,สวนหลวง ร. 9,จุดเชื่อมต่อ,13.69079,100.64709
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีนครินทร์ 38,จุดเชื่อมต่อ,13.70061,100.64658
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีนุช,จุดเชื่อมต่อ,13.71276,100.64375
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,กลันตัน,จุดเชื่อมต่อ,13.72562,100.64175
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,หัวหมาก,จุดเชื่อมต่อ,13.7364,100.64122
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีกรีฑา,จุดเชื่อมต่อ,13.75075,100.6449
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,แยกลำสาลี,จุดเชื่อมต่อ,13.76167,100.64553
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว 71,จุดเชื่อมต่อ,13.78731,100.60712
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,โชคชัย 4,จุดเชื่อมต่อ,13.79444,100.59436
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ภาวนา,จุดเชื่อมต่อ,13.80012,100.58424
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว,จุดเชื่อมต่อ,13.8061019,100.5736521
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+3-19E,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ท่าเรือข้ามฟากตลาดปากน้ำ,จุดเชื่อมต่อ,13.5949218,100.5956837
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,อู่แพรกษาบ่อดิน,แพรกษา,13.5622634,100.620333
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,อู่หมอชิต,สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2,13.8110351,100.5478699
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,แพรกษา,จุดเชื่อมต่อ,13.584324,100.608027
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,สายลวด,จุดเชื่อมต่อ,13.5776895,100.6053599
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีด่าน,จุดเชื่อมต่อ,13.63194,100.62941
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีแบริ่ง,จุดเชื่อมต่อ,13.64458,100.63685
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีลาซาล,จุดเชื่อมต่อ,13.65599,100.64231
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีเอี่ยม,จุดเชื่อมต่อ,13.6663,100.64436
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีอุดม,จุดเชื่อมต่อ,13.67778,100.64606
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,สวนหลวง ร. 9,จุดเชื่อมต่อ,13.69079,100.64709
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีนครินทร์ 38,จุดเชื่อมต่อ,13.70061,100.64658
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีนุช,จุดเชื่อมต่อ,13.71276,100.64375
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,กลันตัน,จุดเชื่อมต่อ,13.72562,100.64175
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,หัวหมาก,จุดเชื่อมต่อ,13.7364,100.64122
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ศรีกรีฑา,จุดเชื่อมต่อ,13.75075,100.6449
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,แยกลำสาลี,จุดเชื่อมต่อ,13.76167,100.64553
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว 71,จุดเชื่อมต่อ,13.78731,100.60712
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,โชคชัย 4,จุดเชื่อมต่อ,13.79444,100.59436
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ภาวนา,จุดเชื่อมต่อ,13.80012,100.58424
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ลาดพร้าว,จุดเชื่อมต่อ,13.8061019,100.5736521
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+3-18,12hKKHPjF7DksaIx2dHvfKY0_xM6b10Q,ท่าเรือข้ามฟากตลาดปากน้ำ,จุดเชื่อมต่อ,13.5949218,100.5956837
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,อู่คลองเตย,คลองเตย,13.715989,100.5653826
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ตลาดปัฐวิกรณ์,ปัฐวิกรณ์,13.8121607,100.6512385
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,คลองเตย,จุดเชื่อมต่อ,13.7222992,100.5539149
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ราชดำริ,จุดเชื่อมต่อ,13.73945,100.53944
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ชิดลม,จุดเชื่อมต่อ,13.7440937,100.5430647
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ท่าเรือประตูน้ำ (ขาเข้า),จุดเชื่อมต่อ,13.749363,100.5413385
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ราชปรารถ,จุดเชื่อมต่อ,13.7550815,100.542162
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,ภาวนา,จุดเชื่อมต่อ,13.80012,100.58424
+3-38,1IsWM_lOu_USUOFrYiP2R0IaC91r6fVk,โชคชัย 4,จุดเชื่อมต่อ,13.79444,100.59436
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,ท่าเรือคลองเตย,ท่าเรือคลองเตย,13.7099722,100.5636291
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,มิวเซียมสยาม,สถานีรถไฟฟ้าสนามไชย,13.7443377,100.4945568
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,สนามไชย,จุดเชื่อมต่อ,13.7438643,100.4946614
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,ท่าเตียน,จุดเชื่อมต่อ,13.7461485,100.4899344
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,ยศเส,จุดเชื่อมต่อ,13.7469571,100.5164403
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,สนามกีฬาแห่งชาติ,จุดเชื่อมต่อ,13.746473,100.529073
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,คลองเตย,จุดเชื่อมต่อ,13.7222992,100.5539149
+3-41,1aPZDMRZHD9p1ynmUmmHuWisEkqy0joI,ท่าพระจันทร์,จุดเชื่อมต่อ,13.7565564,100.4888779
+3-46,12VJl8kW33D7cgOKVCRduN2-jYWc_qXs,ท่าเรือคลองเตย,ท่าเรือคลองเตย,13.7099722,100.5636291
+3-46,12VJl8kW33D7cgOKVCRduN2-jYWc_qXs,ตลาดสี่เสาเทเวศน์,เทเวศร์,13.7704163,100.5050315
+3-46,12VJl8kW33D7cgOKVCRduN2-jYWc_qXs,เอกมัย,จุดเชื่อมต่อ,13.7195166,100.5851075
+3-46,12VJl8kW33D7cgOKVCRduN2-jYWc_qXs,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ป้ายรถประจำทาง ท่าคลองเตย 2,คลองเตย,13.7162456,100.5657804
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,อู่หมอชิต,สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2,13.8110351,100.5478699
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ศูนย์การประชุมแห่งชาติสิริกิติ์,จุดเชื่อมต่อ,13.7231519,100.5601019
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,สุขุมวิท,จุดเชื่อมต่อ,13.7385266,100.5614475
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,เพชรบุรี,จุดเชื่อมต่อ,13.7487037,100.5631241
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,สถานีรถไฟฟ้าใต้ดินสุทธิสาร,จุดเชื่อมต่อ,13.7898476,100.5741786
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ลาดพร้าว,จุดเชื่อมต่อ,13.80643,100.575
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ลาดพร้าว,จุดเชื่อมต่อ,13.8061019,100.5736521
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,อโศก,จุดเชื่อมต่อ,13.7370587,100.5603061
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,พหลโยธิน 24,จุดเชื่อมต่อ,13.82403,100.5664586
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,มักกะสัน,จุดเชื่อมต่อ,13.7511902,100.5607675
+3-47,1qlyJhio2jqujMtZaSLZ6rhsX9ssN1XM,อโศก,จุดเชื่อมต่อ,13.749458,100.5638356
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,อู่คลองเตย,วงกลมคลองเตย,13.7161089,100.5654094
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,ตลาดพลู,สถานีรถไฟฟ้าตลาดพลู,13.7142104,100.4768237
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,คลองเตย,จุดเชื่อมต่อ,13.7222992,100.5539149
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,กรุงธนบุรี,จุดเชื่อมต่อ,13.721103,100.503684
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,โพธิ์นิมิตร,จุดเชื่อมต่อ,13.71916,100.48584
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,สุรศักดิ์,จุดเชื่อมต่อ,13.719228,100.5215297
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,เซนต์หลุยส์,จุดเชื่อมต่อ,13.72091,100.52692
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,ตลาดพลู,จุดเชื่อมต่อ,13.7142104,100.4768237
+3-51,1y1QNPExleeGAnkL-vMQ-_hAg5O7LOjo,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+3-40,1lnUmkMQe5TF1Nl4su5wN4ZoLCUxQOG4,รพ.เจริญกรุงประชารักษ์,ถนนตก (รพ.เจริญกรุงประชารักษ์),13.69435,100.49394
+3-40,1lnUmkMQe5TF1Nl4su5wN4ZoLCUxQOG4,ตลาดแฮปปี้แลนด์,แฮปปี้แลนด์,13.7715167,100.6416877
+3-40,1lnUmkMQe5TF1Nl4su5wN4ZoLCUxQOG4,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+3-40,1lnUmkMQe5TF1Nl4su5wN4ZoLCUxQOG4,คลองเตย,จุดเชื่อมต่อ,13.7222992,100.5539149
+3-40,1lnUmkMQe5TF1Nl4su5wN4ZoLCUxQOG4,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+3-42,10QO3MCnTh9TqR_WogG-NvZy1GyvjXZo,ท่ารถสาธุประดิษฐ์ (สาย 62),ท่าเรือสาธุประดิษฐ์,13.6781256,100.528402
+3-42,10QO3MCnTh9TqR_WogG-NvZy1GyvjXZo,อนุสาวรีย์ชัยสมรภูมิ (เกาะพญาไท),อนุสาวรีย์ชัยสมรภูมิ,13.7643571,100.5384787
+3-42,10QO3MCnTh9TqR_WogG-NvZy1GyvjXZo,ท่าเรือข้ามฟาก สาธุประดิษฐ์ - วัดบางพึ่ง,จุดเชื่อมต่อ,13.677386,100.5275528
+3-42,10QO3MCnTh9TqR_WogG-NvZy1GyvjXZo,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+3-42,10QO3MCnTh9TqR_WogG-NvZy1GyvjXZo,เพลินจิต,จุดเชื่อมต่อ,13.743044,100.548974
+3-42,10QO3MCnTh9TqR_WogG-NvZy1GyvjXZo,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+3-20E,1E4dy8m34c24pX6Fy1J5ze_BFsGdscP0,มหาวิทยาลัยรามคำแหง วิทยาเขตปัจฉิมสวัสดิ์ - สุวรรณนภาศรี (รามคำแหง 2 - บางนา),ม.รามคำแหง (บางนา),13.667982,100.6840839
+3-20E,1E4dy8m34c24pX6Fy1J5ze_BFsGdscP0,เซ็นทรัลพระราม 3,เซ็นทรัลพระราม 3,13.6974243,100.5381642
+3-20E,1E4dy8m34c24pX6Fy1J5ze_BFsGdscP0,อุดมสุข,จุดเชื่อมต่อ,13.6799216,100.6094882
+3-20E,1E4dy8m34c24pX6Fy1J5ze_BFsGdscP0,ปุณณวิถี,จุดเชื่อมต่อ,13.689267,100.608987
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,อู่พระราม 9,พระราม 9,13.759347,100.572926
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,ท่าน้ำสี่พระยา,ท่าเรือสี่พระยา,13.7300225,100.514495
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,ราชเทวี,จุดเชื่อมต่อ,13.7519875,100.5315773
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+2-40,1e9HlcTmAFl8_yNUaAoUmr03i-R60IwI,ท่าเรือข้ามฟากสี่พระยา,จุดเชื่อมต่อ,13.72948,100.5131
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,อู่พระราม 9,พระราม9 (แยกผังเมือง),13.7593341,100.5729422
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,สนามเป้า,จุดเชื่อมต่อ,13.772642,100.542103
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,อารีย์,จุดเชื่อมต่อ,13.779689,100.544646
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,ราชเทวี,จุดเชื่อมต่อ,13.7519875,100.5315773
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,ARL พญาไท,จุดเชื่อมต่อ,13.7567379,100.5348422
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,สถานีพระราม 9,จุดเชื่อมต่อ,13.7579204,100.5655733
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,ราชปรารภ,จุดเชื่อมต่อ,13.7550222,100.5421223
+2-44,19_zy7bGo7hakeLUyLniZSIXSjaZSfdI,ARL ราชปรารถ,จุดเชื่อมต่อ,13.7550815,100.542162
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,Opposite Bangkok City Hall 2 Bus Terminal 1,ศาลาว่าการกรุงเทพมหานคร 2,13.7684073,100.5544164
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,ตรงข้ามท่าพระราม 7,ท่าเรือพระราม 7,13.8126144,100.5132753
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,ลาดพร้าว,จุดเชื่อมต่อ,13.8061019,100.5736521
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,ลาดพร้าว,จุดเชื่อมต่อ,13.80643,100.575
+3-49,1eVpL0jLaD_w8FJQ-i7TEeSTu4FivC6A,ท่าเรือพระราม 7,จุดเชื่อมต่อ,13.8128487,100.5135121
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,อู่แสมดำ,แสมดำ,13.6217309,100.3856048
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,จุฬาฯ (คณะรัฐศาสตร์),จุฬาลงกรณ์มหาวิทยาลัย,13.733951,100.5340772
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,คลองเตย,จุดเชื่อมต่อ,13.7222992,100.5539149
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+4-24E,19Pspvs4r5axWamb44dJrZOQhJ6r2LlM,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,สมุทรสาคร,สมุทรสาคร,13.5470193,100.2607899
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,จอดส่งผู้โดยสาร หน้า KFC Central Mahachai (ท่ารถ สาย 105(4-18)),สมุทรสาคร,13.5727118,100.2896894
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,BTS กรุงธนบุรี (ทางออก 3),สถานีรถไฟฟ้ากรุงธนบุรี,13.7212389,100.5040444
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,กรุงธนบุรี,จุดเชื่อมต่อ,13.721103,100.503684
+4-18,1pDMF0DX9PRCYmzg3WfHN4qtSfVCSzAU,เจริญนคร,จุดเชื่อมต่อ,13.726478,100.509032
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,อู่แสมดำ,แสมดำ,13.6217309,100.3856048
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,ตรงข้ามพาลาเดียมประตูน้ำ,ประตูน้ำ,13.7496682,100.542353
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,วงเวียนใหญ่,จุดเชื่อมต่อ,13.72105,100.49523
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,กรุงธนบุรี,จุดเชื่อมต่อ,13.72085,100.50272
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,ศาลาแดง,จุดเชื่อมต่อ,13.7284782,100.5341135
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,สีลม,จุดเชื่อมต่อ,13.7292504,100.5365446
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,ท่าสะพานวิทยุ,จุดเชื่อมต่อ,13.7482666,100.5481779
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,ท่าเรือประตูน้ำ (ขาเข้า),จุดเชื่อมต่อ,13.749363,100.5413385
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,ราชดำริ,จุดเชื่อมต่อ,13.73945,100.53944
+4-14,1HpqxDTgVniPwyjUF9jxB1-_oCcu4OJ4,กรุงธนบุรี,จุดเชื่อมต่อ,13.721103,100.503684
+4-12,1hTsthwM46BgUStlzzGL0R7PWHc1ZxAk,อู่แสมดำ,แสมดำ,13.6217309,100.3856048
+4-12,1hTsthwM46BgUStlzzGL0R7PWHc1ZxAk,วัดบวรนิเวศฯ (ฝั่งบวรนิเวศน์),บางลำพู,13.7604,100.49948
+4-12,1hTsthwM46BgUStlzzGL0R7PWHc1ZxAk,บางขุนนนท์,จุดเชื่อมต่อ,13.7631942,100.473206
+4-12,1hTsthwM46BgUStlzzGL0R7PWHc1ZxAk,ไฟฉาย,จุดเชื่อมต่อ,13.7550791,100.4692286
+4-12,1hTsthwM46BgUStlzzGL0R7PWHc1ZxAk,จรัญฯ 13,จุดเชื่อมต่อ,13.73961,100.47077
+4-12,1hTsthwM46BgUStlzzGL0R7PWHc1ZxAk,ท่าพระ,จุดเชื่อมต่อ,13.729653,100.474163
+4-64,1A8Qvnbs6TgLY64aPHhHOW8oNARk6TV4,อู่วัดไร่ขิง,วัดไร่ขิง,13.74554,100.2610846
+4-64,1A8Qvnbs6TgLY64aPHhHOW8oNARk6TV4,อนุสาวรีย์ประชาธิปไตย,อนุเสาวรีย์ประชาธิปไตย,13.756671,100.5018568
+4-64,1A8Qvnbs6TgLY64aPHhHOW8oNARk6TV4,ทางแยกต่างระดับนครชัยศรี,(เพิ่มช่วง)แยกต่างระดับนครชัยศรี - อนุสาวรีย์ประชาธิปไตย,13.7639969,100.1858993
+4-64,1A8Qvnbs6TgLY64aPHhHOW8oNARk6TV4,สายใต้ใหม่,จุดเชื่อมต่อ,13.7809852,100.4230647
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,ท่ารถวัดศรีนวลธรรมวิมล (สาย 80),วัดศรีนวลธรรมวิมล,13.657154,100.343557
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,ม.ธรรมศาสตร์,สนามหลวง (ม.ธรรมศาสตร์),13.7566325,100.4922932
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,หลักสอง,จุดเชื่อมต่อ,13.7109552,100.4100241
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,บางแค,จุดเชื่อมต่อ,13.7119364,100.4223971
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,ภาษีเจริญ,จุดเชื่อมต่อ,13.7128776,100.4341782
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,บางหว้า,จุดเชื่อมต่อ,13.7203785,100.4571807
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,บางหว้า,จุดเชื่อมต่อ,13.72059,100.45776
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,บางไผ่,จุดเชื่อมต่อ,13.724613,100.465214
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,ท่าพระ,จุดเชื่อมต่อ,13.729653,100.474163
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,จรัญฯ 13,จุดเชื่อมต่อ,13.73961,100.47077
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,ไฟฉาย,จุดเชื่อมต่อ,13.7550791,100.4692286
+4-43,1E80GpAKQ2EimHMeuz3FVxQtzJyuwEQk,บางขุนนนท์,จุดเชื่อมต่อ,13.7631942,100.473206
+4-59,1TwxylQg4nrEKIdRThbUwZzSfC9snKZk,สถานีชุมทางตลิ่งชัน,สถานีรถไฟชุมทางตลิ่งชัน,13.78962,100.43882
+4-59,1TwxylQg4nrEKIdRThbUwZzSfC9snKZk,ที่ว่าการอำเภอกระทุ่มแบน,กระทุ่มแบน,13.6542584,100.2674264
+4-59,1TwxylQg4nrEKIdRThbUwZzSfC9snKZk,ชุมทางตลิ่งชัน,สถานีรถไฟชุมทางตลิ่งชัน - กระทุ่มแบน,13.789372,100.4393546
+4-59,1TwxylQg4nrEKIdRThbUwZzSfC9snKZk,หลักสอง,จุดเชื่อมต่อ,13.7109552,100.4100241
+4-59,1TwxylQg4nrEKIdRThbUwZzSfC9snKZk,บางแค,จุดเชื่อมต่อ,13.7119364,100.4223971
+4-59,1TwxylQg4nrEKIdRThbUwZzSfC9snKZk,ท่ารถ 189 (4-59) วัดบางยาง,ท่ารถ,13.64463,100.20733
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,ตลาดวงศ์เจริญ,ตลาดวงศ์เจริญ,13.75734,100.38113
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,อู่หมอชิต,สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2,13.8110351,100.5478699
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,สนามเป้า,จุดเชื่อมต่อ,13.772642,100.542103
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,อารีย์,จุดเชื่อมต่อ,13.779689,100.544646
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,สะพานควาย,จุดเชื่อมต่อ,13.7937663,100.5497095
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,บางหว้า,จุดเชื่อมต่อ,13.72059,100.45776
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,หลักสอง,จุดเชื่อมต่อ,13.7109552,100.4100241
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,บางแค,จุดเชื่อมต่อ,13.7119364,100.4223971
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,ภาษีเจริญ,จุดเชื่อมต่อ,13.7128776,100.4341782
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,เพชรเกษม 48,จุดเชื่อมต่อ,13.7155209,100.4456141
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,บางหว้า,จุดเชื่อมต่อ,13.7203785,100.4571807
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,บางไผ่,จุดเชื่อมต่อ,13.724613,100.465214
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,ไฟฉาย,จุดเชื่อมต่อ,13.7550791,100.4692286
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,จรัญฯ 13,จุดเชื่อมต่อ,13.73961,100.47077
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,ท่าพระ,จุดเชื่อมต่อ,13.729653,100.474163
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+4-60,1Wyp3aWbT-tq6rV_qyIggMgY6TwE56jw,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+4-42,1IFh919EUSfzyRBji5hL1VxoFF0U6tVY,ตลาดวงศ์เจริญ,ตลาดวงศ์เจริญ,13.75734,100.38113
+4-42,1IFh919EUSfzyRBji5hL1VxoFF0U6tVY,ราชประสงค์,ราชประสงค์,13.7459043,100.5403242
+4-42,1IFh919EUSfzyRBji5hL1VxoFF0U6tVY,ราชเทวี,จุดเชื่อมต่อ,13.7519875,100.5315773
+4-42,1IFh919EUSfzyRBji5hL1VxoFF0U6tVY,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+4-42,1IFh919EUSfzyRBji5hL1VxoFF0U6tVY,Southern Terminal,จุดเชื่อมต่อ,13.7809852,100.4230647
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,ท่าน้ำพระประแดง,ท่าเรือพระประแดง,13.6593757,100.5351565
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,อู่บรมราชชนนี,พุทธมณฑล สาย 2 (อู่บรมราชชนนี),13.78582,100.38997
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,บางหว้า,จุดเชื่อมต่อ,13.7203785,100.4571807
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,เพชรเกษม 48,จุดเชื่อมต่อ,13.7155209,100.4456141
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,ภาษีเจริญ,จุดเชื่อมต่อ,13.7128776,100.4341782
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,บางหว้า,จุดเชื่อมต่อ,13.72059,100.45776
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,วุฒากาศ,จุดเชื่อมต่อ,13.71307,100.46884
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,ท่าเรือพระประแดง,จุดเชื่อมต่อ,13.6585377,100.5349321
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,บางแค,จุดเชื่อมต่อ,13.7119364,100.4223971
+4-5,1JI-Q1hqhty3u3D4YvbrDlV6K9wy8k9c,หลักสอง,จุดเชื่อมต่อ,13.7109552,100.4100241
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,ท่ารถสนามหลวง (อนุสาวรีย์ทหารอาสา),สนามหลวง (ม.ธรรมศาสตร์),13.758535,100.493344
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,หลังแยกเทเวศร์,เทเวศร์,13.768651,100.5045777
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,สนามไชย,จุดเชื่อมต่อ (วนซ้าย),13.7438643,100.4946614
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,สามยอด,จุดเชื่อมต่อ (วนซ้าย),13.7472014,100.5022359
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,วัดมังกร,จุดเชื่อมต่อ (วนซ้าย),13.74204,100.51021
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,กรุงเทพ,จุดเชื่อมต่อ (วนขวา),13.7393362,100.5167954
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,หัวลำโพง,จุดเชื่อมต่อ (วนขวา),13.7378472,100.5171723
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,สะพานพุทธ,จุดเชื่อมต่อ (วนขวา),13.7398644,100.4983374
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,พระอาทิตย์,จุดเชื่อมต่อ (วนซ้าย - วนขวา),13.7635551,100.494159
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,ท่าพระจันทร์,จุดเชื่อมต่อ (วนซ้าย - วนขวา),13.7565564,100.4888779
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,ท่าช้าง,จุดเชื่อมต่อ (วนซ้าย - วนขวา),13.75236,100.48823
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,ท่าเตียน,จุดเชื่อมต่อ (วนซ้าย - วนขวา),13.7461485,100.4899344
+2-9,1o2ROm-AGB3MQVHHOOjyVmXzxipL5X8k,ราชินี,จุดเชื่อมต่อ (วนซ้าย - วนขวา),13.7416624,100.4941308
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,ท่าปล่อยรถ,หมู่บ้านนักกีฬาแหลมทอง,13.7428893,100.6951759
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,ป้ายรถประจำทาง ท่าช้างวังหลวง,ท่าช้าง,13.7518444,100.4893054
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,สามยอด,จุดเชื่อมต่อ,13.7472014,100.5022359
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,สนามกีฬาแห่งชาติ,จุดเชื่อมต่อ,13.746473,100.529073
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,ชิดลม,จุดเชื่อมต่อ,13.7440937,100.5430647
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,เพลินจิต,จุดเชื่อมต่อ,13.743044,100.548974
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,พระโขนง,จุดเชื่อมต่อ,13.7151737,100.5912598
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,แยกลำสาลี,จุดเชื่อมต่อ,13.76167,100.64553
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,ARL รามคำแหง,จุดเชื่อมต่อ,13.7429994,100.6001502
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,เอกมัย,จุดเชื่อมต่อ,13.7195166,100.5851075
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,ทองหล่อ,จุดเชื่อมต่อ,13.724286,100.5784296
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,พร้อมพงษ์,จุดเชื่อมต่อ,13.73042,100.5697
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,อโศก,จุดเชื่อมต่อ,13.7370587,100.5603061
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,นานา,จุดเชื่อมต่อ,13.740523,100.555434
+1-53,11j1J46a01pR3ApQwIz5Z4Jc2vlHr-9A,ท่าช้าง,จุดเชื่อมต่อ,13.75236,100.48823
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,อู่มีนบุรี,มีนบุรี,13.8145252,100.7290213
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,หลังแยกวิทยุ,สถานีรถไฟฟ้าลุมพินี,13.7280045,100.5446974
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ตลาดมีนบุรี,จุดเชื่อมต่อ,13.81255,100.72565
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,บางกะปิ,จุดเชื่อมต่อ,13.769,100.63983
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ลาดพร้าว 101,จุดเชื่อมต่อ,13.77436,100.63036
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,มหาดไทย,จุดเชื่อมต่อ,13.77806,100.62369
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ลาดพร้าว 83,จุดเชื่อมต่อ,13.78366,100.61371
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ลาดพร้าว 71,จุดเชื่อมต่อ,13.78731,100.60712
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,โชคชัย 4,จุดเชื่อมต่อ,13.79444,100.59436
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ภาวนา,จุดเชื่อมต่อ,13.80012,100.58424
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,รัชดาภิเษก,จุดเชื่อมต่อ,13.7991493,100.5746134
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,สุทธิสาร,จุดเชื่อมต่อ,13.7897417,100.5742012
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ห้วยขวาง,จุดเชื่อมต่อ,13.7785142,100.5736451
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ศูนย์วัฒนธรรมแห่งประเทศไทย,จุดเชื่อมต่อ,13.7663,100.57026
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,พระราม 9,จุดเชื่อมต่อ,13.7579217,100.5655678
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ราชดำริ,จุดเชื่อมต่อ,13.73945,100.53944
+1-54,1ed8ayK5bldu6FuoV1wn1QOzEDnk16DA,ลุมพินี,จุดเชื่อมต่อ,13.7257642,100.5456664
+1-55E,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,ท่ารถเคหะร่มเกล้า,เคหะร่มเกล้า,13.75903,100.72791
+1-55E,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ (เกาะดินแดง),13.7650923,100.5390813
+1-55E,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-38,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,ท่ารถเคหะร่มเกล้า,เคหะร่มเกล้า,13.75903,100.72791
+1-38,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ (เกาะดินแดง),13.7650923,100.5390813
+1-38,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-50,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,ท่ารถเคหะร่มเกล้า,เคหะร่มเกล้า,13.75903,100.72791
+1-50,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ (เกาะดินแดง),13.7650923,100.5390813
+1-50,12VCg0j0FKzDKPPwfRO-obSoTkI3ZcAc,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,อู่รังสิต,รังสิต,13.985643,100.604024
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,อู่มีนบุรี,มีนบุรี,13.8145252,100.7290213
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,แยก คปอ.,จุดเชื่อมต่อ,13.924983,100.625876
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,พิพิธภัณฑ์กองทัพอากาศ,จุดเชื่อมต่อ,13.917945,100.621715
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,โรงพยาบาลภูมิพลอดุลยเดช,จุดเชื่อมต่อ,13.910722,100.617423
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,สะพานใหม่,จุดเชื่อมต่อ,13.896595,100.609132
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,สายหยุด,จุดเชื่อมต่อ,13.888442,100.604292
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,พหลโยธิน 59,จุดเชื่อมต่อ,13.882454,100.600766
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,รามอินทรา 3,จุดเชื่อมต่อ,13.87082,100.60286
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,ลาดปลาเค้า,จุดเชื่อมต่อ,13.8627,100.61794
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,รามอินทรา ก.ม.4,จุดเชื่อมต่อ,13.85825,100.62618
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,มัยลาภ,จุดเชื่อมต่อ,13.85504,100.63222
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,วัชรพล,จุดเชื่อมต่อ,13.84996,100.64159
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,รามอินทรา ก.ม.6,จุดเชื่อมต่อ,13.8452,100.65033
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,คู้บอน,จุดเชื่อมต่อ,13.84048,100.65907
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,รามอินทรา ก.ม.9,จุดเชื่อมต่อ,13.83383,100.66748
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,วงแหวนรามอินทรา,จุดเชื่อมต่อ,13.82464,100.67704
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,นพรัตน์,จุดเชื่อมต่อ,13.81657,100.68555
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,บางชัน,จุดเชื่อมต่อ,13.81271,100.70341
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,เศรษฐบุตรบำเพ็ญ,จุดเชื่อมต่อ,13.8127,100.71321
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,ตลาดมีนบุรี,จุดเชื่อมต่อ,13.81255,100.72565
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,BTS แยก คปอ. (ทางออก 4),(เสริม) ตลาดไท - แยก คปอ.,13.9260646,100.6266294
+1-68,1qUOEhg0v7qEBxmi3AeTccXhf0QyBhfA,ท่าปล่อย​รถเมล์​ ตลาดไท (520),(เสริม) ตลาดไท - แยก คปอ.,14.0819656,100.6351783
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,หมู่บ้านนักกีฬา,หมู่บ้านนักกีฬาแหลมทอง,13.741544,100.694431
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,ท่าน้ำสี่พระยา,ท่าเรือสี่พระยา,13.7300225,100.514495
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,สี่พระยา,จุดเชื่อมต่อ,13.7283982,100.5133376
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,หัวหมาก,จุดเชื่อมต่อ,13.7380459,100.6451813
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,หัวหมาก,จุดเชื่อมต่อ,13.7364,100.64122
+1-80E,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,คลองตัน,จุดเชื่อมต่อ,13.744097,100.5896845
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,หมู่บ้านนักกีฬา,หมู่บ้านนักกีฬาแหลมทอง,13.741544,100.694431
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,ท่าน้ำสี่พระยา,ท่าเรือสี่พระยา,13.7300225,100.514495
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,สี่พระยา,จุดเชื่อมต่อ,13.7283982,100.5133376
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,MRT สามย่าน,จุดเชื่อมต่อ,13.7323496,100.5299928
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,สยาม,จุดเชื่อมต่อ,13.74561,100.53412
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,ท่าเรือประตูน้ำ (ขาออก),จุดเชื่อมต่อ,13.74921,100.54154
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,หัวหมาก,จุดเชื่อมต่อ,13.7380459,100.6451813
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,หัวหมาก,จุดเชื่อมต่อ,13.7364,100.64122
+1-40,1tbP2XZiDBw2SZY65ukA7PPsDI2nRKA0,คลองตัน,จุดเชื่อมต่อ,13.744097,100.5896845
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,Minburi Market,มีนบุรี,13.81262,100.72812
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,ท่าเรือคลองเตย,ท่าเรือคลองเตย,13.7099722,100.5636291
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,หัวหมาก,จุดเชื่อมต่อ,13.7381496,100.6401853
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,ศรีนุช,จุดเชื่อมต่อ,13.71276,100.64375
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,กลันตัน,จุดเชื่อมต่อ,13.72562,100.64175
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,หัวหมาก,จุดเชื่อมต่อ,13.7364,100.64122
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,ศรีกรีฑา,จุดเชื่อมต่อ,13.75075,100.6449
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,แยกลำสาลี,จุดเชื่อมต่อ,13.76167,100.64553
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,พระโขนง,จุดเชื่อมต่อ,13.7151737,100.5912598
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,สถานีขนส่งผู้โดยสารเอกมัย,จุดเชื่อมต่อ,13.7195704,100.5839991
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,เอกมัย,จุดเชื่อมต่อ,13.7195166,100.5851075
+1-57,1RJTsj3tnrDWGMbe1Ef9WQLoXkd7naIA,ตลาดมีนบุรี,จุดเชื่อมต่อ,13.81255,100.72565
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,อู่บรมราชชนนี,อู่บรมราชชนนี,13.78582,100.38997
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,Southern Terminal,สถานีขนส่งผู้โดยสารกรุงเทพฯ สายใต้ใหม่ (ตลิ่งชัน),13.7809852,100.4230647
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,บางหว้า,จุดเชื่อมต่อ,13.72059,100.45776
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,บางหว้า,จุดเชื่อมต่อ,13.7203785,100.4571807
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,เพชรเกษม 48,จุดเชื่อมต่อ,13.7155209,100.4456141
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,ภาษีเจริญ,จุดเชื่อมต่อ,13.7128776,100.4341782
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,บางแค,จุดเชื่อมต่อ,13.7119364,100.4223971
+4-57,1DEWR3Cvkzuay0QzaOOqtq2jR4SCOkGU,หลักสอง,จุดเชื่อมต่อ,13.7109552,100.4100241
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,อู่พุทธมณฑลสาย 3,อู่พุทธมณฑลสาย 3,13.78828,100.36241
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,Phang Muang Junction,พระราม 9 (แยกผังเมือง),13.7555471,100.5739357
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,สนญ.ขสมก.,อู่พุทธมณฑลสาย 3 - พระราม 9 (แยกผังเมือง/ขสมก.สำนักงานใหญ่),13.7649612,100.5726745
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,ไฟฉาย,จุดเชื่อมต่อ,13.7550791,100.4692286
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,บางขุนนนท์,จุดเชื่อมต่อ,13.7631942,100.473206
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,พระอาทิตย์,จุดเชื่อมต่อ,13.7635551,100.494159
+4-69,1PR6YBc4nWDtys3HZ0cDQXjzmbz3cdIU,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+A1,1RtkL4nXJPiznifWEn97aN2wDC9SkBXA,อู่หมอชิต,ท่าอากาศยานนานาชาติดอนเมือง - สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2,13.8110351,100.5478699
+A1,1RtkL4nXJPiznifWEn97aN2wDC9SkBXA,สนามบินดอนเมือง (จุดขึ้นรถสาย A ชั้น 1 ประตู 6),สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2 - ท่าอากาศยานนานาชาติดอนเมือง,13.92007,100.60189
+A1,1RtkL4nXJPiznifWEn97aN2wDC9SkBXA,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+A1,1RtkL4nXJPiznifWEn97aN2wDC9SkBXA,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+A1,1RtkL4nXJPiznifWEn97aN2wDC9SkBXA,กำแพงเพชร,จุดเชื่อมต่อ,13.7980646,100.5475927
+A1,1RtkL4nXJPiznifWEn97aN2wDC9SkBXA,Don Mueang International Airport,จุดเชื่อมต่อ,13.9206443,100.6022988
+A2,1_Ep0XBodqUUvesImkzJNpLFKWc2_B7Q,Bangkok Don Mueang International Airport,ท่าอากาศยานนานาชาติดอนเมือง,13.919896,100.601763
+A2,1_Ep0XBodqUUvesImkzJNpLFKWc2_B7Q,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ (เกาะดินแดง),13.7654265,100.5391271
+A2,1_Ep0XBodqUUvesImkzJNpLFKWc2_B7Q,Don Mueang International Airport,จุดเชื่อมต่อ,13.9206443,100.6022988
+A2,1_Ep0XBodqUUvesImkzJNpLFKWc2_B7Q,ด่านเก็บค่าผ่านทางหลักสี่,ทางด่วน,13.8875764,100.5837301
+A2,1_Ep0XBodqUUvesImkzJNpLFKWc2_B7Q,อาคารด่านเก็บค่าผ่านทางดินแดง,ทางด่วน,13.7765959,100.5548204
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,อู่มีนบุรี,มีนบุรี (ตลาดมีนบุรี),13.8145252,100.7290213
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,หน้าสถานีขนส่งหมอชิต 2,สถานีขนส่งผู้โดยสารกรุงเทพฯ (จตุจักร) หมอชิต 2,13.8132326,100.5493539
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,ตลาดมีนบุรี,จุดเชื่อมต่อ,13.81255,100.72565
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,เศรษฐบุตรบำเพ็ญ,จุดเชื่อมต่อ,13.8127,100.71321
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,บางชัน,จุดเชื่อมต่อ,13.81271,100.70341
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,นพรัตน์,จุดเชื่อมต่อ,13.81657,100.68555
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,วงแหวนรามอินทรา,จุดเชื่อมต่อ,13.82464,100.67704
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,รามอินทรา ก.ม.9,จุดเชื่อมต่อ,13.83383,100.66748
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,คู้บอน,จุดเชื่อมต่อ,13.84048,100.65907
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,รามอินทรา ก.ม.6,จุดเชื่อมต่อ,13.8452,100.65033
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,วัชรพล,จุดเชื่อมต่อ,13.84996,100.64159
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,มัยลาภ,จุดเชื่อมต่อ,13.85504,100.63222
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,รามอินทรา ก.ม.4,จุดเชื่อมต่อ,13.85825,100.62618
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,ลาดปลาเค้า,จุดเชื่อมต่อ,13.8627,100.61794
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,รามอินทรา 3,จุดเชื่อมต่อ,13.87082,100.60286
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.87448,100.59724
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,วัดพระศรีมหาธาตุ,จุดเชื่อมต่อ,13.875286,100.596811
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,กรมทหารราบที่ 11,จุดเชื่อมต่อ,13.867528,100.59194
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,บางบัว,จุดเชื่อมต่อ,13.855994,100.585171
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,กรมป่าไม้,จุดเชื่อมต่อ,13.8502601,100.5817619
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,มหาวิทยาลัยเกษตรศาสตร์,จุดเชื่อมต่อ,13.8422956,100.5771266
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,เสนานิคม,จุดเชื่อมต่อ,13.8363067,100.5737435
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,รัชโยธิน,จุดเชื่อมต่อ,13.829727,100.569662
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,พหลโยธิน 24,จุดเชื่อมต่อ,13.82403,100.5664586
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,ห้าแยกลาดพร้าว,จุดเชื่อมต่อ,13.81644,100.56195
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,พหลโยธิน,จุดเชื่อมต่อ,13.8142366,100.5601484
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,หมอชิต,จุดเชื่อมต่อ,13.80257,100.55378
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,สวนจตุจักร,จุดเชื่อมต่อ,13.8024559,100.5537385
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,กำแพงเพชร,จุดเชื่อมต่อ,13.7974889,100.5495427
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,กรุงเทพอภิวัฒน์,จุดเชื่อมต่อ,13.80369,100.54227
+1-36,1ZfodpQpJesmJPsmdxOlNu9JV5x1wlds,บางซื่อ,จุดเชื่อมต่อ,13.803071,100.5391895
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,อู่มีนบุรี,มีนบุรี (ตลาดมีนบุรี),13.8145252,100.7290213
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,อนุสาวรีย์ชัย (เกาะดินแดง),อนุสาวรีย์ชัยสมรภูมิ (เกาะดินแดง),13.7654239,100.5391593
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,ตลาดมีนบุรี,จุดเชื่อมต่อ,13.81255,100.72565
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,บางชัน,จุดเชื่อมต่อ,13.81271,100.70341
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,เศรษฐบุตรบำเพ็ญ,จุดเชื่อมต่อ,13.8127,100.71321
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,นพรัตน์,จุดเชื่อมต่อ,13.81657,100.68555
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,วงแหวนรามอินทรา,จุดเชื่อมต่อ,13.82464,100.67704
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,รามอินทรา ก.ม.9,จุดเชื่อมต่อ,13.83383,100.66748
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,คู้บอน,จุดเชื่อมต่อ,13.84048,100.65907
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,รามอินทรา ก.ม.6,จุดเชื่อมต่อ,13.8452,100.65033
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,วัชรพล,จุดเชื่อมต่อ,13.84996,100.64159
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,อนุสาวรีย์ชัยสมรภูมิ,จุดเชื่อมต่อ,13.762793,100.537085
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,ด่านเก็บเงินค่าผ่านทางพิเศษ โยธินพัฒนา,ทางด่วน,13.8177595,100.6244532
+1-35E,1aJ7qgQZSQYrNqnt3IPtZv8qh6GXl1kI,ด่านเก็บค่าผ่านทางพิเศษ ด่านพระราม 9,ทางด่วน,13.7550297,100.5823452
