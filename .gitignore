@@ -16,3 +16,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Synthetic ETL test data (regenerate with: python etl/run_pipeline.py --mock)
+data/mock/
