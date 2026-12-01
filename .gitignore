@@ -19,3 +19,11 @@ desktop.ini
 
 # Synthetic ETL test data (regenerate with: python etl/run_pipeline.py --mock)
 data/mock/
+
+# YOLO work files (partial results, model weights, previews, upload helpers)
+data/processed/yolo_parts*/
+data/prev_*/
+data/yolo_preview/
+data/processed/missing_to_upload.csv
+*.pt
+*.zip
