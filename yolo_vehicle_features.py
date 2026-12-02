@@ -5,11 +5,6 @@ Cars, buses and trucks: YOLO26l. Motorcycles: RT-DETR-L (second model, same run)
 Reads  data/processed/image_manifest.csv  and writes  data/processed/vehicle_features.csv
 following docs/data_schema.md (one row per manifest image, image_id as key).
 
-Extra column (not in the original schema, add it to docs/data_schema.md):
-  edge_density  share of Canny edge pixels in the frame (0-1). Does not depend on YOLO.
-                Static scenery and on-screen text also count, so compare it only within
-                the same camera. Empty when is_readable=False.
-
 Colab (Runtime > Change runtime type > GPU), run from the repo folder:
   !pip install ultralytics
   !python yolo_vehicle_features.py --benchmark --images-root /content/cctv_images
@@ -53,8 +48,7 @@ CLASS_MAP = {2: "n_car", 3: "n_motorcycle", 5: "n_bus", 7: "n_truck"}
 COUNT_COLS = ["n_car", "n_motorcycle", "n_bus", "n_truck"]
 MOTO_ID = 3
 OUT_COLS = ["image_id", "camera_id", "timestamp", *COUNT_COLS, "n_total",
-            "occupancy_ratio", "mean_confidence", "is_readable", "model_version",
-            "edge_density"]
+            "occupancy_ratio", "mean_confidence", "is_readable", "model_version"]
 
 
 def load_image(path: Path):
@@ -79,22 +73,14 @@ def apply_clahe(img, clip):
     return cv2.cvtColor(cv2.merge([l, a, b]), cv2.COLOR_LAB2BGR)
 
 
-def edge_density(img):
-    """Share of edge pixels. Always computed on the ORIGINAL image, so --clahe does not change it.
-    The light blur suppresses JPEG / night noise."""
-    gray = cv2.GaussianBlur(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), (3, 3), 0)
-    return float((cv2.Canny(gray, 50, 150) > 0).mean())
-
-
 def prepare(path, dark, args):
-    """Load one frame. Returns (image for YOLO, edge_density) or None if unreadable."""
+    """Load one frame for detection, or return None if unreadable."""
     img = None if dark else load_image(path)
     if img is None:
         return None
-    edges = edge_density(img)
     if args.clahe:
         img = apply_clahe(img, args.clahe_clip)
-    return img, edges
+    return img
 
 
 def dedupe(boxes, scores, thr=0.6):
@@ -176,7 +162,7 @@ def merge(args, manifest):
     if not parts:
         sys.exit("no part files found in " + args.parts_dir)
     feats = pd.concat([pd.read_csv(p) for p in parts]).drop_duplicates("image_id", keep="last")
-    if "edge_density" not in feats or feats["model_version"].nunique() != 1:
+    if feats["model_version"].nunique() != 1:
         sys.exit("part files come from different settings or the old script: "
                  f"{list(feats['model_version'].unique())}. Move old files out of {args.parts_dir}.")
     base = manifest[["image_id", "camera_id", "timestamp"]]
@@ -266,12 +252,11 @@ def main():
                             timestamp=r.timestamp, model_version=tag)
                 if item is None:  # unreadable -> counts empty, not 0
                     rows.append({**base, **{c: np.nan for c in COUNT_COLS + ["n_total", "occupancy_ratio",
-                                                                              "mean_confidence",
-                                                                              "edge_density"]},
+                                                                              "mean_confidence"]},
                                  "is_readable": False})
                 else:
-                    imgs.append(item[0])
-                    metas.append({**base, "edge_density": round(item[1], 5)})
+                    imgs.append(item)
+                    metas.append(base)
 
             if imgs:
                 results = model.predict(imgs, imgsz=args.imgsz, conf=args.conf,

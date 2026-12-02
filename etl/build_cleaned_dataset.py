@@ -9,8 +9,8 @@ Steps
      closest to the bin start.
   3. Build the full camera x bin grid and left-join the images onto it.
   4. Unreadable frames -> counts set to NaN (a black frame is not "0 cars").
-  5. Impute short gaps (<= MAX_IMPUTE_BINS consecutive NaN bins, inside the series) by linear
-     interpolation per camera; flag is_imputed. Longer gaps stay NaN.
+  5. Impute short gaps (<= MAX_IMPUTE_BINS consecutive NaN bins) by linear
+     interpolation within each camera and day; flag is_imputed. Longer gaps stay NaN.
   6. Time features (date, hour, day_of_week, is_weekend, time_period, is_rush_hour).
   7. density_level = tertile of occupancy_ratio WITHIN each camera (cameras differ in framing,
      so a global threshold would mostly measure the camera angle).
@@ -93,7 +93,9 @@ def short_gap_mask(s: pd.Series, max_len: int) -> pd.Series:
 def impute(df: pd.DataFrame) -> pd.DataFrame:
     df = df.sort_values(["camera_id", "time_bin"]).reset_index(drop=True)
     df["is_imputed"] = False
-    for _, idx in df.groupby("camera_id").groups.items():
+    # The grid omits overnight hours, so grouping by day prevents a 20:50 value
+    # from being used to fill a missing 06:00 value on the following day.
+    for _, idx in df.groupby(["camera_id", df["time_bin"].dt.date]).groups.items():
         g = df.loc[idx]
         mask = short_gap_mask(g["n_total"], MAX_IMPUTE_BINS)
         if not mask.any():
