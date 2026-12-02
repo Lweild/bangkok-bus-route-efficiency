@@ -33,8 +33,15 @@ def validate_features(path: Path) -> int:
     if c.failed:
         return c.failed
     c.check(f["image_id"].is_unique, "image_id unique")
-    c.check((f[COUNT_COLS] >= 0).all().all(), "counts >= 0")
-    c.check((f["n_total"] == f[["n_car", "n_motorcycle", "n_bus", "n_truck"]].sum(axis=1)).all(), "n_total = sum of classes")
+    readable = f["is_readable"].eq(True)
+    c.check(f.loc[readable, COUNT_COLS + ["occupancy_ratio"]].notna().all().all(),
+            "readable images have counts and occupancy")
+    c.check((f.loc[readable, COUNT_COLS] >= 0).all().all(), "readable counts >= 0")
+    c.check((f.loc[readable, "n_total"] ==
+             f.loc[readable, ["n_car", "n_motorcycle", "n_bus", "n_truck"]].sum(axis=1)).all(),
+            "readable n_total = sum of classes")
+    c.check(f.loc[~readable, COUNT_COLS + ["occupancy_ratio"]].isna().all().all(),
+            "unreadable images have empty counts and occupancy")
     c.check(f["occupancy_ratio"].dropna().between(0, 1).all(), "occupancy_ratio in [0, 1]")
     return c.failed
 

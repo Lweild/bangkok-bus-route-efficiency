@@ -1,6 +1,6 @@
 """
 Vehicle detection for the Bangkok CCTV images (person 1).
-Cars, buses and trucks: YOLO11x. Motorcycles: RT-DETR-l (second model, same run).
+Cars, buses and trucks: YOLO26l. Motorcycles: RT-DETR-L (second model, same run).
 
 Reads  data/processed/image_manifest.csv  and writes  data/processed/vehicle_features.csv
 following docs/data_schema.md (one row per manifest image, image_id as key).
@@ -139,14 +139,15 @@ def occupancy_from_boxes(boxes_xyxy, h, w):
 def parse_args():
     p = argparse.ArgumentParser()
     p.add_argument("--manifest", default="data/processed/image_manifest.csv")
-    p.add_argument("--images-root", default="cctv/cctv_images/cctv_images",
+    p.add_argument("--images-root", default="cctv/cctv_images",
                    help="folder that image_path in the manifest is relative to")
     p.add_argument("--out", default="data/processed/vehicle_features.csv")
     p.add_argument("--parts-dir", default="data/processed/yolo_parts")
-    p.add_argument("--model", default="yolo11x.pt",
-                   help="yolo11x.pt (recommended on GPU) / yolo11m.pt (faster, e.g. on CPU)")
+    p.add_argument("--model", default="yolo26l.pt",
+                   help="YOLO26l detector for cars, buses and trucks")
     p.add_argument("--conf", type=float, default=0.25)
-    p.add_argument("--moto-model", default="rtdetr-l.pt")
+    p.add_argument("--moto-model", default="rtdetr-l.pt",
+                   help="RT-DETR-L detector for motorcycles")
     p.add_argument("--moto-conf", type=float, default=0.25)
     p.add_argument("--moto-imgsz", type=int, default=480)
     p.add_argument("--imgsz", type=int, default=480,
