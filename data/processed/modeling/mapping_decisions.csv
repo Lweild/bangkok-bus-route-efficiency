@@ -1,0 +1,628 @@
+﻿camera_id,route_id,nearest_direction,distance_m,ai_assessment,match_status,source_eligible,included_all,screened,unresolved_flag,usage_decision,decision_reason
+11,2-10E,return,1.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+11,3-24E,outbound,4.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,1-8,outbound,5.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,2-41,outbound,5.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,3-42,outbound,5.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,4-69,return,5.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,2-39,outbound,5.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,2-40,outbound,5.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,2-53,loop_right,5.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,1-50,outbound,6.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+11,A2,outbound,6.000000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+11,1-35E,return,14.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+18,2-37,return,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+18,2-7,outbound,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+18,2-14,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+18,2-47,outbound,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+18,3-43,outbound,4.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+26,4-2,loop_right,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+26,3-51,loop_right,4.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+26,4-20,return,7.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+32,4-35,loop_right,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+32,4-20,outbound,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+36,3-51,loop_right,9.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+36,2-28,return,12.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+36,4-12,outbound,40.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+36,4-2,loop_right,40.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+68,2-43,return,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+68,4-6,outbound,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+68,3-41,outbound,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+68,1-53,return,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+68,4-2,loop_left,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,2-37,outbound,2.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,2-25,return,3.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,4-35,loop_left,3.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,2-5,outbound,4.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,4-69,return,4.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,2-43,outbound,5.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+70,2-9,loop_left,5.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,3-12E,return,3.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+75,3-43,outbound,3.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,3-20E,outbound,5.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,3-51,loop_left,7.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,3-7E,return,18.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,4-33E,outbound,18.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,3-17E,return,18.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+75,4-24E,outbound,20.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+75,4-22E,outbound,21.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+82,2-52,outbound,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,3-24E,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,2-39,outbound,1.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,3-38,return,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,2-44,loop_left,2.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,3-42,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,2-45,return,2.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,2-46,return,2.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,3-46,return,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+82,2-10E,return,4.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+88,3-40,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+88,3-42,outbound,3.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,3-30,return,6.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,2-44,loop_right,7.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,3-49,return,7.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,2-53,loop_right,7.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,3-47,return,7.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,2-40,return,7.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,1-16,outbound,7.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,2-46,outbound,7.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,3-48,loop_left,8.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,1-54,outbound,8.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,2-45,return,22.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+112,2-47,return,23.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,2-53,loop_left,13.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,3-38,outbound,14.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,2-46,return,14.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,3-30,outbound,14.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,3-49,outbound,14.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,3-47,outbound,15.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,1-16,return,15.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,1-54,return,15.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+118,3-48,loop_right,18.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,1-16,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,1-54,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,3-47,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,3-48,loop_right,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,3-30,outbound,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,2-46,return,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,3-49,outbound,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,3-38,outbound,2.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+119,2-53,loop_left,3.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,1-54,outbound,9.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,1-16,outbound,10.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,2-53,loop_right,10.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,3-30,return,10.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,3-48,loop_left,10.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,3-49,return,10.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,2-46,outbound,10.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,3-47,return,11.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+120,3-38,return,16.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,3-30,return,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,2-46,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,1-54,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,3-18,return,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,3-48,loop_right,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,3-38,outbound,2.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,3-49,return,6.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,2-51,return,7.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,1-16,outbound,7.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,2-53,loop_right,8.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+123,3-47,return,9.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,3-18,return,4.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,1-16,return,8.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,2-51,outbound,9.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,3-49,outbound,9.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,2-53,loop_left,10.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,3-47,outbound,11.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,3-48,loop_right,12.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,1-54,return,12.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,3-38,outbound,13.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,2-46,return,13.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+124,3-30,outbound,19.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,3-47,return,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,2-53,loop_right,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,1-16,outbound,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,2-51,return,3.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,3-49,return,3.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,3-30,return,10.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,3-38,outbound,13.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,3-48,loop_right,14.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,3-18,return,14.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,1-54,return,14.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+125,2-46,return,14.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+126,2-53,loop_right,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+126,2-51,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+126,3-47,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+126,3-30,return,2.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+126,3-49,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+126,1-16,outbound,2.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+127,3-30,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+127,2-51,outbound,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+127,3-49,outbound,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+127,1-16,return,2.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+127,2-53,loop_left,2.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+127,3-47,outbound,4.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+135,3-30,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+135,3-47,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+135,3-49,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+135,1-16,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+135,2-53,loop_right,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+135,2-51,return,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+136,3-18,return,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+137,3-18,outbound,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,2-39,outbound,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,4-33E,return,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,2-50,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,2-51,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,1-12E,return,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,1-36,outbound,1.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,3-47,outbound,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,1-8,outbound,3.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+139,1-14E,outbound,3.900000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+141,2-20,return,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+141,2-51,outbound,1.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+141,2-53,loop_right,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+141,2-37,return,2.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+141,1-19,return,4.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+141,2-52,return,18.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+141,A1,return,20.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+141,1-20E,return,20.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+141,A2,return,28.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+150,3-24E,return,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+150,3-43,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+150,2-10E,return,11.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+150,1-7E,return,13.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+150,2-24E,return,14.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+150,2-21E,return,15.000000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+150,2-31E,return,15.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+150,2-32E,return,16.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+158,4-20,return,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+169,1-34,return,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+169,3-49,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+169,2-7,outbound,3.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+169,2-43,return,7.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+170,2-53,loop_right,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+170,4-60,outbound,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+170,4-33E,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+170,2-44,loop_right,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+170,1-19,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+170,1-20E,return,1.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+176,2-53,loop_left,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,2-37,outbound,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,3-47,outbound,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,4-33E,return,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,4-60,return,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,3-18,outbound,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,2-20,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,A1,outbound,2.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+176,1-19,outbound,2.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,1-20E,outbound,2.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+176,2-52,outbound,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,1-36,outbound,13.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+176,4-22E,outbound,13.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+177,1-36,return,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,2-37,return,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,4-60,return,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,1-19,return,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,1-20E,return,0.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+177,2-20,return,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,4-33E,outbound,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,3-47,return,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,2-53,loop_right,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,2-52,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,3-18,return,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+177,4-22E,return,1.900000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+177,A1,return,3.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+178,2-44,loop_left,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+178,2-53,loop_left,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+178,4-33E,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+178,4-60,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+178,1-19,outbound,4.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+178,1-20E,outbound,4.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+179,2-44,loop_right,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+179,4-33E,outbound,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+179,4-60,outbound,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+179,2-53,loop_right,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+179,1-19,return,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+179,1-20E,return,1.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+186,3-43,return,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+186,3-12E,outbound,2.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+186,3-42,return,2.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+186,3-20E,return,3.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+186,3-7E,outbound,22.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+186,3-17E,outbound,24.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+186,4-24E,return,26.900000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+186,4-33E,outbound,33.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+186,4-22E,outbound,37.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+188,3-20E,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+188,3-12E,outbound,49.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+194,3-43,outbound,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+194,3-51,loop_left,2.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+194,3-40,outbound,3.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+194,3-42,outbound,3.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+196,3-51,loop_right,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+206,3-51,loop_left,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+206,3-42,outbound,41.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+211,1-54,return,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,2-40,outbound,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,2-45,return,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,2-46,return,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,2-47,return,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,3-49,outbound,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,3-30,outbound,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,3-48,loop_right,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,1-16,return,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,2-53,loop_left,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,3-47,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+211,2-44,loop_left,2.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,3-48,loop_left,3.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,3-47,return,6.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,2-47,outbound,7.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,2-53,loop_right,8.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,1-16,outbound,8.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,2-44,loop_right,8.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,3-30,return,9.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,2-40,return,9.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,2-46,outbound,9.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,3-49,return,9.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,2-45,outbound,9.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+212,1-54,outbound,9.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,3-48,loop_right,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,3-47,outbound,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,3-30,outbound,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,2-40,outbound,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,2-44,loop_left,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,2-46,return,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,3-49,outbound,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,1-54,return,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,2-53,loop_left,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+215,1-16,return,2.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,3-47,return,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,1-16,outbound,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,3-30,return,2.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,3-49,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,2-46,outbound,2.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,2-53,loop_right,2.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,3-38,return,2.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,1-54,outbound,4.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+219,3-48,loop_left,6.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+224,3-47,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+224,2-53,loop_right,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+224,1-16,outbound,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+224,2-51,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+224,3-49,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+224,3-30,return,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+225,3-30,outbound,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+225,2-53,loop_left,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+225,2-51,outbound,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+225,3-49,outbound,2.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+225,1-16,return,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+225,3-47,outbound,3.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+228,3-41,outbound,10.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+228,4-9,return,10.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+228,4-2,loop_left,10.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+228,2-43,return,11.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+230,2-14,outbound,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+230,2-7,outbound,4.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+233,2-14,return,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,2-40,outbound,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,3-41,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,4-9,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,4-24E,return,0.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+239,1-40,outbound,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,2-7,outbound,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,4-7E,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+239,2-46,return,12.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+250,1-40,outbound,5.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+250,3-30,outbound,5.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+250,3-46,outbound,5.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+250,3-5,outbound,5.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+251,1-54,outbound,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+251,3-5,outbound,2.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+251,1-40,outbound,2.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+251,3-42,return,3.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+251,3-46,outbound,3.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,1-40,outbound,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,3-4E,outbound,0.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+256,3-42,outbound,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,3-46,outbound,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,3-5,outbound,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,3-22E,return,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,3-24E,outbound,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,4-14,outbound,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+256,1-54,return,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,3-24E,outbound,19.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,4-33E,return,21.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,1-8,outbound,22.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,2-10E,outbound,22.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+277,4-60,return,22.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,1-19,outbound,23.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,1-20E,outbound,23.000000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+277,2-39,return,23.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,1-7E,outbound,23.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,A2,outbound,23.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+277,3-42,outbound,23.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,2-44,loop_left,23.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,4-69,return,23.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,2-40,outbound,23.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,1-50,outbound,23.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,2-41,outbound,24.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+277,2-53,loop_right,24.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+301,2-2,return,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+301,2-43,return,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+301,2-5,return,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+301,2-37,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+332,2-7,outbound,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+363,2-7,return,3.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+363,2-14,return,3.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,2-9,loop_right,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,4-35,loop_right,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,4-69,outbound,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,2-37,outbound,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,2-43,return,2.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,2-5,return,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,2-25,return,4.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+370,3-4E,return,45.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+370,3-5,return,46.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+370,2-2,return,47.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+371,2-9,loop_right,3.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,4-35,loop_left,17.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,2-5,outbound,17.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,4-69,return,17.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,2-25,return,17.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,2-43,outbound,17.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,2-37,return,19.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+371,3-5,return,41.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+371,3-4E,return,41.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+371,2-2,return,43.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+411,2-9,loop_right,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,4-2,loop_right,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,4-69,outbound,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,2-5,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,4-35,loop_right,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,1-8,return,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,1-7E,return,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,3-41,return,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+411,2-37,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,4-69,outbound,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,4-2,loop_right,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,2-9,loop_right,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,2-5,return,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,4-35,loop_right,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,1-8,return,1.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,1-7E,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,3-41,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+412,2-37,return,2.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+414,2-45,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+414,2-37,return,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+414,2-9,loop_right,36.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,3-43,outbound,4.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,2-24E,return,5.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+432,2-7,return,5.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,3-41,outbound,5.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,3-9E,return,13.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+432,2-40,outbound,20.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,4-9,return,22.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,1-40,outbound,28.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+432,4-7E,return,42.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+432,4-24E,return,42.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+500,3-38,outbound,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,1-54,return,2.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,2-44,loop_left,2.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,2-46,return,2.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,1-40,return,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,2-39,return,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,2-45,return,2.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,3-46,outbound,2.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,3-24E,outbound,3.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,2-52,return,4.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,3-4E,return,5.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+500,4-35,loop_right,5.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,3-22E,return,5.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,3-5,return,5.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,3-42,outbound,12.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,2-10E,outbound,20.900000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+500,4-42,return,22.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+500,4-14,return,37.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+529,4-42,outbound,8.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+529,4-69,outbound,9.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+529,4-64,outbound,10.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+529,4-5,outbound,15.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+529,4-57,loop_left,17.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+542,3-38,return,5.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+542,2-28,return,6.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+542,2-7,return,7.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+542,1-54,return,8.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+546,4-60,return,6.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+546,3-4E,outbound,8.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+546,4-35,loop_left,8.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+546,3-5,outbound,8.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+546,2-32E,outbound,9.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+546,2-2,return,9.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+556,2-37,return,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+556,2-5,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+556,2-43,return,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+556,2-2,return,4.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+569,2-14,return,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+569,2-43,return,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+569,4-60,outbound,3.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+569,2-32E,return,4.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+569,1-8,return,4.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+572,4-64,outbound,14.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+572,3-22E,return,14.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+572,2-25,outbound,15.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+576,2-37,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,4-69,return,1.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,4-2,loop_left,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,2-5,return,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,3-41,return,1.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,2-25,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,2-9,loop_left,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,4-35,loop_left,3.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,1-8,return,4.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+576,1-7E,return,4.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+595,4-9,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+595,2-37,outbound,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+595,4-2,loop_left,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+595,4-6,return,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+599,4-2,loop_right,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+599,4-35,loop_right,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+599,2-24E,outbound,0.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+599,4-14,return,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+599,2-28,return,2.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+603,2-24E,outbound,0.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+603,4-14,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+603,2-28,return,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+603,4-35,loop_right,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+603,4-2,loop_right,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+603,4-7E,outbound,3.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+604,4-14,outbound,3.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+604,4-35,loop_left,3.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+604,4-2,loop_left,3.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+604,2-28,outbound,4.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+604,2-24E,return,4.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+604,4-7E,outbound,12.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,4-24E,outbound,3.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+619,2-2,return,4.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,4-9,outbound,5.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,2-7,outbound,5.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,4-7E,outbound,6.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,1-40,outbound,7.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,3-41,return,7.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,3-9E,return,7.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+619,2-24E,outbound,7.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+619,3-43,return,16.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+619,2-39,return,18.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+630,2-7,outbound,1.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+630,2-14,outbound,1.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,2-9,loop_left,0.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,3-7E,return,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,2-43,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,4-9,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,2-45,return,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,4-6,return,2.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,1-53,return,3.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+913,4-2,loop_left,5.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,4-20,outbound,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,4-35,loop_right,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,4-4,outbound,33.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,2-37,return,33.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,4-9,outbound,33.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,4-2,loop_right,34.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+915,4-6,outbound,34.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+938,3-48,loop_right,3.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+938,1-53,outbound,3.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+938,1-50,outbound,3.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+938,3-40,return,4.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+939,1-50,return,21.700000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+939,3-48,loop_left,22.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+939,1-53,return,23.000000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+939,1-29,outbound,23.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+939,2-41,return,23.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+939,3-40,outbound,23.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1028,2-14,outbound,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1028,3-43,outbound,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1028,2-7,outbound,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1028,2-47,return,2.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1028,2-37,outbound,3.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1039,4-2,loop_right,2.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1039,4-6,return,3.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1039,2-43,outbound,4.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1039,3-41,return,4.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1060,2-43,return,40.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1063,2-14,outbound,3.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,A1,return,0.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1070,2-37,return,0.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,4-22E,return,0.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1070,2-52,return,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,4-33E,outbound,0.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,1-19,return,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,1-20E,return,0.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1070,2-53,loop_right,0.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,3-18,return,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,4-60,return,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,3-47,return,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,2-20,return,1.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1070,1-36,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,4-33E,return,2.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,4-60,return,3.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,2-52,outbound,4.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,1-19,outbound,5.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,1-20E,outbound,5.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1071,2-37,outbound,5.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,2-53,loop_left,5.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,A1,outbound,13.600000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1071,3-18,outbound,15.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,2-20,outbound,15.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,3-47,outbound,17.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1071,4-22E,outbound,17.900000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1071,1-36,outbound,19.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1076,2-28,return,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1076,3-51,loop_left,12.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1076,4-2,loop_right,42.900000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1078,4-35,loop_right,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1078,4-18,return,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1078,2-37,return,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1078,2-24E,outbound,0.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1078,4-20,outbound,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1103,3-51,loop_left,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1103,4-2,loop_left,11.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1103,2-28,return,12.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,1-8,outbound,0.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,1-14E,outbound,3.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1112,2-47,outbound,6.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,4-22E,return,6.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1112,2-52,return,6.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,2-44,loop_left,6.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,1-12E,return,9.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,2-39,outbound,10.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1112,A2,outbound,23.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1132,4-20,return,0.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1132,4-35,loop_left,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1132,2-24E,outbound,12.500000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1132,4-18,return,13.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1132,2-37,return,13.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1188,4-57,loop_left,7.100000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1188,4-64,return,8.000000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1188,4-42,return,8.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1188,2-25,return,31.400000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1188,2-28,return,32.200000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1195,4-20,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1195,4-2,loop_left,10.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1195,3-51,loop_left,20.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,4-35,loop_right,0.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,4-69,outbound,0.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,2-43,return,0.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,2-9,loop_right,0.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,2-37,return,1.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,2-5,return,2.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1361,2-25,return,3.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1368,4-60,return,3.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1368,4-35,loop_left,5.900000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1368,3-4E,outbound,6.300000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion
+1368,3-5,outbound,6.800000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1368,2-32E,outbound,7.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1368,2-2,return,7.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1408,2-47,return,2.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1408,2-45,return,2.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1589,4-2,loop_right,4.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1589,3-41,return,4.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1589,2-43,outbound,5.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1589,4-6,return,5.400000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1589,1-53,return,11.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1804,1-57,return,2.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,2-46,outbound,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,2-53,loop_right,1.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,1-50,outbound,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,2-44,loop_right,1.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,2-45,outbound,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,3-49,return,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,4-69,return,1.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,2-47,outbound,1.700000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,3-48,loop_right,8.000000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,3-47,outbound,8.100000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,2-40,outbound,8.200000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,1-16,return,8.300000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,3-30,outbound,8.600000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,1-54,return,9.500000,likely_match,pending,True,True,True,False,include_spatial_candidate,Within source spatial criterion; no additional AI warning; not ground truth
+1815,1-35E,return,21.800000,uncertain,pending,True,True,False,True,include_with_uncertainty,Within source spatial criterion; no demonstrated mismatch; retain uncertainty and compare exclusion

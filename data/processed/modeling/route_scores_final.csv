@@ -1,0 +1,102 @@
+﻿scenario,route_id,period,mean_daily_score,std_daily_score,eligible_days,expected_days,n_sites_expected,mean_temporal_coverage,rank_eligible,rank,route_label,ranking_status,n_pairs_used,n_unresolved_pairs,unresolved_pair_fraction,common_bins,comparison_eligible,paired_delta,baseline_rank_common,alternative_rank_common,rank_shift,mapping_sensitivity_status
+all_pairs_occ95,1-10,all_day,,,0,7,0,0.000000,False,,95 (1-10),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-11,all_day,,,0,7,0,0.000000,False,,95ก. ( 1-11),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-12E,all_day,,,0,7,2,0.953968,False,,107 (1-12E),fewer_than_3_sites,2,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,1-14E,all_day,,,0,7,2,0.953968,False,,129 (1-14E),fewer_than_3_sites,2,2,1.000000,,,,,,,not_ranked
+all_pairs_occ95,1-16,all_day,46.940590,4.715481,7,7,11,0.965079,True,13.000000,185 (1-16),eligible_preliminary,17,0,0.000000,608.000000,True,0.000000,11.000000,11.000000,0.000000,rank_change_within_5
+all_pairs_occ95,1-19,all_day,36.875451,4.861671,7,7,7,0.963492,True,62.000000,510 (1-19),eligible_preliminary,9,0,0.000000,607.000000,True,0.000000,51.000000,51.000000,0.000000,rank_change_within_5
+all_pairs_occ95,1-20E,all_day,36.875451,4.861671,7,7,7,0.963492,True,62.000000,510 (1-20E),eligible_preliminary,9,9,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,1-21,all_day,,,0,7,0,0.000000,False,,114 (1-21),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-25,all_day,,,0,7,0,0.000000,False,,543 (1-25),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-29,all_day,,,0,7,1,0.000000,False,,95 (1-29),fewer_than_3_sites,1,1,1.000000,,,,,,,not_ranked
+all_pairs_occ95,1-34,all_day,,,0,7,1,0.000000,False,,543ก. (1-34),fewer_than_3_sites,1,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,1-35E,all_day,,,0,7,2,0.952381,False,,26E (1-35E),fewer_than_3_sites,2,2,1.000000,,,,,,,not_ranked
+all_pairs_occ95,1-36,all_day,41.945891,3.068139,7,7,4,0.963492,True,45.000000,26 (1-36),eligible_preliminary,5,0,0.000000,607.000000,True,0.000000,36.000000,37.000000,1.000000,rank_change_within_5
+all_pairs_occ95,1-38,all_day,,,0,7,0,0.000000,False,,60 (1-38),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-40,all_day,43.119822,3.007278,7,7,7,0.961905,True,38.000000,93 (1-40),eligible_preliminary,7,0,0.000000,606.000000,True,0.000000,31.000000,31.000000,0.000000,rank_change_within_5
+all_pairs_occ95,1-50,all_day,43.832892,7.021608,5,7,5,0.803175,True,30.000000,168 (1-50 ),eligible_preliminary,5,2,0.400000,506.000000,True,-0.986543,21.000000,23.000000,2.000000,rank_change_within_5
+all_pairs_occ95,1-53,all_day,43.166585,5.986291,5,7,5,0.806349,True,37.000000,501 (1-53),eligible_preliminary,5,2,0.400000,508.000000,True,-1.505158,24.000000,34.000000,10.000000,rank_changes_over_5
+all_pairs_occ95,1-54,all_day,46.569264,4.342421,7,7,12,0.961905,True,19.000000,514 (1-54),eligible_preliminary,16,0,0.000000,606.000000,True,0.000000,14.000000,14.000000,0.000000,rank_change_within_5
+all_pairs_occ95,1-55E,all_day,,,0,7,0,0.000000,False,,514 (1-55E),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-57,all_day,,,0,7,1,0.000000,False,,519 (1-57),fewer_than_3_sites,1,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,1-68,all_day,,,0,7,0,0.000000,False,,520 (1-68),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,1-7E,all_day,48.175338,5.629502,7,7,4,0.963492,True,6.000000,59 (1-7E),eligible_preliminary,5,0,0.000000,607.000000,True,0.000000,5.000000,5.000000,0.000000,rank_change_within_5
+all_pairs_occ95,1-8,all_day,50.737992,6.137311,7,7,7,0.963492,True,4.000000,59 (1-8),eligible_preliminary,8,0,0.000000,607.000000,True,0.000000,3.000000,3.000000,0.000000,rank_change_within_5
+all_pairs_occ95,1-80E,all_day,,,0,7,0,0.000000,False,,1-80E (ใหม่),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,2-10E,all_day,46.194984,5.796702,7,7,5,0.957143,True,22.000000,63 (2-10E),eligible_preliminary,5,5,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,2-14,all_day,39.807927,5.369883,7,7,6,0.963492,True,54.000000,70 (2-14),eligible_preliminary,8,0,0.000000,607.000000,True,0.000000,45.000000,45.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-2,all_day,30.329741,4.251760,7,7,5,0.963492,True,68.000000,16 (2-2),eligible_preliminary,7,2,0.285714,607.000000,True,0.273568,54.000000,54.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-20,all_day,36.263872,4.073376,7,7,4,0.966667,True,66.000000,134 (2-20),eligible_preliminary,5,0,0.000000,609.000000,True,0.000000,53.000000,52.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-21E,all_day,,,0,7,1,0.000000,False,,166 (2-21E),fewer_than_3_sites,1,1,1.000000,,,,,,,not_ranked
+all_pairs_occ95,2-24E,all_day,46.920391,4.640140,7,7,6,0.965079,True,14.000000,505 (2-24E),eligible_preliminary,8,8,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,2-25,all_day,36.472103,4.578519,7,7,5,0.965079,True,65.000000,516 (2-25),eligible_preliminary,7,2,0.285714,608.000000,True,0.636146,52.000000,50.000000,-2.000000,rank_change_within_5
+all_pairs_occ95,2-28,all_day,44.224806,5.740373,7,7,7,0.958730,True,29.000000,ใหม่ (2-28),eligible_preliminary,8,1,0.125000,604.000000,True,0.815549,23.000000,22.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-29,all_day,,,0,7,0,0.000000,False,,ใหม่ (2-29),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,2-31E,all_day,,,0,7,1,0.000000,False,,166 (2-31E),fewer_than_3_sites,1,1,1.000000,,,,,,,not_ranked
+all_pairs_occ95,2-32E,all_day,40.988024,5.862118,7,7,3,0.963492,True,49.000000,ใหม่ (2-32E),eligible_preliminary,4,0,0.000000,607.000000,True,0.000000,40.000000,40.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-33,all_day,,,0,7,0,0.000000,False,,ใหม่ (2-33),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,2-36,all_day,,,0,7,0,0.000000,False,,ใหม่ (2-36),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,2-37,all_day,39.632890,4.523922,7,7,15,0.965079,True,56.000000,3 (2-37),eligible_preliminary,21,0,0.000000,608.000000,True,0.000000,47.000000,46.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-39,all_day,46.049295,4.952810,7,7,7,0.961905,True,23.000000,24 (2-39),eligible_preliminary,7,0,0.000000,606.000000,True,0.000000,16.000000,16.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-40,all_day,46.522205,4.734726,7,7,9,0.965079,True,20.000000,36 (2-40),eligible_preliminary,9,0,0.000000,608.000000,True,0.000000,15.000000,15.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-41,all_day,47.320959,9.328688,7,7,3,0.955556,True,9.000000,36ก. (2-41),eligible_preliminary,3,1,0.333333,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,2-43,all_day,39.291628,4.562355,7,7,12,0.961905,True,57.000000,49 (2-43),eligible_preliminary,14,1,0.071429,606.000000,True,-0.371239,48.000000,47.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-44,all_day,43.424714,4.680776,7,7,11,0.961905,True,34.000000,54 (2-44),eligible_preliminary,12,0,0.000000,606.000000,True,0.000000,28.000000,28.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-45,all_day,40.529929,3.973799,7,7,8,0.963492,True,52.000000,73 (2-45),eligible_preliminary,9,0,0.000000,607.000000,True,0.000000,43.000000,43.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-46,all_day,45.293489,3.730129,7,7,11,0.963492,True,26.000000,73 (2-46),eligible_preliminary,15,0,0.000000,607.000000,True,0.000000,19.000000,20.000000,1.000000,rank_change_within_5
+all_pairs_occ95,2-47,all_day,43.590839,5.341130,7,7,6,0.965079,True,31.000000,117 (2-47),eligible_preliminary,8,0,0.000000,608.000000,True,0.000000,25.000000,24.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-49,all_day,,,0,7,0,0.000000,False,,156 (2-49),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,2-5,all_day,38.857144,4.644615,7,7,6,0.965079,True,59.000000,32 (2-5),eligible_preliminary,9,0,0.000000,608.000000,True,0.000000,49.000000,48.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-50,all_day,,,0,7,1,0.000000,False,,178 (2-50),fewer_than_3_sites,1,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,2-51,all_day,47.159998,5.825285,7,7,6,0.965079,True,10.000000,191 (2-51),eligible_preliminary,10,0,0.000000,608.000000,True,0.000000,8.000000,8.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-52,all_day,40.651472,4.204610,7,7,7,0.961905,True,50.000000,204 (2-52),eligible_preliminary,8,0,0.000000,606.000000,True,0.000000,41.000000,41.000000,0.000000,rank_change_within_5
+all_pairs_occ95,2-53,all_day,43.544745,5.099294,7,7,19,0.963492,True,32.000000,ใหม่ (2-53),eligible_preliminary,27,0,0.000000,607.000000,True,0.000000,26.000000,25.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,2-7,all_day,42.402612,3.616743,7,7,10,0.960317,True,43.000000,50 (2-7),eligible_preliminary,11,0,0.000000,605.000000,True,0.000000,35.000000,36.000000,1.000000,rank_change_within_5
+all_pairs_occ95,2-9,all_day,40.258895,4.902194,7,7,6,0.965079,True,53.000000,53 (2-9),eligible_preliminary,9,0,0.000000,608.000000,True,0.000000,44.000000,44.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-12E,all_day,51.828462,7.920728,7,7,3,0.968254,True,1.000000,102 (3-12E),eligible_preliminary,3,3,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,3-17E,all_day,,,0,7,2,0.949206,False,,142 (3-17E),fewer_than_3_sites,2,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,3-18,all_day,42.532633,3.486200,7,7,5,0.965079,True,41.000000,145 (3-18),eligible_preliminary,9,0,0.000000,608.000000,True,0.000000,34.000000,35.000000,1.000000,rank_change_within_5
+all_pairs_occ95,3-19E,all_day,,,0,7,0,0.000000,False,,3-19E,no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,3-20E,all_day,51.828462,7.920728,7,7,3,0.968254,True,1.000000,180 (3-20E),eligible_preliminary,3,0,0.000000,610.000000,True,0.000000,1.000000,1.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-22E,all_day,41.168884,3.118928,7,7,3,0.963492,True,48.000000,511 (3-22E),eligible_preliminary,3,1,0.333333,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,3-24E,all_day,45.773898,5.505281,7,7,6,0.961905,True,24.000000,536 (3-24E),eligible_preliminary,6,0,0.000000,606.000000,True,0.000000,17.000000,18.000000,1.000000,rank_change_within_5
+all_pairs_occ95,3-30,all_day,46.973874,5.008128,7,7,12,0.965079,True,12.000000,206 (3-30),eligible_preliminary,18,0,0.000000,608.000000,True,0.000000,10.000000,10.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-31,all_day,,,0,7,0,0.000000,False,,ใหม่ (3-31),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,3-38,all_day,47.695171,4.911468,7,7,6,0.965079,True,7.000000,13 (3-38),eligible_preliminary,10,0,0.000000,608.000000,True,0.000000,6.000000,6.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-40,all_day,39.222861,6.428402,5,7,4,0.803175,True,58.000000,22 (3-40),eligible_preliminary,4,2,0.500000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,3-41,all_day,41.987524,4.046644,7,7,9,0.965079,True,44.000000,47 ( 3-41 ),eligible_preliminary,10,0,0.000000,608.000000,True,0.000000,37.000000,38.000000,1.000000,rank_change_within_5
+all_pairs_occ95,3-42,all_day,41.345597,4.593239,7,7,10,0.961905,True,46.000000,62 (3-42),eligible_preliminary,10,1,0.100000,606.000000,True,1.448779,39.000000,33.000000,-6.000000,rank_changes_over_5
+all_pairs_occ95,3-43,all_day,46.826311,5.456042,7,7,7,0.963492,True,15.000000,67 (3-43 ),eligible_preliminary,8,0,0.000000,607.000000,True,0.000000,12.000000,12.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-46,all_day,43.236963,4.584382,7,7,5,0.961905,True,36.000000,72 (3-46),eligible_preliminary,5,0,0.000000,606.000000,True,0.000000,30.000000,30.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-47,all_day,45.636251,4.244653,7,7,15,0.963492,True,25.000000,136 ( 3-47),eligible_preliminary,22,0,0.000000,607.000000,True,0.000000,18.000000,19.000000,1.000000,rank_change_within_5
+all_pairs_occ95,3-48,all_day,47.443432,4.693116,7,7,10,0.963492,True,8.000000,137 (3-48 ),eligible_preliminary,14,2,0.142857,607.000000,True,0.143693,7.000000,7.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-49,all_day,47.034692,4.392847,7,7,12,0.965079,True,11.000000,179 (3-49),eligible_preliminary,18,0,0.000000,608.000000,True,0.000000,9.000000,9.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-4E,all_day,37.822109,4.034939,7,7,4,0.961905,True,61.000000,23 ( 3-4E),eligible_preliminary,6,6,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,3-5,all_day,39.765559,4.512259,7,7,6,0.961905,True,55.000000,23 (3-5),eligible_preliminary,8,2,0.250000,606.000000,True,2.084522,46.000000,39.000000,-7.000000,rank_changes_over_5
+all_pairs_occ95,3-50,all_day,,,0,7,0,0.000000,False,,195 (3-50),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,3-51,all_day,43.310590,6.070762,7,7,8,0.950794,True,35.000000,205 (3-51),eligible_preliminary,9,0,0.000000,599.000000,True,0.000000,29.000000,29.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-7E,all_day,49.661169,5.181861,7,7,3,0.965079,True,5.000000,25 (3-7E),eligible_preliminary,3,0,0.000000,608.000000,True,0.000000,4.000000,4.000000,0.000000,rank_change_within_5
+all_pairs_occ95,3-9E,all_day,,,0,7,2,0.949206,False,,45 (3-9E),fewer_than_3_sites,2,2,1.000000,,,,,,,not_ranked
+all_pairs_occ95,4-12,all_day,,,0,7,1,0.000000,False,,68 (4-12),fewer_than_3_sites,1,1,1.000000,,,,,,,not_ranked
+all_pairs_occ95,4-14,all_day,46.771972,4.692957,7,7,4,0.961905,True,16.000000,76 (4-14),eligible_preliminary,5,0,0.000000,606.000000,True,0.000000,13.000000,13.000000,0.000000,rank_change_within_5
+all_pairs_occ95,4-18,all_day,,,0,7,1,0.000000,False,,105 (4-18),fewer_than_3_sites,2,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,4-2,all_day,44.935837,5.278796,7,7,15,0.961905,True,28.000000,15 (4-2),eligible_preliminary,18,2,0.111111,606.000000,True,1.133050,22.000000,17.000000,-5.000000,rank_change_within_5
+all_pairs_occ95,4-20,all_day,51.294112,5.480085,7,7,5,0.952381,True,3.000000,111 (4-20),eligible_preliminary,7,0,0.000000,600.000000,True,0.000000,2.000000,2.000000,0.000000,rank_change_within_5
+all_pairs_occ95,4-22E,all_day,46.571314,4.824921,7,7,6,0.965079,True,18.000000,138 (4-22E),eligible_preliminary,7,7,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,4-24E,all_day,46.623096,3.788124,7,7,5,0.960317,True,17.000000,141 (4-24E),eligible_preliminary,5,5,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,4-33E,all_day,43.499437,4.839440,7,7,9,0.963492,True,33.000000,ใหม่ (4-33E),eligible_preliminary,11,0,0.000000,607.000000,True,0.000000,27.000000,26.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,4-35,all_day,45.146025,4.526090,7,7,11,0.963492,True,27.000000,ใหม่ (4-35),eligible_preliminary,17,0,0.000000,607.000000,True,0.000000,20.000000,21.000000,1.000000,rank_change_within_5
+all_pairs_occ95,4-4,all_day,,,0,7,1,0.000000,False,,20 (4-4),fewer_than_3_sites,1,0,0.000000,,,,,,,not_ranked
+all_pairs_occ95,4-42,all_day,42.469982,2.973209,7,7,3,0.963492,True,42.000000,79 (4-42),eligible_preliminary,3,2,0.666667,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,4-43,all_day,,,0,7,0,0.000000,False,,80 (4-43),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,4-5,all_day,,,0,7,1,0.000000,False,,101 (4-5),fewer_than_3_sites,1,1,1.000000,,,,,,,not_ranked
+all_pairs_occ95,4-57,all_day,,,0,7,2,0.953968,False,,ใหม่ (4-57),fewer_than_3_sites,2,2,1.000000,,,,,,,not_ranked
+all_pairs_occ95,4-59,all_day,,,0,7,0,0.000000,False,,189 (4-59),no_selected_camera,0,0,,,,,,,,not_ranked
+all_pairs_occ95,4-6,all_day,43.074504,6.219998,7,7,6,0.961905,True,39.000000,21 (4-6),eligible_preliminary,6,0,0.000000,606.000000,True,0.000000,32.000000,32.000000,0.000000,rank_change_within_5
+all_pairs_occ95,4-60,all_day,38.245772,4.618792,7,7,8,0.961905,True,60.000000,509 (4-60),eligible_preliminary,11,0,0.000000,606.000000,True,0.000000,50.000000,49.000000,-1.000000,rank_change_within_5
+all_pairs_occ95,4-64,all_day,36.850706,4.284274,7,7,3,0.963492,True,64.000000,556 (4-64),eligible_preliminary,3,3,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,4-69,all_day,42.991513,5.432767,7,7,8,0.965079,True,40.000000,ใหม่ (4-69),eligible_preliminary,11,1,0.090909,608.000000,True,0.457460,33.000000,27.000000,-6.000000,rank_changes_over_5
+all_pairs_occ95,4-7E,all_day,41.305715,3.116761,7,7,4,0.963492,True,47.000000,21E (4-7E),eligible_preliminary,5,1,0.200000,607.000000,True,-6.442403,38.000000,53.000000,15.000000,rank_changes_over_5
+all_pairs_occ95,4-9,all_day,40.612217,2.783935,7,7,7,0.958730,True,51.000000,37 (4-9),eligible_preliminary,7,0,0.000000,604.000000,True,0.000000,42.000000,42.000000,0.000000,rank_change_within_5
+all_pairs_occ95,A1,all_day,36.263872,4.073376,7,7,4,0.966667,True,66.000000,A1,eligible_preliminary,5,5,1.000000,,,,,,,no_qualified_screened_comparison
+all_pairs_occ95,A2,all_day,46.362388,8.512415,7,7,4,0.961905,True,21.000000,A2,eligible_preliminary,4,4,1.000000,,,,,,,no_qualified_screened_comparison

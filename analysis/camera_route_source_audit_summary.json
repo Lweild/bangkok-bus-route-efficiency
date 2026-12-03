@@ -1,0 +1,14 @@
+{
+  "pairs_reviewed": 93,
+  "cameras": 41,
+  "distance_differences_over_0_2m": 0,
+  "source_geometry_with_z": 0,
+  "location_conflict_cameras": [
+    "529",
+    "572",
+    "1188"
+  ],
+  "status_counts": {
+    "reviewed_unresolved": 93
+  }
+}

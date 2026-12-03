@@ -1,0 +1,42 @@
+{
+  "primary_scenario": "all_pairs_occ95",
+  "mapping_policy": "retain spatial candidates without exclusion evidence; flag unresolved pairs",
+  "config": {
+    "site_radius_m": 100,
+    "min_calibration_frames": 100,
+    "min_calibration_days": 3,
+    "min_valid_sites": 2,
+    "min_site_fraction": 0.6666666666666666,
+    "min_rank_sites": 3,
+    "min_daily_fraction": 0.7,
+    "min_week_days": 5,
+    "timezone": "Asia/Bangkok",
+    "score_unit": "relative_observed_occupancy_0_100"
+  },
+  "sources": {
+    "data/processed/cleaned_dataset.csv": "ccf17297171ca1ce1e5eed564efb081d09292215360dd63340323709cf483bce",
+    "data/processed/camera_route_mapping.csv": "35284e14969c3e6dce9fbe4bb981aa7b3dfb69d01a93e39fe5f8c439d0b3e078",
+    "data/processed/bus_routes.csv": "bd7b4e3910822a322e740aaeef6016edb7fede7928c02b0f082db8a2b3d53356",
+    "analysis/camera_route_ai_review.csv": "50fb23dc09f4cbc34be8b7aa6db94f896a7f215b983d61de3362711183992028",
+    "analysis/camera_route_manual_check.csv": "ac522e2b4406fc3d10d80cff5466f66c67465bd339d3a2cdae6149bda2f2ae01"
+  },
+  "input_rows": 63000,
+  "observed_rows": 59875,
+  "imputed_rows": 903,
+  "screened_pairs": 534,
+  "all_pairs": 627,
+  "calibrated_cameras": 100,
+  "rankable_routes_by_scenario": {
+    "all_pairs_count95": 68,
+    "all_pairs_imputed_occ95": 68,
+    "all_pairs_occ90": 68,
+    "all_pairs_occ95": 68,
+    "all_pairs_occ99": 68,
+    "screened_occ95": 54
+  },
+  "time_min": "2026-08-25 06:00:00",
+  "time_max": "2026-08-31 20:50:00",
+  "score_interpretation": "Relative visual occupancy at monitored sites; not travel time, speed, or road capacity",
+  "calibration_scope": "Same observation week, descriptive only; not out-of-sample prediction",
+  "route_direction": "pooled, camera field-of-view directions are not known"
+}
