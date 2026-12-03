@@ -1,0 +1,550 @@
+<title>Route Congestion Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sticky control rail (scenario + period + tabs) over one working panel per question; data-dense, table-first. */
+:root{
+  --bg:#f3f5f4; --surface:#ffffff; --sunk:#e9edeb; --ink:#16201d; --muted:#5a6863; --line:#d8dfdc;
+  --accent:#0d6b5b; --accent-ink:#ffffff; --accent-soft:#d5ebe5;
+  --heat-lo:#eef2ef; --heat-hi:#b5431f; --on-heat:#ffffff;
+  --good:#2b7a4b; --warn:#b07413; --bad:#b33a3a; --weekend:#6a55c9; --neg:#2f6db3;
+  --f-body:"IBM Plex Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:8px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1513; --surface:#161e1b; --sunk:#1d2724; --ink:#e3ebe8; --muted:#93a39d; --line:#2a3632;
+  --accent:#4cc1a6; --accent-ink:#06201a; --accent-soft:#173a32;
+  --heat-lo:#1b2421; --heat-hi:#e27a4e; --on-heat:#1a0c05;
+  --good:#5cc489; --warn:#e2a84a; --bad:#ec7272; --weekend:#a796ff; --neg:#6fa8ef; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1513; --surface:#161e1b; --sunk:#1d2724; --ink:#e3ebe8; --muted:#93a39d; --line:#2a3632;
+  --accent:#4cc1a6; --accent-ink:#06201a; --accent-soft:#173a32;
+  --heat-lo:#1b2421; --heat-hi:#e27a4e; --on-heat:#1a0c05;
+  --good:#5cc489; --warn:#e2a84a; --bad:#ec7272; --weekend:#a796ff; --neg:#6fa8ef; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14.5px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{padding-block:22px 14px}
+h1{font-size:1.55rem;margin:0;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 0;max-width:75ch}
+.rail{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-block:1px solid var(--line)}
+.rail .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:10px}
+.ctl{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+select,input[type=search],input[type=text]{font:inherit;font-size:13.5px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:5px 8px;max-width:100%}
+select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;width:100%}
+.tabs button{font:inherit;font-size:13.5px;border:0;background:transparent;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.tabs button:hover{background:var(--sunk);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-ink);font-weight:600}
+main{padding-block:20px 60px}
+section.tab{display:grid;gap:18px}
+.hint{background:var(--accent-soft);border-radius:var(--r);padding:10px 14px;font-size:13.5px}
+.hint b{font-weight:600}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;min-width:0}
+.panel h2{font-size:1.05rem;margin:0 0 2px;font-weight:600}
+.panel .cap{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.kpi .v{font-family:var(--f-mono);font-size:1.45rem;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi .l{color:var(--muted);font-size:12.5px}
+.row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px}
+.btn{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:5px 10px;cursor:pointer}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.tscroll{overflow-x:auto;max-height:620px;overflow-y:auto;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 9px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th{position:sticky;top:0;background:var(--sunk);font-weight:600;font-size:12px;color:var(--muted);z-index:1}
+th.sort{cursor:pointer;user-select:none}
+th.sort:hover{color:var(--ink)}
+th.sort[data-dir]::after{content:attr(data-dir);margin-left:4px;color:var(--accent)}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+tbody tr[data-route]{cursor:pointer}
+tbody tr[data-route]:hover td{background:var(--sunk)}
+.wrapcell{white-space:normal;min-width:180px;max-width:320px;color:var(--muted);font-size:12.5px}
+.muted{color:var(--muted)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.bar{position:relative;height:10px;background:var(--sunk);border-radius:3px;min-width:90px}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:3px}
+.pill{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid currentColor;line-height:1.5}
+.p-ok{color:var(--good)} .p-warn{color:var(--warn)} .p-na{color:var(--muted)} .p-bad{color:var(--bad)}
+.heat{--h:0%;background:color-mix(in oklab,var(--heat-hi) var(--h),var(--heat-lo));text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.heat.hot{color:var(--on-heat)}
+.heat.na{background:transparent;color:var(--muted);text-align:center}
+.heat.low{opacity:.55;font-style:italic}
+svg.chart{width:100%;height:auto;display:block;overflow:visible}
+svg .ax{stroke:var(--line);stroke-width:1}
+svg .gr{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
+svg text{fill:var(--muted);font-size:11px;font-family:var(--f-body)}
+svg .qt{fill:var(--muted);font-size:12px;font-weight:600;opacity:.75}
+svg .dot{stroke:var(--surface);stroke-width:1;cursor:pointer}
+svg .dot:hover{stroke:var(--ink);stroke-width:2}
+.c-ok{fill:var(--accent)} .c-warn{fill:var(--warn)} .c-na{fill:var(--muted)} .c-bad{fill:var(--bad)}
+.c-wk{fill:var(--weekend)} .c-pos{fill:var(--heat-hi)} .c-neg{fill:var(--neg)}
+svg .ln{fill:none;stroke-width:2;stroke-linejoin:round}
+svg .band{fill:var(--muted);opacity:.16}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.sw{width:18px!important;height:3px!important;border-radius:2px!important}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat{border:1px solid var(--line);border-radius:6px;padding:9px 11px;background:var(--bg)}
+.stat .v{font-family:var(--f-mono);font-size:1.2rem;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12px;color:var(--muted)}
+.dv{display:grid;grid-template-columns:minmax(90px,150px) 1fr 52px;gap:4px 10px;align-items:center;font-size:12.5px}
+.dv .trk{position:relative;height:12px}
+.dv .trk::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px solid var(--ink);opacity:.35}
+.dv .trk i{position:absolute;top:1px;bottom:1px;border-radius:2px}
+.dv .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}
+.dv .lab:hover{color:var(--accent)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px 18px}
+.info div{min-width:0}
+.info .l{font-size:12px;color:var(--muted)}
+.info .v{font-weight:500;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:2px 4px 2px 10px;background:var(--bg)}
+.chip button{border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:14px;line-height:1;padding:0 4px}
+ul.rules{margin:0;padding-left:20px;display:grid;gap:6px;max-width:80ch}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:6px 9px;border-radius:6px;max-width:280px;white-space:pre-line;line-height:1.45}
+.toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:7px 14px;border-radius:6px;font-size:13px;z-index:60}
+@media (prefers-reduced-motion:no-preference){.tabs button,.btn{transition:background .15s,color .15s,border-color .15s}}
+</style>
+
+<header class="top"><div class="wrap">
+  <h1>สำรวจคะแนนความหนาแน่นสายรถเมล์</h1>
+  <p class="sub">ข้อมูลจากคนที่ 4 (<span class="mono">data/processed/modeling/</span>) · 25–31 ส.ค. 2026 · 06:00–20:50 · คะแนน 0–100 คือ<b>คะแนนความหนาแน่นสัมพัทธ์ ณ จุดกล้อง</b> ไม่ใช่เวลาเดินทาง</p>
+</div></header>
+
+<div class="rail"><div class="wrap">
+  <label class="ctl" for="scen">Scenario <select id="scen"></select></label>
+  <label class="ctl" for="period">ช่วงเวลา <select id="period"></select></label>
+  <span class="ctl" id="scenNote"></span>
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+</div></div>
+
+<main class="wrap" id="main">
+  <section class="tab" id="t-overview"></section>
+  <section class="tab" id="t-time" hidden></section>
+  <section class="tab" id="t-paired" hidden></section>
+  <section class="tab" id="t-route" hidden></section>
+  <section class="tab" id="t-sens" hidden></section>
+  <section class="tab" id="t-overlap" hidden></section>
+  <section class="tab" id="t-rules" hidden></section>
+</main>
+<div id="tip" hidden></div>
+
+<script>
+const D = /*__DATA__*/null;
+
+/* ---------- labels ---------- */
+const PL = {all_day:'ทั้งวัน (06–21)',morning_06_09:'เช้า 06–09',daytime_09_16:'กลางวัน 09–16',evening_16_19:'เย็น 16–19',late_19_21:'ค่ำ 19–21'};
+const PS = ['ทั้งวัน','เช้า','กลางวัน','เย็น','ค่ำ'];
+const SL = {all_pairs_occ95:'ผลหลัก · all_pairs_occ95',screened_occ95:'ตัดคู่ไม่แน่นอน · screened_occ95',all_pairs_imputed_occ95:'รวมค่า impute · imputed_occ95',all_pairs_occ90:'อ้างอิง q90 · occ90',all_pairs_occ99:'อ้างอิง q99 · occ99',all_pairs_count95:'ใช้จำนวนรถ · count95'};
+const SENS = {rank_change_within_5:['อันดับนิ่ง (≤5)','ok'],rank_changes_over_5:['อันดับเปลี่ยน >5','warn'],no_qualified_screened_comparison:['ไม่มีผลเทียบ screened','na'],not_ranked:['ไม่จัดอันดับ','na']};
+const STATUS = {eligible_preliminary:'จัดอันดับได้',no_selected_camera:'ไม่มีกล้องบนสาย',fewer_than_3_sites:'จุดกล้อง < 3'};
+const TH_MON = 'ส.ค.', TH_DOW = ['อา.','จ.','อ.','พ.','พฤ.','ศ.','ส.'];
+const DATES = D.dates.map(d=>{const dt=new Date(d+'T00:00:00');const w=dt.getDay();return {iso:d,lab:`${dt.getDate()} ${TH_MON} (${TH_DOW[w]})`,short:`${dt.getDate()} ${TH_DOW[w]}`,weekend:w===0||w===6}});
+const R = D.routes; const NR = R.length;
+
+/* ---------- indexes ---------- */
+const RK = new Map();  // s|r|p -> ranking row
+for (const [s,r,p,mean,std,days,elig,rank] of D.rk) RK.set(`${s}|${r}|${p}`,{mean,std,days,elig,rank});
+const DL = new Map();  // s|r|d|p -> daily
+for (const [s,r,d,p,score,raw,cov] of D.daily) DL.set(`${s}|${r}|${d}|${p}`,{score,raw,cov});
+const rk = (s,r,p)=>RK.get(`${s}|${r}|${p}`);
+const dl = (s,r,d,p)=>DL.get(`${s}|${r}|${d}|${p}`);
+const ranked = (s,p)=>{const out=[];for(let r=0;r<NR;r++){const x=rk(s,r,p);if(x&&x.elig&&x.mean!=null)out.push(r)}return out};
+
+/* ---------- helpers ---------- */
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f = (x,n=1)=>x==null||Number.isNaN(x)?'—':Number(x).toFixed(n);
+const sgn = (x,n=1)=>x==null?'—':(x>0?'+':'')+Number(x).toFixed(n);
+const mean = a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:null;
+const quant = (a,q)=>{if(!a.length)return null;const b=[...a].sort((x,y)=>x-y);const i=(b.length-1)*q;const lo=Math.floor(i),hi=Math.ceil(i);return b[lo]+(b[hi]-b[lo])*(i-lo)};
+const median = a=>quant(a,.5);
+const sd = a=>{if(a.length<2)return null;const m=mean(a);return Math.sqrt(a.reduce((s,v)=>s+(v-m)**2,0)/(a.length-1))};
+const heatPct = v=>Math.max(0,Math.min(1,(v-20)/50))*100;
+const heatCell = (v,extra='',tip='')=>v==null?`<td class="heat na"${tip?` data-tip="${esc(tip)}"`:''}>—</td>`:`<td class="heat ${heatPct(v)>58?'hot':''} ${extra}" style="--h:${heatPct(v).toFixed(0)}%"${tip?` data-tip="${esc(tip)}"`:''}>${f(v)}</td>`;
+const routeName = r=>R[r].label;
+const odText = r=>R[r].src?`${R[r].src} → ${R[r].dst}`:'';
+const sensPill = r=>{const [t,c]=SENS[R[r].sens]||['?','na'];return `<span class="pill p-${c}">${t}</span>`};
+function niceTicks(lo,hi,n=5){const span=hi-lo||1;const step0=span/n;const mag=10**Math.floor(Math.log10(step0));const step=[1,2,2.5,5,10].map(m=>m*mag).find(s=>s>=step0);const out=[];for(let v=Math.ceil(lo/step)*step;v<=hi+1e-9;v+=step)out.push(+v.toFixed(6));return out}
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function toast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),1800)}
+function copyCSV(rows){const csv=rows.map(r=>r.map(v=>{const s=v==null?'':String(v);return /[",\n]/.test(s)?`"${s.replace(/"/g,'""')}"`:s}).join(',')).join('\n');
+  const done=()=>toast(`คัดลอก ${rows.length-1} แถวแล้ว วางใน Excel/Sheets ได้เลย`);
+  const fallback=()=>{const ta=document.createElement('textarea');ta.value=csv;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){toast('คัดลอกไม่ได้ ลองเลือกข้อความเอง')}ta.remove()};
+  try{navigator.clipboard.writeText(csv).then(done,fallback)}catch(e){fallback()}}
+
+/* ---------- SVG charts ---------- */
+function scatter(o){
+  const W=o.w||640,H=o.h||380,m={l:50,r:18,t:14,b:42};
+  const [x0,x1]=o.xd,[y0,y1]=o.yd;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r), Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  let s=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria||'scatter')}">`;
+  for(const t of niceTicks(x0,x1,6)) s+=`<line class="gr" x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${H-m.b}"/><text x="${X(t)}" y="${H-m.b+15}" text-anchor="middle">${t}</text>`;
+  for(const t of niceTicks(y0,y1,5)) s+=`<line class="gr" x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${m.l-7}" y="${Y(t)+4}" text-anchor="end">${t}</text>`;
+  s+=`<line class="ax" x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}"/><line class="ax" x1="${m.l}" x2="${m.l}" y1="${m.t}" y2="${H-m.b}"/>`;
+  if(o.diag) s+=`<line x1="${X(Math.max(x0,y0))}" y1="${Y(Math.max(x0,y0))}" x2="${X(Math.min(x1,y1))}" y2="${Y(Math.min(x1,y1))}" stroke="var(--muted)" stroke-dasharray="4 4"/>`;
+  if(o.refX!=null) s+=`<line x1="${X(o.refX)}" x2="${X(o.refX)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--muted)" stroke-dasharray="5 4" opacity=".7"/>`;
+  if(o.refY!=null) s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(o.refY)}" y2="${Y(o.refY)}" stroke="var(--muted)" stroke-dasharray="5 4" opacity=".7"/>`;
+  if(o.quads){const q=o.quads;s+=`<text class="qt" x="${W-m.r-6}" y="${H-m.b-8}" text-anchor="end">${q[0]}</text><text class="qt" x="${W-m.r-6}" y="${m.t+14}" text-anchor="end">${q[1]}</text><text class="qt" x="${m.l+8}" y="${H-m.b-8}">${q[2]}</text><text class="qt" x="${m.l+8}" y="${m.t+14}">${q[3]}</text>`}
+  for(const p of o.pts) s+=`<circle class="dot c-${p.c}" cx="${X(p.x).toFixed(1)}" cy="${Y(p.y).toFixed(1)}" r="${p.rr||5}" data-route="${p.r}" data-tip="${esc(p.tip)}"/>`;
+  s+=`<text x="${(m.l+W-m.r)/2}" y="${H-6}" text-anchor="middle">${esc(o.xl)}</text><text transform="translate(13 ${(m.t+H-m.b)/2}) rotate(-90)" text-anchor="middle">${esc(o.yl)}</text></svg>`;
+  return s;
+}
+function lineChart(o){
+  const W=o.w||760,H=o.h||300,m={l:44,r:14,t:12,b:34};const n=o.labels.length;
+  const [y0,y1]=o.yd;const X=i=>m.l+i/(n-1)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  let s=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria||'line chart')}">`;
+  for(const t of niceTicks(y0,y1,5)) s+=`<line class="gr" x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${m.l-7}" y="${Y(t)+4}" text-anchor="end">${t}</text>`;
+  o.labels.forEach((l,i)=>{if(l.endsWith(':00')&&(+l.slice(0,2))%2===0) s+=`<line class="gr" x1="${X(i)}" x2="${X(i)}" y1="${m.t}" y2="${H-m.b}"/><text x="${X(i)}" y="${H-m.b+15}" text-anchor="middle">${l}</text>`});
+  if(o.shade) for(const [a,b] of o.shade) s+=`<rect x="${X(a)}" y="${m.t}" width="${X(b)-X(a)}" height="${H-m.t-m.b}" fill="var(--accent)" opacity=".06"/>`;
+  s+=`<line class="ax" x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}"/>`;
+  if(o.band){let up='',dn='';o.band.lo.forEach((v,i)=>{if(v!=null&&o.band.hi[i]!=null){up+=`${up?'L':'M'}${X(i).toFixed(1)},${Y(o.band.hi[i]).toFixed(1)}`}});
+    for(let i=n-1;i>=0;i--){const v=o.band.lo[i];if(v!=null&&o.band.hi[i]!=null)dn+=`L${X(i).toFixed(1)},${Y(v).toFixed(1)}`}
+    if(up) s+=`<path class="band" d="${up}${dn}Z"/>`}
+  for(const se of o.series){let d='';let pen=false;se.v.forEach((v,i)=>{if(v==null){pen=false;return}d+=`${pen?'L':'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`;pen=true});
+    s+=`<path class="ln" d="${d}" stroke="${se.color}" stroke-width="${se.w||2}" ${se.dash?'stroke-dasharray="5 4"':''}/>`;
+    s+=se.v.map((v,i)=>v==null?'':`<rect x="${(X(i)-(W-m.l-m.r)/(2*(n-1))).toFixed(1)}" y="${m.t}" width="${((W-m.l-m.r)/(n-1)).toFixed(1)}" height="${H-m.t-m.b}" fill="transparent" data-tip="${esc(se.name)}\n${o.labels[i]} · ${f(v)}"/>`).join('')}
+  s+=`<text transform="translate(12 ${(m.t+H-m.b)/2}) rotate(-90)" text-anchor="middle">${esc(o.yl||'')}</text></svg>`;
+  return s;
+}
+const SER_COLORS=['var(--heat-hi)','var(--neg)','var(--weekend)','var(--warn)','var(--good)'];
+
+/* ---------- state ---------- */
+const store={get(k,d){try{const v=localStorage.getItem('rce:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('rce:'+k,JSON.stringify(v))}catch(e){}}};
+const S={tab:store.get('tab','overview'),scen:store.get('scen',0),period:store.get('period',0),
+  sortKey:'rank',sortDir:1,q:'',xw:'all',sens:'all',showUnranked:false,
+  pA:3,pB:2,dayType:'all',alt:1,ovThr:.5,ovRanked:true,patThr:8,timeSort:'all',
+  route:null,profSel:null};
+const TABS=[['overview','ภาพรวมและอันดับ'],['time','รูปแบบตามช่วงเวลา'],['paired','เทียบแบบจับคู่'],['route','เจาะรายสาย'],['sens','ความทนทานของอันดับ'],['overlap','สายที่ใช้กล้องร่วมกัน'],['rules','กติกาการตีความ']];
+
+function init(){
+  $('#scen').innerHTML=D.scen.map((s,i)=>`<option value="${i}">${esc(SL[s]||s)}</option>`).join('');
+  $('#period').innerHTML=D.periods.map((p,i)=>`<option value="${i}">${PL[p]}</option>`).join('');
+  $('#scen').value=S.scen;$('#period').value=S.period;
+  $('#scen').onchange=e=>{S.scen=+e.target.value;store.set('scen',S.scen);render()};
+  $('#period').onchange=e=>{S.period=+e.target.value;store.set('period',S.period);render()};
+  $('#tabs').innerHTML=TABS.map(([k,l])=>`<button role="tab" data-tab="${k}">${l}</button>`).join('');
+  $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b)setTab(b.dataset.tab)};
+  const top=ranked(0,0).sort((a,b)=>rk(0,a,0).rank-rk(0,b,0).rank);
+  S.route=top[0];S.profSel=top.slice(0,3);
+  document.addEventListener('click',e=>{
+    const t=e.target.closest('[data-route]');
+    if(t&&!e.target.closest('button,select,input')){S.route=+t.dataset.route;setTab('route');window.scrollTo({top:0})}
+  });
+  const tip=$('#tip');
+  document.addEventListener('pointerover',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.hidden=true;return}tip.textContent=t.dataset.tip;tip.hidden=false});
+  document.addEventListener('pointermove',e=>{if(tip.hidden)return;const w=tip.offsetWidth;let x=e.clientX+14;if(x+w>innerWidth-8)x=e.clientX-w-14;tip.style.left=Math.max(8,x)+'px';tip.style.top=(e.clientY+16)+'px'});
+  setTab(TABS.some(t=>t[0]===S.tab)?S.tab:'overview');
+}
+function setTab(k){S.tab=k;store.set('tab',k);
+  for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-selected',b.dataset.tab===k);
+  for(const [t] of TABS)$('#t-'+t).hidden=t!==k;render()}
+function render(){
+  const s=D.scen[S.scen];
+  $('#scenNote').innerHTML=S.scen===0?'<span class="pill p-ok">ผลหลัก</span>':'<span class="pill p-warn">scenario ทางเลือก ใช้เทียบเท่านั้น</span>';
+  ({overview:rOverview,time:rTime,paired:rPaired,route:rRoute,sens:rSens,overlap:rOverlap,rules:rRules})[S.tab]();
+}
+
+/* ---------- 1. overview ---------- */
+function rOverview(){
+  const s=S.scen,p=S.period,list=ranked(s,p);
+  const means=list.map(r=>rk(s,r,p).mean),stds=list.map(r=>rk(s,r,p).std).filter(v=>v!=null);
+  const mX=median(means),mY=median(stds);
+  const topR=list.slice().sort((a,b)=>rk(s,a,p).rank-rk(s,b,p).rank)[0];
+  let rows=[];
+  for(let r=0;r<NR;r++){const x=rk(s,r,p)||{};const isR=x.elig&&x.mean!=null;
+    if(!isR&&!S.showUnranked)continue;
+    if(S.xw!=='all'&&String(R[r].xw)!==S.xw)continue;
+    if(S.sens!=='all'&&R[r].sens!==S.sens)continue;
+    if(S.q){const q=S.q.toLowerCase();if(!(`${R[r].label} ${R[r].id} ${R[r].src||''} ${R[r].dst||''}`.toLowerCase().includes(q)))continue}
+    rows.push({r,rank:isR?x.rank:null,label:R[r].label,score:x.mean,std:x.std,cv:x.mean&&x.std!=null?x.std/x.mean*100:null,days:x.days,sites:R[r].sites,unres:R[r].unres,xw:R[r].xw,sens:R[r].sens,shift:R[r].shift})}
+  const k=S.sortKey,dir=S.sortDir;
+  rows.sort((a,b)=>{const va=a[k],vb=b[k];if(va==null&&vb==null)return 0;if(va==null)return 1;if(vb==null)return -1;return (typeof va==='string'?va.localeCompare(vb,'th'):va-vb)*dir});
+  const cols=[['rank','อันดับ','n'],['label','สาย',''],['od','ต้นทาง → ปลายทาง',''],['score','คะแนนเฉลี่ยรายวัน','n'],['std','SD ระหว่างวัน','n'],['cv','CV %','n'],['days','วันผ่านเกณฑ์','n'],['sites','จุดกล้อง','n'],['unres','คู่ไม่แน่นอน','n'],['xw','ทางด่วน',''],['sens','sensitivity (screened)',''],['shift','rank shift','n']];
+  const th=cols.map(([key,l,c])=>key==='od'?`<th>${l}</th>`:`<th class="sort ${c}" data-k="${key}" ${S.sortKey===key?`data-dir="${S.sortDir>0?'▲':'▼'}"`:''}>${l}</th>`).join('');
+  const maxS=Math.max(70,...rows.map(x=>x.score||0));
+  const tb=rows.map(x=>`<tr data-route="${x.r}"><td class="n">${x.rank??'—'}</td><td><b>${esc(x.label)}</b></td><td class="wrapcell">${esc(odText(x.r))}</td>
+    <td class="n"><div style="display:flex;gap:8px;align-items:center;justify-content:flex-end"><span>${f(x.score)}</span><div class="bar" style="width:90px"><i style="width:${x.score?x.score/maxS*100:0}%"></i></div></div></td>
+    <td class="n">${f(x.std)}</td><td class="n">${f(x.cv,0)}</td><td class="n">${x.days??'—'}</td><td class="n">${x.sites}</td><td class="n">${x.unres}</td><td>${x.xw==null?'—':x.xw?'ใช้':'—'}</td><td>${sensPill(x.r)}</td><td class="n">${x.shift??'—'}</td></tr>`).join('');
+  const pts=list.filter(r=>rk(s,r,p).std!=null).map(r=>{const x=rk(s,r,p);const c=(SENS[R[r].sens]||[,'na'])[1];return {r,x:x.mean,y:x.std,c,tip:`${R[r].label}\nอันดับ ${x.rank} · คะแนน ${f(x.mean)} · SD ${f(x.std)}\n${odText(r)}`}});
+  const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y);
+  $('#t-overview').innerHTML=`
+  <div class="hint"><b>ลองหา insight:</b> สายไหนอยู่มุมขวาล่าง (คะแนนสูงและสม่ำเสมอ) · สลับช่วงเวลาด้านบนแล้วดูว่า Top 10 เปลี่ยนไหม · กรองสายทางด่วน · คลิกจุดหรือแถวเพื่อเจาะรายสาย</div>
+  <div class="kpis">
+    <div class="kpi"><div class="v">${list.length}<span class="muted" style="font-size:.9rem"> / ${NR}</span></div><div class="l">สายที่จัดอันดับได้ (${PS[p]})</div></div>
+    <div class="kpi"><div class="v">${f(mX)}</div><div class="l">มัธยฐานคะแนนเฉลี่ยรายวัน</div></div>
+    <div class="kpi"><div class="v">${f(quant(means,.9)-quant(means,.1))}</div><div class="l">ช่วงห่าง P90 − P10 ระหว่างสาย</div></div>
+    <div class="kpi"><div class="v" style="font-size:1.05rem;font-family:var(--f-body);font-weight:600">${topR!=null?esc(R[topR].label):'—'}</div><div class="l">อันดับ 1 · ${topR!=null?f(rk(s,topR,p).mean):''}</div></div>
+    <div class="kpi"><div class="v">7</div><div class="l">วัน (จ.–ศ. 5 วัน · ส.–อา. 2 วัน)</div></div>
+  </div>
+  <div class="panel"><h2>คะแนนเฉลี่ยกับความผันผวนระหว่างวัน</h2>
+    <p class="cap">หนึ่งจุด = หนึ่งสาย · เส้นประ = มัธยฐาน · SD ระหว่างวันใช้อธิบายความแปรปรวน ไม่ใช่ confidence interval</p>
+    ${pts.length?scatter({pts,xd:[Math.floor(Math.min(...xs)/5)*5,Math.ceil(Math.max(...xs)/5)*5],yd:[0,Math.ceil(Math.max(...ys)/2)*2],refX:mX,refY:mY,xl:'คะแนนความหนาแน่นสัมพัทธ์ (เฉลี่ยรายวัน)',yl:'SD ระหว่างวัน',quads:['สูง · สม่ำเสมอ','สูง · ผันผวน','ต่ำ · สม่ำเสมอ','ต่ำ · ผันผวน'],aria:'scatter mean vs sd'}):'<p class="muted">ไม่มีสายที่ผ่านเกณฑ์</p>'}
+    <div class="legend"><span><i style="background:var(--accent)"></i>อันดับนิ่งเมื่อตัดคู่ไม่แน่นอน</span><span><i style="background:var(--warn)"></i>อันดับเปลี่ยน &gt;5</span><span><i style="background:var(--muted)"></i>ไม่มีผลเทียบ screened</span></div>
+  </div>
+  <div class="panel"><h2>ตารางอันดับ · ${PL[D.periods[p]]}</h2>
+    <p class="cap">คลิกหัวคอลัมน์เพื่อเรียง · CV = SD/ค่าเฉลี่ย · อันดับที่ใกล้กันไม่ควรสรุปว่าต่างกันจริง</p>
+    <div class="row">
+      <input type="search" id="q" placeholder="ค้นหาสาย / ต้นทาง / ปลายทาง" value="${esc(S.q)}" style="min-width:min(260px,100%)">
+      <label class="ctl" for="xw">ทางด่วน <select id="xw"><option value="all">ทั้งหมด</option><option value="true">ใช้ทางด่วน</option><option value="false">ไม่ใช้</option></select></label>
+      <label class="ctl" for="sensf">Sensitivity <select id="sensf"><option value="all">ทั้งหมด</option>${Object.entries(SENS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label>
+      <label class="ctl" for="unr"><input type="checkbox" id="unr" ${S.showUnranked?'checked':''}> แสดงสายที่ไม่จัดอันดับ</label>
+      <span class="muted" style="font-size:12.5px">${rows.length} แถว</span>
+      <button class="btn" id="cpy" style="margin-left:auto">คัดลอกเป็น CSV</button>
+    </div>
+    <div class="tscroll"><table><thead><tr>${th}</tr></thead><tbody>${tb}</tbody></table></div>
+  </div>`;
+  $('#xw').value=S.xw;$('#sensf').value=S.sens;
+  $('#q').oninput=e=>{S.q=e.target.value;const pos=e.target.selectionStart;rOverview();const q=$('#q');q.focus();q.setSelectionRange(pos,pos)};
+  $('#xw').onchange=e=>{S.xw=e.target.value;rOverview()};
+  $('#sensf').onchange=e=>{S.sens=e.target.value;rOverview()};
+  $('#unr').onchange=e=>{S.showUnranked=e.target.checked;rOverview()};
+  for(const h of document.querySelectorAll('#t-overview th.sort'))h.onclick=()=>{const k=h.dataset.k;if(S.sortKey===k)S.sortDir*=-1;else{S.sortKey=k;S.sortDir=['score','std','cv','days','sites','unres','shift'].includes(k)?-1:1}rOverview()};
+  $('#cpy').onclick=()=>copyCSV([['scenario','period','rank','route_id','route_label','origin','destination','mean_daily_score','std_daily_score','cv_pct','eligible_days','n_sites','n_unresolved_pairs','uses_expressway','mapping_sensitivity_status','rank_shift_screened'],
+    ...rows.map(x=>[D.scen[s],D.periods[p],x.rank,R[x.r].id,x.label,R[x.r].src,R[x.r].dst,f(x.score,2),f(x.std,2),f(x.cv,1),x.days,x.sites,x.unres,x.xw,x.sens,x.shift])]);
+}
+
+/* ---------- 2. time patterns ---------- */
+function rTime(){
+  const s=S.scen,base=ranked(s,0);
+  const rows=base.map(r=>{const v=[0,1,2,3,4].map(p=>{const x=rk(s,r,p);return x&&x.elig?x.mean:null});
+    const sub=v.slice(1).filter(x=>x!=null);const rng=sub.length>=2?Math.max(...sub)-Math.min(...sub):null;
+    const pk=sub.length?v.slice(1).indexOf(Math.max(...sub))+1:null;
+    return {r,v,rng,pk,pat:rng==null?'—':rng<=S.patThr?'สม่ำเสมอ':'พีค'+PS[pk]}});
+  const sk=S.timeSort;rows.sort((a,b)=>{const g=x=>sk==='rng'?x.rng:x.v[{all:0,m:1,d:2,e:3,l:4}[sk]];const va=g(a),vb=g(b);if(va==null)return 1;if(vb==null)return -1;return vb-va});
+  const cnt={};for(const x of rows)cnt[x.pat]=(cnt[x.pat]||0)+1;
+  // aggregate profile (base scenario only)
+  const T=D.times,prof=D.prof,pr=ranked(0,0).filter(r=>prof[r]);
+  const med=[],lo=[],hi=[];T.forEach((_,i)=>{const a=pr.map(r=>prof[r][i]).filter(v=>v!=null);med.push(a.length>=5?median(a):null);lo.push(a.length>=5?quant(a,.25):null);hi.push(a.length>=5?quant(a,.75):null)});
+  const series=[{name:'มัธยฐานทุกสายที่จัดอันดับ',v:med,color:'var(--ink)',w:2.4,dash:true}];
+  (S.profSel||[]).forEach((r,i)=>{if(prof[r])series.push({name:R[r].label,v:prof[r],color:SER_COLORS[i%5],w:2})});
+  const idx=t=>T.indexOf(t);const shade=[[idx('06:00'),idx('09:00')],[idx('16:00'),idx('19:00')]].filter(([a,b])=>a>=0&&b>=0);
+  const allV=series.flatMap(x=>x.v).concat(hi).filter(v=>v!=null);
+  const opts=ranked(0,0).sort((a,b)=>R[a].label.localeCompare(R[b].label,'th',{numeric:true})).map(r=>`<option value="${r}">${esc(R[r].label)}</option>`).join('');
+  $('#t-time').innerHTML=`
+  <div class="hint"><b>ลองหา insight:</b> พีคเย็นสูงกว่าพีคเช้าไหม · สายไหนสูงทุกช่วง (สม่ำเสมอ) และสายไหนสูงเฉพาะช่วง · เลือกสาย Top 3 มาซ้อนกับเส้นมัธยฐาน</div>
+  <div class="panel"><h2>รูปแบบเฉลี่ยตามเวลาของวัน</h2>
+    <p class="cap">ค่าเฉลี่ยของวันที่มีข้อมูลในแต่ละช่วง 10 นาที · แถบเทา = IQR ของทุกสายที่จัดอันดับ (${pr.length} สาย) · พื้นหลังเขียวจาง = ช่วงเช้า 06–09 และเย็น 16–19 · ใช้ scenario ผลหลักเสมอ</p>
+    <div class="row"><label class="ctl" for="addR">เพิ่มสาย <select id="addR"><option value="">เลือกสาย…</option>${opts}</select></label>
+      <div class="chips">${(S.profSel||[]).map((r,i)=>`<span class="chip"><i style="width:10px;height:3px;background:${SER_COLORS[i%5]};display:inline-block"></i>${esc(R[r].label)}<button data-rm="${r}" aria-label="เอาออก">×</button></span>`).join('')}</div></div>
+    ${lineChart({labels:T,series,band:{lo,hi},shade,yd:[Math.floor(Math.min(...allV)/10)*10,Math.ceil(Math.max(...allV)/10)*10],yl:'คะแนนความหนาแน่นสัมพัทธ์',aria:'time profile'})}
+    <div class="legend"><span><i class="sw" style="background:var(--ink)"></i>มัธยฐานทุกสาย</span><span><i style="background:var(--muted);opacity:.4;border-radius:2px"></i>IQR</span></div>
+  </div>
+  <div class="panel"><h2>คะแนนแต่ละช่วงเวลา · รายสาย</h2>
+    <p class="cap">ค่าเฉลี่ยของวันที่ผ่านเกณฑ์ในแต่ละช่วง · "ช่วงห่าง" = ช่วงสูงสุด − ต่ำสุด (ไม่รวมทั้งวัน) · ใช้ช่วงห่างแยกสายที่สม่ำเสมอกับสายที่พีค</p>
+    <div class="row">
+      <label class="ctl" for="patThr">ถือว่าสม่ำเสมอเมื่อช่วงห่าง ≤ <input type="range" id="patThr" min="2" max="25" step="1" value="${S.patThr}"> <b class="mono">${S.patThr}</b> คะแนน</label>
+      <label class="ctl" for="tsort">เรียงตาม <select id="tsort"><option value="all">ทั้งวัน</option><option value="m">เช้า</option><option value="d">กลางวัน</option><option value="e">เย็น</option><option value="l">ค่ำ</option><option value="rng">ช่วงห่าง</option></select></label>
+      <button class="btn" id="cpyT" style="margin-left:auto">คัดลอกเป็น CSV</button></div>
+    <div class="chips" style="margin-bottom:10px">${Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<span class="chip" style="padding-right:10px">${k} <b class="mono">${v}</b></span>`).join('')}</div>
+    <div class="tscroll"><table><thead><tr><th>สาย</th>${PS.map(x=>`<th class="n">${x}</th>`).join('')}<th class="n">ช่วงห่าง</th><th>รูปแบบ</th></tr></thead>
+    <tbody>${rows.map(x=>`<tr data-route="${x.r}"><td><b>${esc(R[x.r].label)}</b></td>${x.v.map(v=>heatCell(v)).join('')}<td class="n">${f(x.rng)}</td><td>${x.pat}</td></tr>`).join('')}</tbody></table></div>
+  </div>`;
+  $('#tsort').value=S.timeSort;
+  $('#tsort').onchange=e=>{S.timeSort=e.target.value;rTime()};
+  $('#patThr').oninput=e=>{S.patThr=+e.target.value;rTime();$('#patThr').focus()};
+  $('#addR').onchange=e=>{const r=+e.target.value;if(e.target.value!==''&&!S.profSel.includes(r)){S.profSel=[...S.profSel,r].slice(-5)}rTime()};
+  for(const b of document.querySelectorAll('[data-rm]'))b.onclick=()=>{S.profSel=S.profSel.filter(r=>r!==+b.dataset.rm);rTime()};
+  $('#cpyT').onclick=()=>copyCSV([['scenario','route_id','route_label',...D.periods,'range_excl_all_day','pattern'],...rows.map(x=>[D.scen[s],R[x.r].id,R[x.r].label,...x.v.map(v=>f(v,2)),f(x.rng,2),x.pat])]);
+}
+
+/* ---------- 3. paired ---------- */
+function pairedData(s,pA,pB,dayType){
+  const routes=ranked(s,0);const pairs=[];
+  for(const r of routes)DATES.forEach((d,di)=>{if(dayType==='wd'&&d.weekend)return;if(dayType==='we'&&!d.weekend)return;
+    const a=dl(s,r,di,pA),b=dl(s,r,di,pB);if(a&&b&&a.score!=null&&b.score!=null)pairs.push({r,d:di,a:a.score,b:b.score,diff:a.score-b.score})});
+  return pairs;
+}
+function rPaired(){
+  const s=S.scen,{pA,pB,dayType}=S;
+  const pairs=pairedData(s,pA,pB,dayType);const diffs=pairs.map(x=>x.diff);
+  const byDay=DATES.map((_,di)=>pairs.filter(x=>x.d===di).map(x=>x.diff));
+  const byRoute=new Map();for(const x of pairs){if(!byRoute.has(x.r))byRoute.set(x.r,[]);byRoute.get(x.r).push(x.diff)}
+  const rr=[...byRoute].map(([r,a])=>({r,m:mean(a),n:a.length,min:Math.min(...a),max:Math.max(...a)})).sort((a,b)=>b.m-a.m);
+  const days=byDay.map((a,i)=>({i,a})).filter(x=>x.a.length);
+  // day-block bootstrap
+  let ci=null;const B=4000;
+  if(days.length>=4){const rnd=mulberry32(20260825);const sums=days.map(x=>x.a.reduce((s,v)=>s+v,0)),ns=days.map(x=>x.a.length);const est=[];
+    for(let b=0;b<B;b++){let S1=0,N1=0;for(let k=0;k<days.length;k++){const j=Math.floor(rnd()*days.length);S1+=sums[j];N1+=ns[j]}est.push(S1/N1)}ci=[quant(est,.025),quant(est,.975)]}
+  const m=mean(diffs),dz=diffs.length>1?m/sd(diffs):null;
+  const pos=diffs.filter(v=>v>0).length;
+  const posR=rr.filter(x=>x.m>0).length;
+  // strip chart by day
+  const W=760,H=300,mg={l:44,r:14,t:12,b:40};
+  const all=diffs.length?diffs:[0];const ylo=Math.min(-5,Math.floor(Math.min(...all)/5)*5),yhi=Math.max(5,Math.ceil(Math.max(...all)/5)*5);
+  const X=i=>mg.l+(i+.5)/DATES.length*(W-mg.l-mg.r),Y=v=>H-mg.b-(v-ylo)/(yhi-ylo)*(H-mg.t-mg.b);
+  const rnd2=mulberry32(7);
+  let sv=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="daily paired differences">`;
+  for(const t of niceTicks(ylo,yhi,6))sv+=`<line class="gr" x1="${mg.l}" x2="${W-mg.r}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${mg.l-7}" y="${Y(t)+4}" text-anchor="end">${t}</text>`;
+  sv+=`<line x1="${mg.l}" x2="${W-mg.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink)" opacity=".5"/>`;
+  DATES.forEach((d,i)=>{sv+=`<text x="${X(i)}" y="${H-mg.b+16}" text-anchor="middle" ${d.weekend?'style="fill:var(--weekend);font-weight:600"':''}>${d.short}</text><text x="${X(i)}" y="${H-mg.b+30}" text-anchor="middle">n=${byDay[i].length}</text>`});
+  for(const x of pairs){const jx=(rnd2()-.5)*(W-mg.l-mg.r)/DATES.length*.55;sv+=`<circle class="dot ${DATES[x.d].weekend?'c-wk':'c-ok'}" r="3.2" opacity=".55" cx="${(X(x.d)+jx).toFixed(1)}" cy="${Y(x.diff).toFixed(1)}" data-route="${x.r}" data-tip="${esc(R[x.r].label)} · ${DATES[x.d].lab}\n${PS[pA]} ${f(x.a)} − ${PS[pB]} ${f(x.b)} = ${sgn(x.diff)}"/>`}
+  byDay.forEach((a,i)=>{if(!a.length)return;const mm=mean(a);sv+=`<line x1="${X(i)-22}" x2="${X(i)+22}" y1="${Y(mm)}" y2="${Y(mm)}" stroke="var(--ink)" stroke-width="3"/><text x="${X(i)+25}" y="${Y(mm)+4}" style="fill:var(--ink);font-weight:600">${sgn(mm)}</text>`});
+  sv+=`<text transform="translate(12 ${(mg.t+H-mg.b)/2}) rotate(-90)" text-anchor="middle">ผลต่าง ${PS[pA]} − ${PS[pB]} (คะแนน)</text></svg>`;
+  const ext=Math.max(5,...rr.map(x=>Math.abs(x.m)));
+  // weekday vs weekend descriptive
+  const wk=[1,2,3,4,0].map(p=>{const dd=[];for(const r of ranked(s,0)){const a=[],b=[];DATES.forEach((d,di)=>{const x=dl(s,r,di,p);if(x&&x.score!=null)(d.weekend?b:a).push(x.score)});if(a.length&&b.length)dd.push({wd:mean(a),we:mean(b)})}
+    return {p,n:dd.length,wd:mean(dd.map(x=>x.wd)),we:mean(dd.map(x=>x.we)),diff:mean(dd.map(x=>x.we-x.wd)),pos:dd.filter(x=>x.we>x.wd).length}});
+  const popt=i=>D.periods.map((p,j)=>j===0?'':`<option value="${j}" ${j===i?'selected':''}>${PL[p]}</option>`).join('');
+  $('#t-paired').innerHTML=`
+  <div class="hint"><b>ลองหา insight:</b> เย็น − กลางวัน เป็นบวกเกือบทุกวันไหม · ผลยังเป็นบวกเมื่อเปลี่ยน scenario ด้านบนหรือไม่ · เปลี่ยนเป็น เช้า − กลางวัน หรือดูเฉพาะวันธรรมดา</div>
+  <div class="panel"><h2>ผลต่างแบบจับคู่ · สายเดียวกัน วันเดียวกัน</h2>
+    <p class="cap">ใช้เฉพาะสายที่จัดอันดับได้ และคู่ที่ทั้งสองช่วงผ่านเกณฑ์ coverage 70% · หน่วยวิเคราะห์ = สาย × วัน</p>
+    <div class="row">
+      <label class="ctl" for="pA">ช่วง A <select id="pA">${popt(pA)}</select></label><span class="muted">−</span>
+      <label class="ctl" for="pB">ช่วง B <select id="pB">${popt(pB)}</select></label>
+      <label class="ctl" for="dt">วัน <select id="dt"><option value="all">ทุกวัน (7)</option><option value="wd">วันธรรมดา (5)</option><option value="we">เสาร์–อาทิตย์ (2)</option></select></label>
+      <button class="btn" id="cpyP" style="margin-left:auto">คัดลอกผลรายสาย CSV</button></div>
+    <div class="stats">
+      <div class="stat"><div class="v">${sgn(m,2)}</div><div class="l">ผลต่างเฉลี่ย (คะแนน)</div></div>
+      <div class="stat"><div class="v">${sgn(median(diffs),2)}</div><div class="l">มัธยฐานผลต่าง</div></div>
+      <div class="stat"><div class="v">${ci?`[${sgn(ci[0])}, ${sgn(ci[1])}]`:'—'}</div><div class="l">95% CI day-block bootstrap (${days.length} blocks${ci?'':' · น้อยเกินไป'})</div></div>
+      <div class="stat"><div class="v">${f(dz,2)}</div><div class="l">effect size d<sub>z</sub> (mean/SD ของผลต่าง)</div></div>
+      <div class="stat"><div class="v">${diffs.length?f(pos/diffs.length*100,0)+'%':'—'}</div><div class="l">คู่ที่ A &gt; B (${pos}/${diffs.length})</div></div>
+      <div class="stat"><div class="v">${posR}/${rr.length}</div><div class="l">สายที่ค่าเฉลี่ย A &gt; B</div></div>
+    </div>
+    <p class="cap" style="margin-top:10px">n คู่ = ${diffs.length} · ${rr.length} สาย · ${days.length} วัน · CI ใช้ 7 วันเป็นหน่วยสุ่มซ้ำ เพราะสายในวันเดียวกันใช้กล้องร่วมกันและไม่อิสระต่อกัน ผลนี้แทนเฉพาะสัปดาห์นี้ ไม่แทนทั้งปี</p>
+  </div>
+  <div class="grid2">
+  <div class="panel"><h2>ผลต่างรายวัน</h2><p class="cap">จุด = สาย × วัน · เส้นหนา = ค่าเฉลี่ยของวัน · สีม่วง = เสาร์–อาทิตย์</p>${sv}</div>
+  <div class="panel"><h2>ผลต่างเฉลี่ยรายสาย</h2><p class="cap">ขวา = ${PS[pA]} สูงกว่า · ซ้าย = ${PS[pB]} สูงกว่า · ตัวเลขท้าย = จำนวนวันที่จับคู่ได้</p>
+    <div style="max-height:520px;overflow-y:auto"><div class="dv">${rr.map(x=>{const w=Math.abs(x.m)/ext*50;return `<span class="lab" data-route="${x.r}" data-tip="${esc(R[x.r].label)}\nเฉลี่ย ${sgn(x.m)} · ช่วง ${sgn(x.min)} ถึง ${sgn(x.max)} · ${x.n} วัน">${esc(R[x.r].label)}</span><div class="trk"><i style="${x.m>=0?`left:50%;width:${w}%;background:var(--heat-hi)`:`right:50%;width:${w}%;background:var(--neg)`}"></i></div><span class="mono" style="text-align:right">${sgn(x.m)} <span class="muted">${x.n}</span></span>`}).join('')}</div></div></div>
+  </div>
+  <div class="panel"><h2>วันธรรมดา vs เสาร์–อาทิตย์ (เชิงพรรณนา)</h2>
+    <p class="cap">เฉลี่ยคะแนนรายสายแยกประเภทวัน แล้วเฉลี่ยข้ามสาย · มีวันธรรมดา 5 วันและวันหยุด 2 วัน จึงไม่ควรใช้ทดสอบนัยสำคัญ</p>
+    <div class="tscroll"><table><thead><tr><th>ช่วงเวลา</th><th class="n">สายที่เทียบได้</th><th class="n">วันธรรมดา</th><th class="n">เสาร์–อาทิตย์</th><th class="n">ต่าง (หยุด − ธรรมดา)</th><th class="n">สายที่วันหยุดสูงกว่า</th></tr></thead>
+    <tbody>${wk.map(x=>`<tr><td>${PL[D.periods[x.p]]}</td><td class="n">${x.n}</td>${heatCell(x.wd)}${heatCell(x.we)}<td class="n">${sgn(x.diff)}</td><td class="n">${x.pos}/${x.n}</td></tr>`).join('')}</tbody></table></div>
+  </div>`;
+  $('#dt').value=dayType;
+  $('#pA').onchange=e=>{S.pA=+e.target.value;rPaired()};$('#pB').onchange=e=>{S.pB=+e.target.value;rPaired()};$('#dt').onchange=e=>{S.dayType=e.target.value;rPaired()};
+  $('#cpyP').onclick=()=>copyCSV([['scenario','period_a','period_b','day_filter','route_id','route_label','mean_diff','min_diff','max_diff','n_paired_days'],...rr.map(x=>[D.scen[s],D.periods[pA],D.periods[pB],dayType,R[x.r].id,R[x.r].label,f(x.m,2),f(x.min,2),f(x.max,2),x.n])]);
+}
+
+/* ---------- 4. route ---------- */
+function rRoute(){
+  const s=S.scen,r=S.route,x=R[r];
+  const isR=ranked(0,0);const sorted=[...Array(NR).keys()].sort((a,b)=>R[a].label.localeCompare(R[b].label,'th',{numeric:true}));
+  const opt=list=>list.map(i=>`<option value="${i}" ${i===r?'selected':''}>${esc(R[i].label)}</option>`).join('');
+  const rankedSet=new Set(isR);
+  const prof=D.prof[r];const T=D.times;const pr=isR.filter(i=>D.prof[i]);
+  const med=T.map((_,i)=>{const a=pr.map(q=>D.prof[q][i]).filter(v=>v!=null);return a.length>=5?median(a):null});
+  const vals=[...(prof||[]),...med].filter(v=>v!=null);
+  const ovs=D.ov.filter(o=>o[0]===r||o[1]===r).map(o=>({o:o[0]===r?o[1]:o[0],sh:o[2],j:o[3]})).sort((a,b)=>b.j-a.j||b.sh-a.sh);
+  const scRows=D.scen.map((sc,si)=>`<tr><td>${esc(SL[sc])}</td>${[0,1,2,3,4].map(p=>{const k=rk(si,r,p);return k&&k.elig?`<td class="n">${k.rank} <span class="muted">(${f(k.mean)})</span></td>`:'<td class="n muted">—</td>'}).join('')}</tr>`).join('');
+  const grid=DATES.map((d,di)=>`<tr><td ${d.weekend?'style="color:var(--weekend);font-weight:600"':''}>${d.lab}</td>${[1,2,3,4,0].map(p=>{const v=dl(s,r,di,p);if(!v)return heatCell(null,'','ไม่มีข้อมูล');if(v.score==null)return v.raw!=null?heatCell(v.raw,'low',`ไม่ผ่านเกณฑ์ (coverage ${f(v.cov*100,0)}%) หรือสายไม่จัดอันดับ`):heatCell(null);return heatCell(v.score,'',`coverage ${f(v.cov*100,0)}%`)}).join('')}</tr>`).join('');
+  $('#t-route').innerHTML=`
+  <div class="panel"><div class="row" style="margin:0"><label class="ctl" for="rsel">เลือกสาย <select id="rsel"><optgroup label="จัดอันดับได้">${opt(sorted.filter(i=>rankedSet.has(i)))}</optgroup><optgroup label="ไม่ได้จัดอันดับ">${opt(sorted.filter(i=>!rankedSet.has(i)))}</optgroup></select></label>${sensPill(r)}<span class="pill p-${x.status==='eligible_preliminary'?'ok':'na'}">${STATUS[x.status]||x.status}</span></div></div>
+  <div class="panel"><h2>${esc(x.label)}</h2><p class="cap">${esc(odText(r))}</p>
+    <div class="info">
+      <div><div class="l">route_id</div><div class="v mono">${esc(x.id)}</div></div>
+      <div><div class="l">ประเภทรถ</div><div class="v">${esc(x.svc||'—')}</div></div>
+      <div><div class="l">ใช้ทางด่วน (ระดับสาย)</div><div class="v">${x.xw==null?'—':x.xw?'ใช้':'ไม่ใช้'}</div></div>
+      <div><div class="l">ความยาวเส้นทาง</div><div class="v">${x.km!=null?f(x.km)+' กม.':'—'}</div></div>
+      <div><div class="l">จุดกล้อง (sites)</div><div class="v mono">${x.sites}</div></div>
+      <div><div class="l">คู่กล้อง–สาย / ไม่แน่นอน</div><div class="v mono">${x.pairs} / ${x.unres}</div></div>
+      <div><div class="l">temporal coverage เฉลี่ย</div><div class="v mono">${x.cov!=null?f(x.cov*100,0)+'%':'—'}</div></div>
+      <div><div class="l">rank shift เมื่อตัดคู่ไม่แน่นอน</div><div class="v mono">${x.shift??'—'}</div></div>
+    </div></div>
+  <div class="grid2">
+    <div class="panel"><h2>รูปแบบตามเวลาของวัน</h2><p class="cap">ผลหลัก · เส้นประ = มัธยฐานทุกสายที่จัดอันดับ</p>
+      ${prof?lineChart({labels:T,series:[{name:'มัธยฐานทุกสาย',v:med,color:'var(--ink)',w:2,dash:true},{name:x.label,v:prof,color:'var(--heat-hi)',w:2.4}],yd:[Math.floor(Math.min(...vals)/10)*10,Math.ceil(Math.max(...vals)/10)*10],yl:'คะแนนความหนาแน่นสัมพัทธ์',aria:'route profile',h:280}):'<p class="muted">ไม่มี time profile สำหรับสายนี้</p>'}</div>
+    <div class="panel"><h2>คะแนนรายวัน × ช่วงเวลา</h2><p class="cap">${esc(SL[D.scen[s]])} · ตัวเอียงจาง = ไม่ผ่านเกณฑ์ (ไม่นำไปใช้สรุป) · ช่องว่าง = ไม่มีข้อมูล</p>
+      <div class="tscroll"><table><thead><tr><th>วัน</th>${[1,2,3,4,0].map(p=>`<th class="n">${PS[p]}</th>`).join('')}</tr></thead><tbody>${grid}</tbody></table></div></div>
+  </div>
+  <div class="panel"><h2>อันดับในแต่ละ scenario</h2><p class="cap">อันดับ (คะแนน) · ใช้ดูว่าข้อสรุปของสายนี้ขึ้นกับสมมติฐานหรือไม่ · อันดับในตารางนี้มาจาก route_rankings.csv แต่ละ scenario มีชุดสายไม่เท่ากัน</p>
+    <div class="tscroll"><table><thead><tr><th>Scenario</th>${PS.map(p=>`<th class="n">${p}</th>`).join('')}</tr></thead><tbody>${scRows}</tbody></table></div></div>
+  <div class="panel"><h2>สายที่ใช้จุดกล้องร่วมกัน (${ovs.length})</h2><p class="cap">Jaccard = จุดร่วม ÷ จุดทั้งหมดของสองสาย · ใกล้ 1 แปลว่าคะแนนมาจากกล้องชุดเดียวกัน อย่าตีความว่าสองสายต่างกันหรือเหมือนกันจริง</p>
+    ${ovs.length?`<div class="tscroll"><table><thead><tr><th>สาย</th><th class="n">จุดร่วม</th><th class="n">Jaccard</th><th class="n">คะแนน (${PS[S.period]})</th><th class="n">อันดับ</th></tr></thead><tbody>${ovs.map(o=>{const k=rk(s,o.o,S.period);return `<tr data-route="${o.o}"><td><b>${esc(R[o.o].label)}</b> <span class="muted">${esc(odText(o.o))}</span></td><td class="n">${o.sh}</td><td class="n">${f(o.j,2)}</td><td class="n">${k&&k.elig?f(k.mean):'—'}</td><td class="n">${k&&k.elig?k.rank:'—'}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="muted">ไม่มีสายอื่นใช้จุดกล้องร่วม</p>'}</div>`;
+  $('#rsel').onchange=e=>{S.route=+e.target.value;rRoute()};
+}
+
+/* ---------- 5. sensitivity ---------- */
+function rSens(){
+  const alt=S.alt;const rows=D.sens.filter(x=>x[0]===alt).map(([a,r,bins,bm,am,dlt,ok,br,ar,sh])=>({r,bins,bm,am,dlt,ok,br,ar,sh}));
+  const okR=rows.filter(x=>x.ok&&x.br!=null&&x.ar!=null);
+  const abs=okR.map(x=>Math.abs(x.sh));const big=okR.filter(x=>Math.abs(x.sh)>5);
+  const notCmp=ranked(0,0).filter(r=>!okR.some(x=>x.r===r));
+  const maxR=Math.max(10,...okR.map(x=>Math.max(x.br,x.ar)));
+  const pts=okR.map(x=>({r:x.r,x:x.br,y:x.ar,c:Math.abs(x.sh)>5?'bad':'ok',rr:Math.abs(x.sh)>5?6:4.5,tip:`${R[x.r].label}\nผลหลัก #${x.br} → ทางเลือก #${x.ar} (เปลี่ยน ${x.sh})\nคะแนน ${f(x.bm)} → ${f(x.am)}`}));
+  // top-10 retention across all alternatives
+  const ret=[1,2,3,4,5].map(a=>{const rr=D.sens.filter(x=>x[0]===a&&x[6]&&x[7]!=null);const n=rr.length;const k=Math.min(10,n);const tb=new Set(rr.filter(x=>x[7]<=k).map(x=>x[1]));const ta=new Set(rr.filter(x=>x[8]<=k).map(x=>x[1]));let both=0;tb.forEach(v=>{if(ta.has(v))both++});
+    const sh=rr.map(x=>Math.abs(x[9]));return {a,n,k,both,med:median(sh),max:sh.length?Math.max(...sh):null,big:sh.filter(v=>v>5).length}});
+  const sorted=okR.slice().sort((a,b)=>Math.abs(b.sh)-Math.abs(a.sh));
+  $('#t-sens').innerHTML=`
+  <div class="hint"><b>ลองหา insight:</b> สาย Top 10 ยังอยู่ Top 10 ไหมเมื่อเปลี่ยนสมมติฐาน · ถ้าใช้จำนวนรถแทน occupancy อันดับเปลี่ยนมาก แปลว่าข้อสรุปเรื่องอันดับขึ้นกับ feature ที่ใช้ · insight ที่ดีควรอยู่รอดทุก scenario</div>
+  <div class="panel"><h2>สรุปทุก scenario ทางเลือก</h2><p class="cap">เทียบกับผลหลัก all_pairs_occ95 บน bin และชุดสายที่เทียบกันได้ (score_sensitivity.csv) · ธง ">5 อันดับ" ไม่ใช่การทดสอบนัยสำคัญ</p>
+    <div class="tscroll"><table><thead><tr><th>Scenario ทางเลือก</th><th class="n">สายที่เทียบได้</th><th class="n">median |Δrank|</th><th class="n">max |Δrank|</th><th class="n">สายที่เปลี่ยน &gt;5</th><th class="n">Top 10 ที่ยังอยู่ Top 10</th></tr></thead>
+    <tbody>${ret.map(x=>`<tr style="cursor:pointer" data-alt="${x.a}" ${x.a===alt?'style="font-weight:600"':''}><td>${x.a===alt?'▸ ':''}${esc(SL[D.scen[x.a]])}</td><td class="n">${x.n}</td><td class="n">${f(x.med,1)}</td><td class="n">${x.max??'—'}</td><td class="n">${x.big}</td><td class="n">${x.both}/${x.k}</td></tr>`).join('')}</tbody></table></div></div>
+  <div class="grid2">
+    <div class="panel"><h2>อันดับผลหลัก vs ${esc(D.scen[alt])}</h2><p class="cap">เส้นทแยง = อันดับเท่าเดิม · สีแดง = เปลี่ยนเกิน 5 อันดับ · เลข 1 = หนาแน่นสุด</p>
+      <div class="row"><label class="ctl" for="alt">Scenario ทางเลือก <select id="alt">${[1,2,3,4,5].map(a=>`<option value="${a}" ${a===alt?'selected':''}>${esc(SL[D.scen[a]])}</option>`).join('')}</select></label></div>
+      ${scatter({pts,xd:[0,maxR+2],yd:[0,maxR+2],diag:true,xl:'อันดับในผลหลัก (ชุดที่เทียบได้)',yl:'อันดับใน scenario ทางเลือก',aria:'rank vs rank'})}
+      <p class="cap" style="margin-top:8px">เทียบได้ ${okR.length} สาย · median |Δ| ${f(median(abs),1)} · เปลี่ยน &gt;5 จำนวน ${big.length} สาย${notCmp.length?` · สายที่จัดอันดับในผลหลักแต่ไม่มีผลเทียบ: ${notCmp.length} สาย`:''}</p></div>
+    <div class="panel"><h2>สายที่อันดับเปลี่ยนมากที่สุด</h2><p class="cap">Δrank = ทางเลือก − ผลหลัก · บวก = อันดับตกลง (หนาแน่นน้อยลงเมื่อเทียบสายอื่น)</p>
+      <div class="tscroll" style="max-height:470px"><table><thead><tr><th>สาย</th><th class="n">หลัก</th><th class="n">ทางเลือก</th><th class="n">Δrank</th><th class="n">คะแนนหลัก</th><th class="n">คะแนนทางเลือก</th></tr></thead>
+      <tbody>${sorted.map(x=>`<tr data-route="${x.r}"><td><b>${esc(R[x.r].label)}</b></td><td class="n">${x.br}</td><td class="n">${x.ar}</td><td class="n" style="color:${Math.abs(x.sh)>5?'var(--bad)':'inherit'}">${sgn(x.sh,0)}</td><td class="n">${f(x.bm)}</td><td class="n">${f(x.am)}</td></tr>`).join('')}</tbody></table></div></div>
+  </div>`;
+  $('#alt').onchange=e=>{S.alt=+e.target.value;rSens()};
+  for(const tr of document.querySelectorAll('[data-alt]'))tr.onclick=()=>{S.alt=+tr.dataset.alt;rSens()};
+}
+
+/* ---------- 6. overlap ---------- */
+function rOverlap(){
+  const s=S.scen,p=S.period;const rs=new Set(ranked(s,p));
+  const rows=D.ov.filter(o=>o[3]>=S.ovThr-1e-9&&(!S.ovRanked||(rs.has(o[0])&&rs.has(o[1])))).map(([a,b,sh,j])=>{const ka=rk(s,a,p),kb=rk(s,b,p);const va=ka&&ka.elig?ka.mean:null,vb=kb&&kb.elig?kb.mean:null;return {a,b,sh,j,va,vb,d:va!=null&&vb!=null?Math.abs(va-vb):null}}).sort((x,y)=>y.j-x.j||y.sh-x.sh);
+  // identical-site groups (jaccard = 1)
+  const par=[...Array(NR).keys()];const find=x=>par[x]===x?x:(par[x]=find(par[x]));
+  for(const [a,b,,j] of D.ov)if(j>=.999)par[find(a)]=find(b);
+  const groups={};for(let r=0;r<NR;r++){const g=find(r);(groups[g]=groups[g]||[]).push(r)}
+  const gl=Object.values(groups).filter(g=>g.length>1&&g.some(r=>rs.has(r))).sort((a,b)=>b.length-a.length);
+  const involved=new Set(rows.flatMap(x=>[x.a,x.b]));
+  $('#t-overlap').innerHTML=`
+  <div class="hint"><b>ทำไมต้องดู:</b> หลายสายวิ่งผ่านกล้องชุดเดียวกัน คะแนนจึงคล้ายกันเพราะโครงสร้างข้อมูล ไม่ใช่เพราะการจราจรของสายเหมือนกัน · ก่อนเขียนว่า "สาย A กับ B ต่างกัน/เหมือนกัน" ให้เช็กที่นี่ · สายเหล่านี้ไม่ใช่ตัวอย่างอิสระต่อกัน</div>
+  <div class="panel"><h2>กลุ่มสายที่ใช้จุดกล้องชุดเดียวกันทั้งหมด (Jaccard = 1)</h2><p class="cap">${gl.length} กลุ่ม · สายในกลุ่มเดียวกันจะได้คะแนนเท่ากันทุกช่วงเวลา ควรรายงานเป็นกลุ่มเดียว</p>
+    <div class="chips">${gl.map(g=>`<span class="chip" style="padding-right:10px">${g.map(r=>`<span data-route="${r}" style="cursor:pointer">${esc(R[r].label)}</span>`).join(' · ')} <span class="muted mono">${rs.has(g[0])?f(rk(s,g[0],p).mean):''}</span></span>`).join('')||'<span class="muted">ไม่มี</span>'}</div></div>
+  <div class="panel"><h2>คู่สายที่แชร์จุดกล้อง</h2><p class="cap">คะแนน = ${PL[D.periods[p]]} ใน scenario ที่เลือก · |ต่าง| เล็กมากเมื่อ Jaccard สูงเป็นเรื่องที่คาดได้</p>
+    <div class="row"><label class="ctl" for="ovt">Jaccard ≥ <input type="range" id="ovt" min="0.1" max="1" step="0.05" value="${S.ovThr}"> <b class="mono">${f(S.ovThr,2)}</b></label>
+      <label class="ctl" for="ovr"><input type="checkbox" id="ovr" ${S.ovRanked?'checked':''}> เฉพาะสายที่จัดอันดับได้ทั้งคู่</label>
+      <span class="muted" style="font-size:12.5px">${rows.length} คู่ · เกี่ยวข้อง ${involved.size} สาย</span>
+      <button class="btn" id="cpyO" style="margin-left:auto">คัดลอกเป็น CSV</button></div>
+    <div class="tscroll"><table><thead><tr><th>สาย A</th><th>สาย B</th><th class="n">จุดร่วม</th><th class="n">Jaccard</th><th class="n">คะแนน A</th><th class="n">คะแนน B</th><th class="n">|ต่าง|</th></tr></thead>
+    <tbody>${rows.slice(0,400).map(x=>`<tr><td data-route="${x.a}" style="cursor:pointer"><b>${esc(R[x.a].label)}</b></td><td data-route="${x.b}" style="cursor:pointer"><b>${esc(R[x.b].label)}</b></td><td class="n">${x.sh}</td><td class="n">${f(x.j,2)}</td><td class="n">${f(x.va)}</td><td class="n">${f(x.vb)}</td><td class="n">${f(x.d)}</td></tr>`).join('')}</tbody></table></div>
+    ${rows.length>400?`<p class="cap" style="margin-top:6px">แสดง 400 จาก ${rows.length} คู่ ปุ่มคัดลอกให้ครบทุกคู่</p>`:''}</div>`;
+  $('#ovt').oninput=e=>{S.ovThr=+e.target.value;rOverlap();$('#ovt').focus()};
+  $('#ovr').onchange=e=>{S.ovRanked=e.target.checked;rOverlap()};
+  $('#cpyO').onclick=()=>copyCSV([['scenario','period','route_a','label_a','route_b','label_b','shared_sites','site_jaccard','score_a','score_b','abs_diff'],...rows.map(x=>[D.scen[s],D.periods[p],R[x.a].id,R[x.a].label,R[x.b].id,R[x.b].label,x.sh,f(x.j,3),f(x.va,2),f(x.vb,2),f(x.d,2)])]);
+}
+
+/* ---------- 7. rules ---------- */
+function rRules(){
+  $('#t-rules').innerHTML=`
+  <div class="panel"><h2>คะแนนนี้คืออะไร</h2><ul class="rules">
+    <li>camera_score = 100 × occupancy ÷ percentile 95 ของกล้องนั้นในสัปดาห์นี้ (ตัดที่ 0–100) แล้วเฉลี่ยกล้องใน site และเฉลี่ย site ตามสาย</li>
+    <li>100 หมายถึงภาพแน่นใกล้ช่วงที่แน่นที่สุดของกล้องนั้น ไม่ใช่ถนนเต็มความจุ 100%</li>
+    <li>วัดเฉพาะจุดที่มีกล้อง ไม่ได้วัดทั้งเส้นทาง ไม่ได้วัดความเร็วหรือเวลารอรถ</li></ul></div>
+  <div class="panel"><h2>คำที่ใช้ได้และห้ามใช้</h2><ul class="rules">
+    <li>ใช้: "คะแนนความหนาแน่นสัมพัทธ์ ณ จุดกล้องที่สายผ่าน", "relative occupancy score"</li>
+    <li>ห้าม: "ใช้เวลาเดินทางนานที่สุด", "ช้าที่สุดทั้งเส้นทาง", การบอกผลเป็นนาที หรือข้อสรุปเหตุ–ผล</li>
+    <li>อันดับที่ติดกันหรือห่างกันไม่กี่อันดับ ไม่ควรสรุปว่าต่างกันจริง</li></ul></div>
+  <div class="panel"><h2>กติกาทางสถิติ</h2><ul class="rules">
+    <li>ผลหลักใช้ scenario <span class="mono">all_pairs_occ95</span> และกรอง <span class="mono">rank_eligible=True</span> · scenario อื่นใช้เทียบเท่านั้น</li>
+    <li>ค่าว่างแปลว่าหลักฐานไม่พอ ห้ามเติมเป็น 0 (ระวังเช้า 27 ส.ค. ที่กล้องเกือบทั้งหมดล่ม)</li>
+    <li>แถวราย 10 นาทีมี autocorrelation และหลายสายแชร์กล้อง จึงไม่ใช่ตัวอย่างอิสระ · ใช้ผลต่างจับคู่รายวันและ day-block bootstrap (มีแค่ 7 blocks)</li>
+    <li>SD ระหว่างวันไม่ใช่ confidence interval · ถ้ารายงาน p-value ต้องอธิบายสมมติฐานและจัดการ multiple comparisons</li>
+    <li>วันธรรมดา 5 วัน วันหยุด 2 วัน เทียบได้เชิงพรรณนาเท่านั้น · ผลแทนสัปดาห์ 25–31 ส.ค. 2026 ไม่แทนทั้งปี</li>
+    <li>uses_expressway เป็นค่าระดับสาย ไม่ใช่ระดับช่วงถนน</li></ul></div>
+  <div class="panel"><h2>แหล่งข้อมูลของหน้านี้</h2><ul class="rules">
+    <li><span class="mono">route_scores_final.csv</span> · <span class="mono">route_rankings.csv</span> · <span class="mono">route_daily_scores.csv</span> (eligible_score) · <span class="mono">route_time_profiles.csv</span> (ผลหลัก) · <span class="mono">score_sensitivity.csv</span> · <span class="mono">route_site_overlap.csv</span> · <span class="mono">bus_routes.csv</span></li>
+    <li>สร้างใหม่ด้วย <span class="mono">python analysis/build_insight_explorer.py</span> เมื่อคนที่ 4 อัปเดตผล</li></ul></div>`;
+}
+
+init();
+</script>

@@ -1,0 +1,6 @@
+﻿alternative_scenario,routes_compared,spearman_rank_corr,median_abs_rank_shift,max_abs_rank_shift,routes_shift_over_5,top10_retained,top10_size
+screened_occ95,54,0.9811,0.0,15.0,5,10,10
+all_pairs_imputed_occ95,68,0.9998,0.0,1.0,0,10,10
+all_pairs_occ90,68,0.9766,3.0,14.0,12,8,10
+all_pairs_occ99,68,0.9584,3.0,17.0,17,8,10
+all_pairs_count95,68,0.5983,11.5,49.0,50,4,10

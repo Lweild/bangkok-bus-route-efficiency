@@ -1,0 +1,17 @@
+﻿analysis,n_routes,n_days,n_units,unit
+routes in catalogue,101,7,101,route
+"ranked routes (primary, all_day)",68,7,68,route
+paired evening_16_19 - daytime_09_16,68,7,470,route-day pair
+paired morning_06_09 - daytime_09_16,68,6,405,route-day pair
+paired evening_16_19 - morning_06_09,68,6,402,route-day pair
+paired late_19_21 - daytime_09_16,68,7,470,route-day pair
+weekday vs weekend morning_06_09,68,7,68,route (5 weekday + 2 weekend days)
+weekday vs weekend daytime_09_16,68,7,68,route (5 weekday + 2 weekend days)
+weekday vs weekend evening_16_19,68,7,68,route (5 weekday + 2 weekend days)
+weekday vs weekend late_19_21,68,7,68,route (5 weekday + 2 weekend days)
+weekday vs weekend all_day,68,7,68,route (5 weekday + 2 weekend days)
+rank robustness vs screened_occ95,54,7,54,route
+rank robustness vs all_pairs_imputed_occ95,68,7,68,route
+rank robustness vs all_pairs_occ90,68,7,68,route
+rank robustness vs all_pairs_occ99,68,7,68,route
+rank robustness vs all_pairs_count95,68,7,68,route
