@@ -1,0 +1,2276 @@
+{
+ "url": "http://localhost:8765/",
+ "at": "2026-12-04T12:14:56.527Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.71,
+    0.85,
+    0.8
+   ],
+   "motion": {
+    "elements": 26,
+    "css": 0,
+    "transitions": 2,
+    "scripted": 24,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2091,
+     "screens": 2.3,
+     "words": 619,
+     "img": 12,
+     "video": 0,
+     "canvas": 1,
+     "svg": 13,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "1595",
+      "1596",
+      "1595",
+      "1596",
+      "1595",
+      "1596",
+      "1594",
+      "1597"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 1.5,
+     "font": "Geist",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.25,
+     "top": 28,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "lines": 1,
+     "size": 22,
+     "font": "Geist"
+    },
+    "headings": [
+     {
+      "text": "43.4",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "38.2",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "44.9",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.14,
+      "top": 130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49.9",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "35.5",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 130,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Lucida Console",
+       "share": 0,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      28
+     ],
+     "sizeCount": 8,
+     "notLoaded": [
+      "Lucida Console"
+     ],
+     "body": {
+      "font": "Geist",
+      "size": 13,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7
+     },
+     "measureChars": 80,
+     "max": {
+      "size": 28,
+      "vw": 1.9,
+      "font": "Geist",
+      "text": "43.4"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Lucida Console"
+     ],
+     "monoSamples": [
+      "+",
+      "−"
+     ],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.01,
+     "smallText": 11
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0b0b0c",
+     "bodyBgHsl": {
+      "h": 240,
+      "s": 0.04,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#141416",
+       "top": 208,
+       "hsl": {
+        "h": 240,
+        "s": 0.05,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#1d1d20",
+       "top": 257,
+       "hsl": {
+        "h": 240,
+        "s": 0.05,
+        "l": 0.12
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ededed",
+       "share": 0.6
+      },
+      {
+       "color": "#9a9aa1",
+       "share": 0.22
+      },
+      {
+       "color": "#141416",
+       "share": 0.15
+      },
+      {
+       "color": "#f0b45a",
+       "share": 0.01
+      },
+      {
+       "color": "#0b0b0c",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#222226",
+      "hsl": {
+       "h": 240,
+       "s": 0.06,
+       "l": 0.14
+      },
+      "fg": "#ededed"
+     },
+     "lowContrast": [
+      {
+       "text": "3-12E",
+       "ratio": 2.8,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#ffffff",
+       "bg": "#5b9bff"
+      },
+      {
+       "text": "3-20E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "4-20",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "3-7E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "1-7E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "3-38",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 6,
+     "height": 32,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "แผนที่",
+      "1 102 3-12E เทศบาลบางปู 39 51.8"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 69,
+     "hairlineSamples": [
+      "div#ranklist.listwrap 378px",
+      "button.rank 378px",
+      "button.rank 378px",
+      "button.rank 378px",
+      "button.rank 378px"
+     ],
+     "outlinedBoxes": 8,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 8,
+     "squareMedia": 13,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1455
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.47
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 900,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist",
+     "ibm plex sans thai"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2091,
+    "margins": {
+     "left": 73,
+     "right": 29
+    },
+    "sections": [
+     {
+      "sel": "section#overview",
+      "tag": "section",
+      "top": 28,
+      "height": 168,
+      "words": 51,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "43.4",
+       "size": 28,
+       "tag": "div"
+      },
+      "left": 248,
+      "right": 28,
+      "textLeft": 248,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#mapsec.section-gap",
+      "tag": "section",
+      "top": 208,
+      "height": 600,
+      "words": 62,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "แผนที่",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 73,
+      "right": 29,
+      "textLeft": 267,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#detail.section-gap",
+      "tag": "section",
+      "top": 820,
+      "height": 623,
+      "words": 57,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "102",
+       "size": 22,
+       "tag": "b"
+      },
+      "left": 267,
+      "right": 47,
+      "textLeft": 267,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#evidence.section-gap",
+      "tag": "section",
+      "top": 1455,
+      "height": 588,
+      "words": 22,
+      "media": 4,
+      "middle": 50,
+      "heading": {
+       "text": "ผลต่างช่วงเวลา · 95% CI",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 267,
+      "right": 47,
+      "textLeft": 267,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+      "size": 22,
+      "top": 28,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 267,
+      "n": 5
+     },
+     {
+      "x": 854,
+      "n": 3
+     },
+     {
+      "x": 248,
+      "n": 1
+     },
+     {
+      "x": 355,
+      "n": 1
+     },
+     {
+      "x": 1051,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 11,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.03,
+    "voidBox": {
+     "x": 0,
+     "y": 240,
+     "w": 60,
+     "h": 600
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": true,
+    "ground": "#0b0b0c",
+    "sidebar": {
+     "w": 220,
+     "tag": "aside",
+     "links": 5,
+     "share": 0.15
+    },
+    "topbar": null,
+    "canvas": {
+     "left": 47,
+     "right": 29
+    },
+    "hero": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 1.5,
+     "font": "Geist",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.25,
+     "top": 28,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 6,
+    "layout": {
+     "panels": 8,
+     "firstScreen": 4,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 10,
+     "radii": [
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 192,
+     "tabularShare": 1,
+     "kpiMax": 28
+    },
+    "rows": null,
+    "chartHues": 1,
+    "placeholders": [],
+    "type": {
+     "under13": 0.34,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      28
+     ]
+    },
+    "title": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "size": 22,
+     "top": 28
+    },
+    "colourShare": 0.005
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.84,
+    0.93,
+    0.93,
+    0.86
+   ],
+   "motion": {
+    "elements": 16,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 16,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3685,
+     "screens": 3.6,
+     "words": 617,
+     "img": 12,
+     "video": 0,
+     "canvas": 1,
+     "svg": 13,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "1595",
+      "1596",
+      "1595",
+      "1596",
+      "1594",
+      "1597",
+      "1594",
+      "1597"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 2.9,
+     "font": "Geist",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.25,
+     "top": 67,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "lines": 1,
+     "size": 22,
+     "font": "Geist"
+    },
+    "headings": [
+     {
+      "text": "43.4",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 229,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "38.2",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 229,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "44.9",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 331,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49.9",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 331,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "35.5",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 433,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Lucida Console",
+       "share": 0,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      28
+     ],
+     "sizeCount": 8,
+     "notLoaded": [
+      "Lucida Console"
+     ],
+     "body": {
+      "font": "Geist",
+      "size": 13,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7
+     },
+     "measureChars": 113,
+     "max": {
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "text": "43.4"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Lucida Console"
+     ],
+     "monoSamples": [
+      "+",
+      "−"
+     ],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0,
+     "smallText": 11
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0b0b0c",
+     "bodyBgHsl": {
+      "h": 240,
+      "s": 0.04,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#141416",
+       "top": 511,
+       "hsl": {
+        "h": 240,
+        "s": 0.05,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#1d1d20",
+       "top": 560,
+       "hsl": {
+        "h": 240,
+        "s": 0.05,
+        "l": 0.12
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ededed",
+       "share": 0.6
+      },
+      {
+       "color": "#9a9aa1",
+       "share": 0.22
+      },
+      {
+       "color": "#141416",
+       "share": 0.15
+      },
+      {
+       "color": "#f0b45a",
+       "share": 0.01
+      },
+      {
+       "color": "#0b0b0c",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#222226",
+      "hsl": {
+       "h": 240,
+       "s": 0.06,
+       "l": 0.14
+      },
+      "fg": "#ededed"
+     },
+     "lowContrast": [
+      {
+       "text": "3-12E",
+       "ratio": 2.8,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#ffffff",
+       "bg": "#5b9bff"
+      },
+      {
+       "text": "3-20E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "1-54",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "2-40",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "2-10E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "2-39",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 6,
+     "height": 32,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "ภาพรวม",
+      "1 102 3-12E เทศบาลบางปู 39 51.8"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 76,
+     "hairlineSamples": [
+      "aside.side 768px",
+      "button.kpi 367px",
+      "button.kpi 367px",
+      "button.kpi 734px",
+      "div#ranklist.listwrap 734px"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 9,
+     "boxRadius": 8,
+     "squareMedia": 13,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.41
+     },
+     {
+      "type": "img",
+      "ratio": 0.08
+     },
+     {
+      "type": "img",
+      "ratio": 0.08
+     },
+     {
+      "type": "img",
+      "ratio": 0.08
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": true,
+     "height": 51,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist",
+     "ibm plex sans thai"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3685,
+    "margins": {
+     "left": 17,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "section#overview",
+      "tag": "section",
+      "top": 67,
+      "height": 432,
+      "words": 51,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "43.4",
+       "size": 28,
+       "tag": "div"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#mapsec.section-gap",
+      "tag": "section",
+      "top": 511,
+      "height": 852,
+      "words": 100,
+      "media": 9,
+      "middle": 0,
+      "heading": {
+       "text": "แผนที่",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 35,
+      "textRight": 22,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#detail.section-gap",
+      "tag": "section",
+      "top": 1375,
+      "height": 1070,
+      "words": 57,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "102",
+       "size": 22,
+       "tag": "b"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#evidence.section-gap",
+      "tag": "section",
+      "top": 2457,
+      "height": 1188,
+      "words": 22,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "ผลต่างช่วงเวลา · 95% CI",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+      "size": 22,
+      "top": 67,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 35,
+      "n": 9
+     },
+     {
+      "x": 16,
+      "n": 1
+     },
+     {
+      "x": 123,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 11,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": true,
+    "ground": "#0b0b0c",
+    "sidebar": null,
+    "topbar": {
+     "h": 51
+    },
+    "canvas": {
+     "left": 17,
+     "right": 17
+    },
+    "hero": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 2.9,
+     "font": "Geist",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.25,
+     "top": 67,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 6,
+    "layout": {
+     "panels": 8,
+     "firstScreen": 3,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 14,
+     "radii": [
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 192,
+     "tabularShare": 1,
+     "kpiMax": 28
+    },
+    "rows": null,
+    "chartHues": 1,
+    "placeholders": [],
+    "type": {
+     "under13": 0.34,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      28
+     ]
+    },
+    "title": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "size": 22,
+     "top": 67
+    },
+    "colourShare": 0.004
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.89,
+    0.89,
+    0.92,
+    0.85,
+    0.83
+   ],
+   "motion": {
+    "elements": 15,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 15,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 493,
+     "h": 1067
+    },
+    "page": {
+     "height": 3720,
+     "screens": 3.5,
+     "words": 615,
+     "img": 11,
+     "video": 0,
+     "canvas": 1,
+     "svg": 13,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 11,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "1595",
+      "1596",
+      "1595",
+      "1596",
+      "1594",
+      "1594",
+      "1597",
+      "1596"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 4.5,
+     "font": "Geist",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.25,
+     "top": 67,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "lines": 1,
+     "size": 22,
+     "font": "Geist"
+    },
+    "headings": [
+     {
+      "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+      "words": 4,
+      "chars": 37,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 67,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "43.4",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 5.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 248,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "38.2",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 5.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 248,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "44.9",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 5.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 350,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49.9",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 5.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 350,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "35.5",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 28,
+      "vw": 5.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 452,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Lucida Console",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.36,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.06,
+      "top": 592,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "−",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Lucida Console",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.36,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.06,
+      "top": 622,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "102",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 1427,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "1/ 68",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 1524,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "51.8±7.9",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1524,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "เย็น",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 1593,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "+9.0",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1593,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "−15.2",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 22,
+      "vw": 4.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1663,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 2,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Lucida Console",
+       "share": 0,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      28
+     ],
+     "sizeCount": 8,
+     "notLoaded": [
+      "Lucida Console"
+     ],
+     "body": {
+      "font": "Geist",
+      "size": 13,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7
+     },
+     "measureChars": 71,
+     "max": {
+      "size": 28,
+      "vw": 5.7,
+      "font": "Geist",
+      "text": "43.4"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Lucida Console"
+     ],
+     "monoSamples": [
+      "+",
+      "−"
+     ],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0,
+     "smallText": 11
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0b0b0c",
+     "bodyBgHsl": {
+      "h": 240,
+      "s": 0.04,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#141416",
+       "top": 531,
+       "hsl": {
+        "h": 240,
+        "s": 0.05,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#1d1d20",
+       "top": 580,
+       "hsl": {
+        "h": 240,
+        "s": 0.05,
+        "l": 0.12
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ededed",
+       "share": 0.6
+      },
+      {
+       "color": "#9a9aa1",
+       "share": 0.22
+      },
+      {
+       "color": "#141416",
+       "share": 0.15
+      },
+      {
+       "color": "#f0b45a",
+       "share": 0.01
+      },
+      {
+       "color": "#0b0b0c",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#222226",
+      "hsl": {
+       "h": 240,
+       "s": 0.06,
+       "l": 0.14
+      },
+      "fg": "#ededed"
+     },
+     "lowContrast": [
+      {
+       "text": "3-12E",
+       "ratio": 2.8,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#ffffff",
+       "bg": "#5b9bff"
+      },
+      {
+       "text": "3-20E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "4-20",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "1-54",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "2-40",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      },
+      {
+       "text": "2-10E",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 10.5,
+       "fg": "#141416",
+       "bg": "#7c7c84"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 6,
+     "height": 32,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "ภาพรวม",
+      "1 102 3-12E เทศบาลบางปู 39 51.8"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 72,
+     "hairlineSamples": [
+      "aside.side 493px",
+      "button.kpi 459px",
+      "div#ranklist.listwrap 459px",
+      "button.rank 459px",
+      "button.rank 459px"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 9,
+     "boxRadius": 8,
+     "squareMedia": 12,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.39
+     },
+     {
+      "type": "img",
+      "ratio": 0.12
+     },
+     {
+      "type": "img",
+      "ratio": 0.12
+     },
+     {
+      "type": "img",
+      "ratio": 0.11
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": true,
+     "height": 51,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist",
+     "ibm plex sans thai"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 493,
+     "h": 1067
+    },
+    "pageH": 3720,
+    "margins": {
+     "left": 17,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "section#overview",
+      "tag": "section",
+      "top": 67,
+      "height": 452,
+      "words": 51,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "43.4",
+       "size": 28,
+       "tag": "div"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#mapsec.section-gap",
+      "tag": "section",
+      "top": 531,
+      "height": 852,
+      "words": 99,
+      "media": 8,
+      "middle": 0,
+      "heading": {
+       "text": "แผนที่",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 35,
+      "textRight": 22,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#detail.section-gap",
+      "tag": "section",
+      "top": 1395,
+      "height": 1086,
+      "words": 57,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "102",
+       "size": 22,
+       "tag": "b"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#evidence.section-gap",
+      "tag": "section",
+      "top": 2492,
+      "height": 1188,
+      "words": 22,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "ผลต่างช่วงเวลา · 95% CI",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+      "size": 22,
+      "top": 67,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 35,
+      "n": 9
+     },
+     {
+      "x": 16,
+      "n": 1
+     },
+     {
+      "x": 123,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 11,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 493,
+     "h": 1067
+    },
+    "dark": true,
+    "ground": "#0b0b0c",
+    "sidebar": null,
+    "topbar": {
+     "h": 51
+    },
+    "canvas": {
+     "left": 17,
+     "right": 17
+    },
+    "hero": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "words": 4,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 4.5,
+     "font": "Geist",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.25,
+     "top": 67,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 6,
+    "layout": {
+     "panels": 8,
+     "firstScreen": 3,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 14,
+     "radii": [
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 192,
+     "tabularShare": 1,
+     "kpiMax": 28
+    },
+    "rows": null,
+    "chartHues": 1,
+    "placeholders": [],
+    "type": {
+     "under13": 0.34,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      28
+     ]
+    },
+    "title": {
+     "text": "ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์",
+     "size": 22,
+     "top": 67
+    },
+    "colourShare": 0.008
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"3-12E\" 2.8:1 needs 4.5:1; \"3-20E\" 4.4:1 needs 4.5:1; \"4-20\" 4.4:1 needs 4.5:1; \"3-7E\" 4.4:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-fallback",
+   "width": 1440,
+   "message": "Typeface(s) declared but not loaded, so a fallback is rendering: Lucida Console",
+   "fix": "Fix the font URL / family name, or the screenshots you are judging are not the design.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Coding\\CEDT\\InClass\\Y2T1\\dataSci\\proj\\bangkok-bus-route-efficiency\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Coding\\CEDT\\InClass\\Y2T1\\dataSci\\proj\\bangkok-bus-route-efficiency\\.taste-skill\\inspect\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Coding\\CEDT\\InClass\\Y2T1\\dataSci\\proj\\bangkok-bus-route-efficiency\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Coding\\CEDT\\InClass\\Y2T1\\dataSci\\proj\\bangkok-bus-route-efficiency\\.taste-skill\\inspect\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Coding\\CEDT\\InClass\\Y2T1\\dataSci\\proj\\bangkok-bus-route-efficiency\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Coding\\CEDT\\InClass\\Y2T1\\dataSci\\proj\\bangkok-bus-route-efficiency\\.taste-skill\\inspect\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>รถเมล์ผ่านจุดกล้อง กทม.</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+/* Style: achromatic ledger (taste skill, seed 987053960). Chrome in ink, one data hue. Two themes share every token name. */
+:root,[data-theme="light"]{
+  --ground:#f2f4f7; --surface:#fff; --raised:#eceef1; --border:#e3e6ea; --rule:#eef0f3; --control:#d2d6dc;
+  --text:#0a0a0a; --muted:#5f6368; --accent:#141414; --on-accent:#fff; --hue:#1d5fbf; --sel-row:#eef3fb; --nav-on:#e4e7eb;
+  --c-ink:#141414; --c-light:#b8bdc4; --c-grid:#eceef1; --c-zero:#9aa0a6; --c-band:#e4e7eb; --c-track:#f3f5f8; --c-bar:#6b7178; --c-line:#8a8f96;
+  --ramp-lo:227,235,246; --ramp-hi:11,58,128; --c-na:#c9cdd2;
+  --warn-bg:#fff7e6; --warn-ink:#92400e;
+  color-scheme:light;
+}
+[data-theme="dark"]{
+  --ground:#0b0b0c; --surface:#141416; --raised:#1d1d20; --border:#26262a; --rule:#1f1f23; --control:#34343a;
+  --text:#ededed; --muted:#9a9aa1; --accent:#ededed; --on-accent:#0b0b0c; --hue:#5b9bff; --sel-row:#17233a; --nav-on:#222226;
+  --c-ink:#e6e6e6; --c-light:#4a4a50; --c-grid:#222226; --c-zero:#55555c; --c-band:#26262b; --c-track:#1c1c1f; --c-bar:#7c7c84; --c-line:#6c6c74;
+  --ramp-lo:38,52,78; --ramp-hi:120,175,255; --c-na:#3a3a40;
+  --warn-bg:#2a2112; --warn-ink:#f0b45a;
+  color-scheme:dark;
+}
+:root{--radius-card:8px;--radius-control:6px;--gap:12px;--sidebar:220px;--font:"Geist","IBM Plex Sans Thai",system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--ground);color:var(--text);font:14px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--hue);outline-offset:2px}
+
+.shell{display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;padding:28px 12px 20px;display:flex;flex-direction:column;gap:4px}
+.mark{padding:0 12px 20px;display:flex;gap:10px;align-items:center}
+.mark b.t{display:block;font-weight:600;font-size:13px;line-height:1.3;white-space:nowrap}
+.nav a{display:flex;align-items:center;gap:10px;height:32px;margin-bottom:2px;padding:0 12px;border-radius:var(--radius-control);text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--text);background:var(--raised)}
+.nav a.on{color:var(--text);background:var(--nav-on)}
+.nav svg,.theme svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5}
+.theme{margin-top:auto;display:flex;align-items:center;gap:10px;height:32px;padding:0 12px;border:0;background:none;border-radius:var(--radius-control);color:var(--muted);cursor:pointer}
+.theme:hover{color:var(--text);background:var(--raised)}
+
+.canvas{padding:28px 28px 48px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
+/* 12 columns, one 12px gutter. Rows: 8+4 · 6+6 · 6+6 · 6+6. Cards in a row share one height. */
+.s12{grid-column:span 12}.s8{grid-column:span 8}.s6{grid-column:span 6}.s4{grid-column:span 4}
+
+.titlerow{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:16px}
+h1{font-size:22px;line-height:1.25;font-weight:600;margin:0;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13px;margin-top:2px}
+.search{display:flex;gap:8px}
+.search input{height:36px;width:200px;border:1px solid var(--control);border-radius:var(--radius-control);padding:0 10px;font:inherit;background:var(--surface);color:var(--text)}
+.btn{white-space:nowrap;height:36px;padding:0 14px;border-radius:var(--radius-control);border:0;background:var(--accent);color:var(--on-accent);font-weight:500;cursor:pointer}
+.btn:hover{opacity:.85}.btn:active{transform:translateY(1px)}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);min-width:0;display:flex;flex-direction:column}
+.card>header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px 0;min-height:36px}
+h2{font-size:15px;font-weight:600;margin:0;line-height:1.35}
+h3{font-size:14px;font-weight:600;margin:0}
+.sub{color:var(--muted);font-size:12px}
+.body{padding:10px 18px 14px;flex:1}
+.section-gap{margin-top:var(--gap)}
+
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden}
+.kpi{all:unset;box-sizing:border-box;cursor:pointer;padding:14px 18px;border-left:1px solid var(--border);position:relative;transition:background .15s}
+.kpi:first-child{border-left:0}
+.kpi:hover{background:var(--raised)}
+.kpi:focus-visible{outline:2px solid var(--hue);outline-offset:-2px}
+.kpi[aria-pressed="true"]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent)}
+.kpi .lab{font-size:13px;color:var(--muted)}
+.kpi[aria-pressed="true"] .lab{color:var(--text);font-weight:500}
+.kpi .val{font-size:28px;line-height:1.2;margin-top:2px}
+.kpi .val.peak{color:var(--hue)}
+.kpi .note{font-size:12px;color:var(--muted)}
+
+.legend{display:flex;gap:14px;align-items:center;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.legend i{display:inline-block;vertical-align:middle;margin-right:6px}
+.ramp{display:inline-flex!important;gap:1px}.ramp b{width:12px;height:8px;display:block}
+.mapcard,.rankcard{height:600px}
+#map{flex:1;margin-top:12px;border-radius:0 0 var(--radius-card) var(--radius-card);background:var(--raised)}
+.leaflet-container{font:inherit;background:var(--raised)}
+.leaflet-tooltip{font:13px/1.45 var(--font);border-radius:6px;border:1px solid var(--border);background:var(--surface);color:var(--text);box-shadow:0 4px 14px rgba(0,0,0,.12);padding:6px 9px} /* taste-skill-ignore: floats */
+.leaflet-tooltip:before{display:none}
+.leaflet-bar a{background:var(--surface);color:var(--text);border-color:var(--border)}
+.leaflet-control-attribution{background:var(--surface)!important;color:var(--muted)}
+.leaflet-control-attribution a{color:var(--muted)}
+
+.listwrap{flex:1;overflow:auto;border-top:1px solid var(--rule);margin-top:12px}
+.rank{width:100%;display:grid;grid-template-columns:24px 60px minmax(0,1fr) 92px;gap:10px;align-items:center;padding:7px 18px;border:0;border-bottom:1px solid var(--rule);background:none;text-align:left;cursor:pointer}
+.rank:hover{background:var(--raised)}
+.rank[aria-current="true"]{background:var(--sel-row)}
+.rank .pos{color:var(--muted);font-size:12px;text-align:right}
+.rank .od{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{display:grid;grid-template-columns:1fr 32px;gap:6px;align-items:center}
+.bar .track{height:6px;background:var(--raised);border-radius:3px;overflow:hidden}
+.bar .fill{height:100%;background:var(--c-bar)}
+.rank[aria-current="true"] .fill{background:var(--hue)}
+.bar .v{text-align:right;font-size:13px}
+
+.plate{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:52px;height:34px;padding:0 6px;border-radius:5px;background:var(--accent);color:var(--on-accent);line-height:1}
+.plate b{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+.plate small{font-size:10.5px;opacity:.75;margin-top:3px;font-variant-numeric:tabular-nums}
+.plate.big{min-width:74px;height:48px}.plate.big b{font-size:22px}.plate.big small{font-size:12px}
+.rank .plate{background:var(--c-bar);color:var(--surface)}
+.rank[aria-current="true"] .plate{background:var(--hue);color:#fff}
+
+.dhead{display:flex;gap:14px;align-items:center;padding:18px 18px 0}
+.dhead h2{font-size:17px}
+.flag{display:inline-flex;align-items:center;height:20px;padding:0 8px;margin-left:8px;border-radius:10px;font-size:12px;font-weight:500;background:var(--warn-bg);color:var(--warn-ink);vertical-align:2px}
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:16px 18px 0;border:1px solid var(--border);border-radius:var(--radius-card)}
+.fact{padding:11px 16px;border-left:1px solid var(--border)}
+.fact:first-child{border-left:0}
+.fact .lab{font-size:12px;color:var(--muted)}
+.fact .val{font-size:22px;line-height:1.3}
+.fact .val small{font-size:13px;color:var(--muted);margin-left:3px}
+.pane{padding:16px 18px 6px}
+.panehead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;min-height:22px}
+
+svg text{font-family:var(--font);fill:var(--muted);font-size:11.5px}
+svg .ink{fill:var(--text)}
+.chartwrap{position:relative}
+.readout{position:absolute;top:0;right:0;font-size:12px;color:var(--muted)}
+.readout b{color:var(--text);font-weight:500}
+.keys{display:flex;gap:12px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.keys i{display:inline-block;width:12px;height:8px;vertical-align:middle;margin-right:5px;border-radius:1px}
+
+@media (max-width:1180px){
+  .s8,.s6,.s4{grid-column:span 12}
+  .mapcard{height:480px}.rankcard{height:440px}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fact:nth-child(4){border-left:0}
+  .fact:nth-child(n+4){border-top:1px solid var(--border)}
+}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  .side{position:sticky;top:0;z-index:1000;height:auto;flex-direction:row;align-items:center;padding:8px 16px;background:var(--ground);border-bottom:1px solid var(--border);gap:4px}
+  .mark{padding:0 8px 0 0}.mark>div{display:none}
+  .nav{display:flex;gap:2px;overflow-x:auto}.nav a{white-space:nowrap;margin:0}
+  .theme{margin:0 0 0 auto;padding:0 8px}.theme span{display:none}
+  .canvas{padding:16px 16px 40px}
+  .titlerow{flex-direction:column;align-items:stretch}
+  .search input{flex:1;width:auto}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi{border-left:0;border-top:1px solid var(--border)}
+  .kpi:nth-child(-n+2){border-top:0}.kpi:nth-child(2n){border-left:1px solid var(--border)}
+  .kpi:last-child{grid-column:span 2}
+  .mapcard{height:400px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fact{border-left:0!important;border-top:1px solid var(--border)}
+  .fact:nth-child(-n+2){border-top:0}.fact:nth-child(2n){border-left:1px solid var(--border)!important}
+  .fact:last-child{grid-column:span 2}
+  .rank{grid-template-columns:22px 56px minmax(0,1fr) 78px;padding:7px 14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="side" aria-label="เมนู">
+    <div class="mark"><span class="plate"><b>BKK</b><small>bus</small></span><div><b class="t">รถเมล์ผ่านจุดกล้อง</b></div></div>
+    <nav class="nav">
+      <a href="#overview" class="on"><svg viewBox="0 0 16 16"><path d="M2 13h12M4 11V7M8 11V3M12 11V5"/></svg>ภาพรวม</a>
+      <a href="#mapsec"><svg viewBox="0 0 16 16"><path d="M1.5 3.5l4-1.5 5 2 4-1.5v10l-4 1.5-5-2-4 1.5z M5.5 2v10 M10.5 4v10"/></svg>แผนที่</a>
+      <a href="#detail"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>รายสาย</a>
+      <a href="#evidence"><svg viewBox="0 0 16 16"><path d="M2 8h12M5 5v6M11 4v8"/></svg>สถิติ</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="สลับธีม"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg><span id="themelabel">ธีมมืด</span></button>
+  </aside>
+
+  <main class="canvas">
+    <section id="overview">
+      <div class="titlerow">
+        <div>
+          <h1>ความหนาแน่นรถ ณ จุดกล้อง ตามสายรถเมล์</h1>
+          <div class="meta num" id="meta"></div>
+        </div>
+        <form class="search" id="searchform" role="search">
+          <input id="q" list="routelist" placeholder="เลขสาย เช่น 59" aria-label="ค้นหาสายรถเมล์" autocomplete="off">
+          <datalist id="routelist"></datalist>
+          <button class="btn" type="submit">ดูสาย</button>
+        </form>
+      </div>
+      <div class="kpis" id="kpis" role="group" aria-label="เลือกช่วงเวลา"></div>
+    </section>
+
+    <section id="mapsec" class="section-gap">
+      <div class="grid">
+        <div class="card s8 mapcard">
+          <header><h2>แผนที่</h2>
+            <div class="legend"><span><i class="ramp" id="ramp"></i>คะแนนกล้อง</span><span><i style="width:16px;height:3px;background:var(--hue)"></i>สายที่เลือก</span></div>
+          </header>
+          <div id="map" role="img" aria-label="แผนที่เส้นทางรถเมล์และกล้อง CCTV"></div>
+        </div>
+        <div class="card s4 rankcard">
+          <header><h2>อันดับสาย</h2><span class="sub num" id="ranksub"></span></header>
+          <div class="listwrap" id="ranklist" role="list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="detail" class="section-gap">
+      <div class="card">
+        <div class="dhead" id="dhead"></div>
+        <div class="facts" id="facts"></div>
+        <div class="grid">
+          <div class="s6 pane">
+            <div class="panehead"><h3>ทุก 10 นาที</h3><div class="keys"><span><i style="background:var(--hue);height:3px"></i>สายนี้</span><span><i style="background:var(--c-ink);height:2px"></i>มัธยฐาน</span><span><i style="background:var(--c-band)"></i>IQR</span></div></div>
+            <div class="chartwrap"><div class="readout" id="readout"></div><svg id="profile" width="100%" height="240"></svg></div>
+          </div>
+          <div class="s6 pane">
+            <div class="panehead"><h3>ตามช่วงเวลา</h3><div class="keys"><span><i style="background:var(--c-ink);width:2px;height:12px"></i>มัธยฐาน 68 สาย</span></div></div>
+            <svg id="periodbars" width="100%" height="240"></svg>
+          </div>
+        </div>
+        <div class="pane" style="padding-bottom:18px">
+          <div class="panehead"><h3>กล้องตามเส้นทาง</h3><span class="sub num" id="stripsub"></span></div>
+          <svg id="strip" width="100%" height="104"></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="evidence" class="section-gap">
+      <div class="grid">
+        <div class="card s6"><header><h3>ผลต่างช่วงเวลา · 95% CI</h3></header><div class="body"><svg id="ci" width="100%" height="220"></svg></div></div>
+        <div class="card s6"><header><h3>เย็น − กลางวัน รายวัน</h3><div class="keys"><span><i style="background:var(--hue)"></i>ธรรมดา</span><span><i style="background:var(--c-light)"></i>หยุด</span></div></header><div class="body"><svg id="daily" width="100%" height="220"></svg></div></div>
+        <div class="card s6"><header><h3>วันธรรมดา กับ วันหยุด</h3><div class="keys"><span><i style="background:var(--c-ink)"></i>ธรรมดา</span><span><i style="background:var(--c-light)"></i>หยุด</span></div></header><div class="body"><svg id="ww" width="100%" height="220"></svg></div></div>
+        <div class="card s6"><header><h3>ความทนทานของอันดับ · Spearman ρ</h3><div class="keys"><span>Top 10 คงเดิม</span></div></header><div class="body"><svg id="robust" width="100%" height="220"></svg></div></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(() => {
+const D = window.DASH;
+const C = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const P = [
+  {id:"all_day", th:"ทั้งวัน", span:"06–21"},
+  {id:"morning_06_09", th:"เช้า", span:"06–09"},
+  {id:"daytime_09_16", th:"กลางวัน", span:"09–16"},
+  {id:"evening_16_19", th:"เย็น", span:"16–19"},
+  {id:"late_19_21", th:"ค่ำ", span:"19–21"},
+];
+const PTH = Object.fromEntries(P.map(p => [p.id, p.th + " " + p.span]));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cut = (t, n) => { t = String(t ?? ""); return t.length > n ? t.slice(0, n - 1) + "…" : t; };
+const f1 = v => v == null ? "–" : v.toFixed(1);
+const sgn = v => v == null ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1);
+const routes = D.routes, byId = Object.fromEntries(routes.map(r => [r.route_id, r]));
+const cams = Object.fromEntries(D.cameras.map(c => [c.camera_id, c]));
+const ranked = routes.filter(r => r.rank_all_day != null);
+const scoreOf = (r, p) => p === "all_day" ? r.score_all_day : r["score_" + p];
+const plate = (r, cls = "") => `<span class="plate ${cls}"><b>${esc(r.route_no || r.route_id)}</b><small>${esc(r.route_no ? r.route_id : "")}</small></span>`;
+const ps = id => D.period_summary.find(p => p.period === id);
+const diff = (a, b, f = "all") => D.period_differences.find(d => d.period_a === a && d.period_b === b && d.day_filter === f);
+const state = { period: "all_day", route: ranked.slice().sort((a, b) => a.rank_all_day - b.rank_all_day)[0].route_id };
+
+document.getElementById("meta").textContent = `25–31 ส.ค. 2026 · ${D.cameras.length} กล้อง · ${ranked.length}/${routes.length} สาย · คะแนนความหนาแน่นสัมพัทธ์ ณ จุดกล้อง (0–100)`;
+
+// KPI strip = period selector
+const kp = document.getElementById("kpis");
+const peakPeriod = D.period_summary.filter(p => p.period !== "all_day").sort((a, b) => b.median_score - a.median_score)[0].period;
+kp.innerHTML = P.map(p => {
+  const s = ps(p.id);
+  const note = p.id === "all_day" ? `IQR ${f1(s.q25)}–${f1(s.q75)}` : `พีค ${s.routes_peaking_here} สาย`;
+  return `<button class="kpi" data-p="${p.id}" aria-pressed="false"><div class="lab">${p.th} ${p.span}</div><div class="val num${p.id === peakPeriod ? " peak" : ""}">${f1(s.median_score)}</div><div class="note num">${note}</div></button>`;
+}).join("");
+kp.addEventListener("click", e => { const b = e.target.closest(".kpi"); if (b) setPeriod(b.dataset.p); });
+
+// search
+document.getElementById("routelist").innerHTML = routes.map(r => `<option value="${esc(r.route_label)}">`).join("");
+document.getElementById("searchform").addEventListener("submit", e => {
+  e.preventDefault();
+  const inp = document.getElementById("q"), q = inp.value.trim().toLowerCase().replace(/\s+/g, "");
+  if (!q) return;
+  const hit = routes.find(r => r.route_label.toLowerCase().replace(/\s+/g, "") === q)
+    || routes.find(r => (r.route_no || "").toLowerCase() === q || r.route_id.toLowerCase() === q)
+    || routes.find(r => r.route_label.toLowerCase().replace(/\s+/g, "").includes(q));
+  if (hit) { setRoute(hit.route_id); document.getElementById("detail").scrollIntoView({behavior: "smooth"}); }
+  else { inp.setCustomValidity("ไม่พบสายนี้"); inp.reportValidity(); setTimeout(() => inp.setCustomValidity(""), 1500); }
+});
+
+// colour ramp from theme tokens
+const camColor = v => {
+  if (v == null) return C("--c-na");
+  const t = Math.max(0, Math.min(1, v / 100)), a = C("--ramp-lo").split(",").map(Number), b = C("--ramp-hi").split(",").map(Number);
+  return `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(",")})`;
+};
+const paintRamp = () => document.getElementById("ramp").innerHTML = [0, 25, 50, 75, 100].map(v => `<b style="background:${camColor(v)}"></b>`).join("");
+
+// map
+const TILES = {
+  light: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+  dark: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+};
+let map = null, tiles = null, lines = {}, dots = {};
+if (window.L) {
+  map = L.map("map", {zoomControl: true, scrollWheelZoom: true, wheelPxPerZoomLevel: 90, preferCanvas: true}).setView([13.75, 100.54], 11);
+  for (const [rid, pts] of Object.entries(D.geometry)) {
+    const r = byId[rid]; if (!r) continue;
+    const ln = L.polyline(pts, {weight: 1.6, opacity: .45}).addTo(map);
+    ln.bindTooltip(() => `<b>${esc(r.route_label)}</b> · ${r.rank_all_day != null ? `#${r.rank_all_day} · ${f1(scoreOf(r, state.period))}` : "–"}`, {sticky: true});
+    ln.on("click", () => setRoute(rid));
+    lines[rid] = ln;
+  }
+  for (const c of D.cameras) {
+    const d = L.circleMarker([c.latitude, c.longitude], {radius: 5, weight: 1, fillOpacity: .95}).addTo(map);
+    d.bindTooltip(() => `<b>กล้อง ${c.camera_id}</b> · ${esc(cut(c.location_th, 30))}<br>` + P.map(p => `${p.th} <b class="num">${f1(c[p.id])}</b>`).join(" · "));
+    dots[c.camera_id] = d;
+  }
+  map.fitBounds(L.latLngBounds(D.cameras.map(c => [c.latitude, c.longitude])).pad(.05));
+}
+function paintTiles() {
+  if (!map) return;
+  if (tiles) map.removeLayer(tiles);
+  tiles = L.tileLayer(TILES[document.documentElement.dataset.theme], {maxZoom: 16, attribution: "© Esri, © OpenStreetMap"}).addTo(map);
+  tiles.bringToBack();
+}
+function paintMap(fly = true) {
+  if (!map) return;
+  const on = new Set((D.route_cameras[state.route] || []).map(x => x.camera_id));
+  const hue = C("--hue"), grey = C("--c-line"), ink = C("--c-ink"), surf = C("--surface");
+  for (const [rid, ln] of Object.entries(lines)) {
+    const sel = rid === state.route;
+    ln.setStyle(sel ? {color: hue, weight: 4.5, opacity: 1} : {color: grey, weight: 1.6, opacity: .4});
+    if (sel) ln.bringToFront();
+  }
+  for (const [id, d] of Object.entries(dots)) {
+    const v = cams[id][state.period], sel = on.has(+id);
+    d.setStyle({fillColor: camColor(v), radius: 3.5 + (v ?? 0) / 100 * 7, color: sel ? ink : surf, weight: sel ? 2 : 1});
+    if (sel) d.bringToFront();
+  }
+  const pts = D.geometry[state.route];
+  if (fly && pts && pts.length) map.flyToBounds(L.latLngBounds(pts).pad(.15), {duration: .6, maxZoom: 14});
+}
+
+// ranking list
+const list = document.getElementById("ranklist");
+function paintRank() {
+  const p = state.period;
+  const rows = ranked.slice().sort((a, b) => (scoreOf(b, p) ?? -1) - (scoreOf(a, p) ?? -1));
+  document.getElementById("ranksub").textContent = PTH[p];
+  list.innerHTML = rows.map((r, i) => {
+    const v = scoreOf(r, p);
+    return `<button class="rank" role="listitem" data-r="${esc(r.route_id)}" aria-current="${r.route_id === state.route}" title="${esc(r.origin_th)} – ${esc(r.destination_th)}">
+      <span class="pos num">${p === "all_day" ? r.rank_all_day : i + 1}</span>${plate(r)}
+      <span class="od">${esc(cut(r.origin_th, 22))}</span>
+      <span class="bar"><span class="track"><span class="fill" style="width:${Math.min(100, (v ?? 0) / 70 * 100)}%"></span></span><span class="v num">${f1(v)}</span></span></button>`;
+  }).join("");
+}
+list.addEventListener("click", e => { const b = e.target.closest(".rank"); if (b) setRoute(b.dataset.r, false); });
+
+// svg helpers
+const NS = "http://www.w3.org/2000/svg";
+const W = el => el.getBoundingClientRect().width || 600;
+const S = (tag, attrs = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+const grid = (svg, x1, x2, y, v, zero, label, anchorX) => {
+  svg.append(S("line", {x1, x2, y1: y, y2: y, stroke: zero ? C("--c-zero") : C("--c-grid"), "stroke-dasharray": zero ? "" : "3 3"}));
+  if (label != null) svg.append(S("text", {x: anchorX, y: y + 4, "text-anchor": "end"}, label));
+};
+const signed = v => v > 0 ? "+" + v : v < 0 ? "−" + -v : "0";
+
+// detail
+function paintDetail() {
+  const r = byId[state.route];
+  const flags = [];
+  if (r.identical_site_group) flags.push(`กล้องชุดเดียวกับ ${esc(r.identical_site_group.split("+").filter(x => x !== r.route_id).join(", "))}`);
+  if (r.n_unresolved_pairs) flags.push(`คู่ไม่ยืนยัน ${r.n_unresolved_pairs}/${r.n_pairs_used}`);
+  document.getElementById("dhead").innerHTML = `${plate(r, "big")}<div><h2>${esc(r.origin_th)} – ${esc(r.destination_th)}${flags.map(f => `<span class="flag">${f}</span>`).join("")}</h2>
+    <div class="sub num">${r.length_km ? f1(r.length_km) + " กม." : ""}${r.fare_thb ? " · " + esc(r.fare_thb) + " บาท" : ""}${r.operating_hours ? " · " + esc(r.operating_hours) : ""}${r.uses_expressway ? " · ทางด่วน" : ""}</div></div>`;
+  const rk = r.rank_all_day;
+  const facts = [
+    {lab: "อันดับ", val: rk != null ? `${rk}<small>/ ${ranked.length}</small>` : "–"},
+    {lab: "คะแนนทั้งวัน", val: r.score_all_day != null ? `${f1(r.score_all_day)}<small>±${f1(r.sd_between_days)}</small>` : "–"},
+    {lab: "ช่วงพีค", val: r.peak_period ? P.find(p => p.id === r.peak_period).th : "–"},
+    {lab: "เย็น − กลางวัน", val: sgn(r.evening_minus_daytime)},
+    {lab: "หยุด − ธรรมดา", val: r.weekday_score != null && r.weekend_score != null ? sgn(r.weekend_score - r.weekday_score) : "–"},
+  ];
+  document.getElementById("facts").innerHTML = facts.map(f => `<div class="fact"><div class="lab">${f.lab}</div><div class="val num">${f.val}</div></div>`).join("");
+  drawProfile(r); drawPeriodBars(r); drawStrip(r);
+}
+
+function drawProfile(r) {
+  const svg = document.getElementById("profile"); svg.innerHTML = "";
+  const w = W(svg), h = 240, m = {l: 28, r: 6, t: 20, b: 22}, iw = w - m.l - m.r, ih = h - m.t - m.b;
+  const T = D.times, n = T.length, x = i => m.l + i / (n - 1) * iw, y = v => m.t + ih - v / 100 * ih, idx = t => T.indexOf(t);
+  const spans = {morning_06_09: ["06:00", "08:50"], daytime_09_16: ["09:00", "15:50"], evening_16_19: ["16:00", "18:50"], late_19_21: ["19:00", "20:50"]};
+  if (spans[state.period]) { const [a, b] = spans[state.period].map(idx); svg.append(S("rect", {x: x(a), y: m.t, width: x(b) - x(a), height: ih, fill: C("--c-track")})); }
+  for (const v of [0, 25, 50, 75, 100]) grid(svg, m.l, w - m.r, y(v), v, v === 0, v, m.l - 6);
+  for (const t of (w < 520 ? ["06:00", "12:00", "16:00", "20:50"] : ["06:00", "09:00", "12:00", "16:00", "19:00", "20:50"])) svg.append(S("text", {x: x(idx(t)), y: h - 5, "text-anchor": t === "20:50" ? "end" : t === "06:00" ? "start" : "middle"}, t));
+  const O = D.overall_profile;
+  svg.append(S("polygon", {points: O.map((o, i) => `${x(i)},${y(o.q75)}`).concat(O.map((o, i) => `${x(i)},${y(o.q25)}`).reverse()).join(" "), fill: C("--c-band")}));
+  svg.append(S("polyline", {points: O.map((o, i) => `${x(i)},${y(o.median_score)}`).join(" "), fill: "none", stroke: C("--c-ink"), "stroke-width": 1.4}));
+  const pr = D.profiles[r.route_id] || [];
+  let d = "", pen = false;
+  pr.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + x(i) + "," + y(v); pen = true; });
+  if (d) svg.append(S("path", {d, fill: "none", stroke: C("--hue"), "stroke-width": 2, "stroke-linejoin": "round"}));
+  else svg.append(S("text", {x: m.l + iw / 2, y: m.t + ih / 2, "text-anchor": "middle", class: "ink"}, "ไม่มีข้อมูล"));
+  const cur = S("line", {y1: m.t, y2: m.t + ih, stroke: C("--c-ink"), "stroke-width": 1, opacity: 0}); svg.append(cur);
+  const ro = document.getElementById("readout");
+  svg.onmousemove = e => { const bx = svg.getBoundingClientRect(), i = Math.round((e.clientX - bx.left - m.l) / iw * (n - 1)); if (i < 0 || i >= n) return;
+    cur.setAttribute("x1", x(i)); cur.setAttribute("x2", x(i)); cur.setAttribute("opacity", .35);
+    ro.innerHTML = `<b class="num">${T[i]}</b> · <b class="num" style="color:var(--hue)">${f1(pr[i])}</b> · <b class="num">${f1(O[i].median_score)}</b>`; };
+  svg.onmouseleave = () => { cur.setAttribute("opacity", 0); ro.innerHTML = ""; };
+}
+
+function drawPeriodBars(r) {
+  const svg = document.getElementById("periodbars"); svg.innerHTML = "";
+  const w = W(svg), h = 240, m = {l: 64, r: 40, t: 20, b: 22};
+  const per = P.filter(p => p.id !== "all_day"), rowH = (h - m.t - m.b) / per.length, x = v => m.l + v / 100 * (w - m.l - m.r);
+  for (const v of [0, 25, 50, 75, 100]) { svg.append(S("line", {x1: x(v), x2: x(v), y1: m.t, y2: h - m.b, stroke: v ? C("--c-grid") : C("--c-zero"), "stroke-dasharray": v ? "3 3" : ""})); svg.append(S("text", {x: x(v), y: h - 5, "text-anchor": "middle"}, v)); }
+  per.forEach((p, i) => {
+    const cy = m.t + i * rowH + rowH / 2, v = scoreOf(r, p.id), med = ps(p.id).median_score, sel = p.id === state.period;
+    svg.append(S("text", {x: 0, y: cy - 2, class: sel ? "ink" : ""}, p.th));
+    svg.append(S("text", {x: 0, y: cy + 12, "font-size": 11}, p.span));
+    if (v != null) svg.append(S("rect", {x: m.l, y: cy - 9, width: x(v) - m.l, height: 18, fill: r.peak_period === p.id ? C("--hue") : C("--c-bar"), rx: 2}));
+    svg.append(S("line", {x1: x(med), x2: x(med), y1: cy - 14, y2: cy + 14, stroke: C("--c-ink"), "stroke-width": 1.5}));
+    svg.append(S("text", {x: w - m.r + 6, y: cy + 4, class: "ink num"}, f1(v)));
+  });
+}
+
+function drawStrip(r) {
+  const svg = document.getElementById("strip"); svg.innerHTML = "";
+  const list = (D.route_cameras[r.route_id] || []).slice().sort((a, b) => a.km - b.km);
+  const w = W(svg), m = {l: 10, r: 10}, len = Math.max(r.length_km || 0, ...list.map(c => c.km || 0), 1);
+  const x = km => m.l + km / len * (w - m.l - m.r), yl = 34;
+  document.getElementById("stripsub").textContent = `${list.length} กล้อง · ${f1(len)} กม. · ${PTH[state.period]}`;
+  svg.append(S("line", {x1: x(0), x2: x(len), y1: yl, y2: yl, stroke: C("--c-light"), "stroke-width": 4, "stroke-linecap": "round"}));
+  svg.append(S("text", {x: x(0), y: yl - 14}, "0"));
+  svg.append(S("text", {x: x(len), y: yl - 14, "text-anchor": "end"}, f1(len) + " กม."));
+  let lastX = -1e9, tier = 0;
+  list.forEach(c => {
+    const cam = cams[c.camera_id], v = cam ? cam[state.period] : null, cx = x(c.km), col = camColor(v);
+    const g = S("g");
+    g.append(S("circle", {cx, cy: yl, r: 5 + (v ?? 0) / 100 * 7, fill: c.uncertain ? C("--surface") : col, stroke: c.uncertain ? col : C("--surface"), "stroke-width": c.uncertain ? 2.5 : 1.5}));
+    tier = cx - lastX < 44 ? (tier + 1) % 3 : 0; lastX = cx;
+    g.append(S("text", {x: cx, y: yl + 28 + tier * 15, "text-anchor": cx < 30 ? "start" : cx > w - 30 ? "end" : "middle", class: "ink num"}, f1(v)));
+    g.append(S("title", {}, `กล้อง ${c.camera_id} · ${cam?.location_th || ""} · กม. ${f1(c.km)}${c.uncertain ? " · ไม่ยืนยัน" : ""}`));
+    svg.append(g);
+  });
+}
+
+// statistics, 2 × 2, same chart height
+function drawCI() {
+  const svg = document.getElementById("ci"); svg.innerHTML = "";
+  const rows = [["evening_16_19", "daytime_09_16", "เย็น − กลางวัน"], ["evening_16_19", "morning_06_09", "เย็น − เช้า"], ["morning_06_09", "daytime_09_16", "เช้า − กลางวัน"], ["late_19_21", "daytime_09_16", "ค่ำ − กลางวัน"]].map(([a, b, l]) => ({l, d: diff(a, b)}));
+  const w = W(svg), h = 220, m = {l: 92, r: 44, t: 6, b: 22}, lo = -16, hi = 16, x = v => m.l + (v - lo) / (hi - lo) * (w - m.l - m.r), rh = (h - m.t - m.b) / rows.length;
+  for (const v of [-15, -10, -5, 0, 5, 10, 15]) { svg.append(S("line", {x1: x(v), x2: x(v), y1: m.t, y2: h - m.b, stroke: v ? C("--c-grid") : C("--c-zero"), "stroke-dasharray": v ? "3 3" : ""})); if (v % 10 === 0) svg.append(S("text", {x: x(v), y: h - 5, "text-anchor": "middle"}, signed(v))); }
+  rows.forEach((o, i) => {
+    const cy = m.t + i * rh + rh / 2, c = i === 0 ? C("--hue") : C("--c-ink");
+    svg.append(S("text", {x: 0, y: cy + 4, class: "ink"}, o.l));
+    svg.append(S("line", {x1: x(o.d.ci95_low), x2: x(o.d.ci95_high), y1: cy, y2: cy, stroke: c, "stroke-width": 2}));
+    for (const e of [o.d.ci95_low, o.d.ci95_high]) svg.append(S("line", {x1: x(e), x2: x(e), y1: cy - 5, y2: cy + 5, stroke: c, "stroke-width": 1.5}));
+    svg.append(S("circle", {cx: x(o.d.mean_diff), cy, r: 4.5, fill: c}));
+    svg.append(S("text", {x: w - m.r + 8, y: cy + 4, class: "ink num"}, sgn(o.d.mean_diff)));
+  });
+}
+function drawDaily() {
+  const svg = document.getElementById("daily"); svg.innerHTML = "";
+  const rows = D.daily_differences.filter(d => d.period_a === "evening_16_19" && d.period_b === "daytime_09_16");
+  const w = W(svg), h = 220, m = {l: 26, r: 4, t: 16, b: 22}, lo = -4, hi = 12, y = v => m.t + (hi - v) / (hi - lo) * (h - m.t - m.b), bw = (w - m.l - m.r) / rows.length;
+  for (const v of [-4, 0, 4, 8, 12]) grid(svg, m.l, w - m.r, y(v), v, v === 0, signed(v), m.l - 6);
+  rows.forEach((d, i) => {
+    const v = d.mean_diff, bx = m.l + i * bw + bw * .2, top = y(Math.max(0, v));
+    svg.append(S("rect", {x: bx, y: top, width: bw * .6, height: Math.max(1, Math.abs(y(v) - y(0))), fill: d.is_weekend ? C("--c-light") : C("--hue"), rx: 1.5}));
+    svg.append(S("text", {x: bx + bw * .3, y: v >= 0 ? top - 5 : y(v) + 13, "text-anchor": "middle", class: "ink num"}, sgn(v)));
+    svg.append(S("text", {x: bx + bw * .3, y: h - 5, "text-anchor": "middle", class: "num"}, +d.date.slice(8) + " ส.ค."));
+  });
+}
+function drawWW() {
+  const svg = document.getElementById("ww"); svg.innerHTML = "";
+  const rows = P.filter(p => p.id !== "all_day").map(p => ({p, d: D.weekday_weekend.find(x => x.period === p.id)}));
+  const w = W(svg), h = 220, m = {l: 26, r: 4, t: 16, b: 22}, y = v => m.t + (60 - v) / 60 * (h - m.t - m.b), gw = (w - m.l - m.r) / rows.length;
+  for (const v of [0, 20, 40, 60]) grid(svg, m.l, w - m.r, y(v), v, v === 0, v, m.l - 6);
+  rows.forEach((o, i) => {
+    const gx = m.l + i * gw, bw = gw * .3;
+    [[o.d.weekday_mean, C("--c-ink"), gx + gw * .18], [o.d.weekend_mean, C("--c-light"), gx + gw * .18 + bw + 3]].forEach(([v, c, bx]) => {
+      svg.append(S("rect", {x: bx, y: y(v), width: bw, height: y(0) - y(v), fill: c, rx: 1.5}));
+      svg.append(S("text", {x: bx + bw / 2, y: y(v) - 5, "text-anchor": "middle", class: "ink num", "font-size": 11}, f1(v)));
+    });
+    svg.append(S("text", {x: gx + gw / 2, y: h - 5, "text-anchor": "middle"}, o.p.th));
+  });
+}
+function drawRobust() {
+  const svg = document.getElementById("robust"); svg.innerHTML = "";
+  const name = {screened_occ95: "ตัดคู่ไม่ยืนยัน", all_pairs_imputed_occ95: "รวมค่าที่เติม", all_pairs_occ90: "สเกล q90", all_pairs_occ99: "สเกล q99", all_pairs_count95: "นับจำนวนรถ"};
+  const rows = D.rank_robustness;
+  const w = W(svg), h = 220, m = {l: 92, r: 90, t: 6, b: 22}, x = v => m.l + v * (w - m.l - m.r), rh = (h - m.t - m.b) / rows.length;
+  for (const v of [0, .25, .5, .75, 1]) { svg.append(S("line", {x1: x(v), x2: x(v), y1: m.t, y2: h - m.b, stroke: v ? C("--c-grid") : C("--c-zero"), "stroke-dasharray": v ? "3 3" : ""})); svg.append(S("text", {x: x(v), y: h - 5, "text-anchor": "middle"}, v)); }
+  rows.forEach((o, i) => {
+    const cy = m.t + i * rh + rh / 2, bad = o.spearman_rank_corr < .8;
+    svg.append(S("text", {x: 0, y: cy + 4, class: "ink"}, name[o.alternative_scenario] || o.alternative_scenario));
+    svg.append(S("rect", {x: m.l, y: cy - 8, width: x(o.spearman_rank_corr) - m.l, height: 16, fill: bad ? C("--c-light") : C("--c-bar"), rx: 2}));
+    svg.append(S("text", {x: x(o.spearman_rank_corr) + 6, y: cy + 4, class: "ink num"}, o.spearman_rank_corr.toFixed(2)));
+    const t = S("text", {x: w, y: cy + 4, "text-anchor": "end", class: bad ? "num" : "ink num"}, `${o.top10_retained}/${o.top10_size}`);
+    if (bad) t.style.fill = C("--warn-ink");
+    svg.append(t);
+  });
+}
+const drawStats = () => { drawCI(); drawDaily(); drawWW(); drawRobust(); };
+
+// state
+function setPeriod(p) {
+  state.period = p;
+  kp.querySelectorAll(".kpi").forEach(b => b.setAttribute("aria-pressed", b.dataset.p === p));
+  paintRank(); paintMap(false); paintDetail();
+}
+function setRoute(rid, scrollList = true) {
+  if (!byId[rid]) return;
+  state.route = rid;
+  list.querySelectorAll(".rank").forEach(b => b.setAttribute("aria-current", b.dataset.r === rid));
+  const it = scrollList && list.querySelector(`.rank[data-r="${CSS.escape(rid)}"]`);
+  if (it && (it.offsetTop < list.scrollTop || it.offsetTop + it.offsetHeight > list.scrollTop + list.clientHeight)) list.scrollTop = it.offsetTop - list.clientHeight / 2;
+  paintMap(); paintDetail();
+  history.replaceState(null, "", "#route=" + encodeURIComponent(rid));
+}
+
+// theme
+const syncThemeLabel = () => document.getElementById("themelabel").textContent = document.documentElement.dataset.theme === "dark" ? "ธีมสว่าง" : "ธีมมืด";
+document.getElementById("theme").addEventListener("click", () => {
+  const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = t; localStorage.setItem("theme", t);
+  syncThemeLabel(); paintRamp(); paintTiles(); paintMap(false); paintDetail(); drawStats();
+});
+
+// nav highlight
+const navA = [...document.querySelectorAll(".nav a")];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) navA.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin: "-40% 0px -55% 0px"});
+["overview", "mapsec", "detail", "evidence"].forEach(id => io.observe(document.getElementById(id)));
+
+const fromHash = decodeURIComponent((location.hash.match(/route=([^&]+)/) || [])[1] || "");
+if (byId[fromHash]) state.route = fromHash;
+syncThemeLabel(); paintRamp(); paintTiles(); drawStats();
+setPeriod("all_day"); setRoute(state.route);
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { paintDetail(); drawStats(); }, 150); });
+})();
+</script>
+</body>
+</html>
